@@ -1,0 +1,98 @@
+{
+  "name": "rose-window",
+  "summary": "Catholic stained-glass rose window, one colour, lines only. Bold leads, jewel-like panes, a sunburst of rays from the hole, a halo behind the subject's head, four small crosses.",
+
+  "direction": [
+    "Evoke Catholic stained glass: thick, even black leads (cames) between pieces of glass; round, radiating 'rose window' geometry; a feeling of light coming through.",
+    "One colour only. Show glass colours with heraldic hatching: horizontal lines = blue, dots = gold, vertical lines = red, diagonal lines = green, cross-hatch = dark/black glass, blank = clear/white glass.",
+    "Glass pieces also carry fine 'painted' detail, like grisaille on real windows: mosaic tiles on skin, growth lines on shells, feather or scale rows, fine fringe, a few shading lines on the side away from the light. Light comes from the upper left.",
+    "The subject is the hero. Draw it big, in a clear side (profile) view, with a simple silhouette that reads at 35 mm. Thin parts (legs, antennae, beaks, stalks) must stay at least ~0.9 mm wide at final size.",
+    "Split the subject into a modest number of large pieces (roughly 8-20) with flowing, curved leads that follow the form. Do not use straight parallel ribs: they read as a boat hull.",
+    "Give the subject a nimbus (halo) behind its head: a disc with a rim of small pearls and fine rays of light inside. Thin features (antennae, ears, stalks) pass in front of it.",
+    "The hole is part of the window: a jewelled collar rings it and tucks behind the outer border at the top. Rays fan out from the hole like a sunburst. Sky panes alternate between glow rings around the hole and plain horizontal lines.",
+    "Keep it 'a little holy', not kitsch: four small crosses (left, right and bottom of the border, and the collar piece right above the subject). No text.",
+    "The subject rests on the inner ring at the bottom and is as large as fits beside and below the hole collar.",
+    "Avoid: wavy rays (they read as hills), ground mounds or leaves under the subject (they read as a bowl or boat), tiny sliver pieces, rays that run alongside a thin feature, too many small parts, detail packed tighter than ~0.35 mm."
+  ],
+
+  "frame": {
+    "collar_mode": "behind",
+    "ring_band_mm": 1.2,
+    "collar_band_mm": 1.15,
+    "ring_pieces": 24,
+    "collar_pieces": 14,
+    "rays": 18,
+    "min_ray_length_mm": 1.8,
+    "subject_gap_to_ring_mm": 0.12,
+    "subject_gap_to_collar_mm": 0.4
+  },
+
+  "leads_mm": {
+    "border": 0.55,
+    "ring": 0.45,
+    "outline": 0.45,
+    "lead": 0.30
+  },
+
+  "light_from": [-0.6, -0.8],
+
+  "crosses": {
+    "ring_angles_deg": [0, 90, 180],
+    "collar_above_subject": true,
+    "max_size_mm": 0.75
+  },
+
+  "halo": {
+    "rim_width_mm": 0.62,
+    "pearl_step_deg": 9.0,
+    "pearl_radius_mm": 0.09,
+    "glory_step_deg": 7.0
+  },
+
+  "roles": {
+    "_comment": "Map a pane role to a texture name. Subjects return roles; the frame uses the sky_/ring_/collar_/halo_ roles. A role not listed here is looked up as a texture name (style textures first, then the subject's own custom textures).",
+    "sky_a": "glow",
+    "sky_b": "horiz",
+    "ring_a": "jewel",
+    "ring_b": "radial_center",
+    "collar_a": "jewel",
+    "collar_b": "radial_hole",
+    "halo_rim": "pearls",
+    "halo_inner": "glory",
+    "cross": "cross",
+    "clear": "blank",
+    "white": "blank",
+    "blue": "horiz",
+    "gold": "dots",
+    "red": "vert",
+    "green": "diag",
+    "purple": "diag2",
+    "dark": "crosshatch",
+    "skin": "mosaic",
+    "face": "shade",
+    "feathers": "scales",
+    "scales": "scales",
+    "contour": "contour"
+  },
+
+  "textures": {
+    "blank":         {"type": "blank"},
+    "horiz":         {"type": "hatch", "angle": 0,   "pitch": 0.45},
+    "vert":          {"type": "hatch", "angle": 90,  "pitch": 0.42},
+    "diag":          {"type": "hatch", "angle": 45,  "pitch": 0.42},
+    "diag2":         {"type": "hatch", "angle": -45, "pitch": 0.42},
+    "crosshatch":    {"type": "crosshatch", "angles": [45, -45], "pitch": 0.36},
+    "dots":          {"type": "dots", "pitch": 0.55, "radius": 0.08},
+    "glow":          {"type": "rings", "center": "hole", "pitch": 0.45},
+    "radial_center": {"type": "radial", "center": "center", "count": 300},
+    "radial_hole":   {"type": "radial", "center": "hole", "count": 160},
+    "jewel":         {"type": "jewel", "max_radius": 0.5},
+    "mosaic":        {"type": "mosaic", "pitch": 0.82, "angle": -30, "stretch": 0.6, "gap": 0.08},
+    "scales":        {"type": "scales", "pitch": 0.6},
+    "contour":       {"type": "contour", "pitch": 0.3, "count": 3},
+    "shade":         {"type": "shade", "depth": 0.85, "angle": -35, "pitch": 0.3},
+    "pearls":        {"type": "pearls"},
+    "glory":         {"type": "glory"},
+    "cross":         {"type": "cross"}
+  }
+}
