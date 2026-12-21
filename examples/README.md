@@ -169,11 +169,51 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Reverse: promoted to Saint Luke's winged ox.</sub>
 </td>
 <td align="center" width="25%">
+<a href="barnabas-donkey-preview.png"><img src="barnabas-donkey-preview.png" width="200" alt="barnabas-donkey"></a><br>
+<b>barnabas-donkey</b><br>
+<sub><a href="barnabas-donkey.svg">barnabas-donkey.svg</a><br><a href="barnabas-donkey-preview.png">barnabas-donkey-preview.png</a></sub><br>
+<sub>Balaam's donkey, who saw the angel first.</sub>
+</td>
+<td align="center" width="25%">
+<a href="barnabas-donkey-palms-preview.png"><img src="barnabas-donkey-palms-preview.png" width="200" alt="barnabas-donkey-palms"></a><br>
+<b>barnabas-donkey-palms</b><br>
+<sub><a href="barnabas-donkey-palms.svg">barnabas-donkey-palms.svg</a><br><a href="barnabas-donkey-palms-preview.png">barnabas-donkey-palms-preview.png</a></sub><br>
+<sub>Reverse: Palm Sunday, over a road of branches.</sub>
+</td>
+<td align="center" width="25%">
+<a href="cuthbert-otter-preview.png"><img src="cuthbert-otter-preview.png" width="200" alt="cuthbert-otter"></a><br>
+<b>cuthbert-otter</b><br>
+<sub><a href="cuthbert-otter.svg">cuthbert-otter.svg</a><br><a href="cuthbert-otter-preview.png">cuthbert-otter-preview.png</a></sub><br>
+<sub>Praying afloat in the North Sea off Lindisfarne.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="cuthbert-otter-nets-preview.png"><img src="cuthbert-otter-nets-preview.png" width="200" alt="cuthbert-otter-nets"></a><br>
+<b>cuthbert-otter-nets</b><br>
+<sub><a href="cuthbert-otter-nets.svg">cuthbert-otter-nets.svg</a><br><a href="cuthbert-otter-nets-preview.png">cuthbert-otter-nets-preview.png</a></sub><br>
+<sub>Reverse: helping haul the miraculous catch.</sub>
+</td>
+<td align="center" width="25%">
+<a href="hubert-stag-preview.png"><img src="hubert-stag-preview.png" width="200" alt="hubert-stag"></a><br>
+<b>hubert-stag</b><br>
+<sub><a href="hubert-stag.svg">hubert-stag.svg</a><br><a href="hubert-stag-preview.png">hubert-stag-preview.png</a></sub><br>
+<sub>Good Friday in the Ardennes: the cross between his antlers.</sub>
+</td>
+<td align="center" width="25%">
+<a href="hubert-stag-brook-preview.png"><img src="hubert-stag-brook-preview.png" width="200" alt="hubert-stag-brook"></a><br>
+<b>hubert-stag-brook</b><br>
+<sub><a href="hubert-stag-brook.svg">hubert-stag-brook.svg</a><br><a href="hubert-stag-brook-preview.png">hubert-stag-brook-preview.png</a></sub><br>
+<sub>Reverse: as the hart panteth after the water brooks.</sub>
+</td>
+<td align="center" width="25%">
 <a href="behemoth-hippo-preview.png"><img src="behemoth-hippo-preview.png" width="200" alt="behemoth-hippo"></a><br>
 <b>behemoth-hippo</b><br>
 <sub><a href="behemoth-hippo.svg">behemoth-hippo.svg</a><br><a href="behemoth-hippo-preview.png">behemoth-hippo-preview.png</a></sub><br>
 <sub>Behold now behemoth, eating grass like an ox.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="behemoth-hippo-nile-preview.png"><img src="behemoth-hippo-nile-preview.png" width="200" alt="behemoth-hippo-nile"></a><br>
 <b>behemoth-hippo-nile</b><br>
@@ -186,8 +226,6 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="ezekiel-bat.svg">ezekiel-bat.svg</a><br><a href="ezekiel-bat-preview.png">ezekiel-bat-preview.png</a></sub><br>
 <sub>Living in a cast-off idol, as Isaiah foretold.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="ezekiel-bat-lazarus-preview.png"><img src="ezekiel-bat-lazarus-preview.png" width="200" alt="ezekiel-bat-lazarus"></a><br>
 <b>ezekiel-bat-lazarus</b><br>
@@ -200,6 +238,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="zacchaeus-raccoon.svg">zacchaeus-raccoon.svg</a><br><a href="zacchaeus-raccoon-preview.png">zacchaeus-raccoon-preview.png</a></sub><br>
 <sub>Too short to see, so up the sycamore.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="zacchaeus-raccoon-fourfold-preview.png"><img src="zacchaeus-raccoon-fourfold-preview.png" width="200" alt="zacchaeus-raccoon-fourfold"></a><br>
 <b>zacchaeus-raccoon-fourfold</b><br>
@@ -212,8 +252,6 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="theodora-cat.svg">theodora-cat.svg</a><br><a href="theodora-cat-preview.png">theodora-cat-preview.png</a></sub><br>
 <sub>Under the table at the Last Supper, waiting for fish.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="theodora-cat-manger-preview.png"><img src="theodora-cat-manger-preview.png" width="200" alt="theodora-cat-manger"></a><br>
 <b>theodora-cat-manger</b><br>
@@ -226,6 +264,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="jacob-kangaroo.svg">jacob-kangaroo.svg</a><br><a href="jacob-kangaroo-preview.png">jacob-kangaroo-preview.png</a></sub><br>
 <sub>Bethel: hopping up the ladder after the angels.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="jacob-kangaroo-jabbok-preview.png"><img src="jacob-kangaroo-jabbok-preview.png" width="200" alt="jacob-kangaroo-jabbok"></a><br>
 <b>jacob-kangaroo-jabbok</b><br>
@@ -238,13 +278,25 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="eleazar-elephant.svg">eleazar-elephant.svg</a><br><a href="eleazar-elephant-preview.png">eleazar-elephant-preview.png</a></sub><br>
 <sub>Carrying the Queen of Sheba's gifts to Solomon.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="eleazar-elephant-peace-preview.png"><img src="eleazar-elephant-peace-preview.png" width="200" alt="eleazar-elephant-peace"></a><br>
 <b>eleazar-elephant-peace</b><br>
 <sub><a href="eleazar-elephant-peace.svg">eleazar-elephant-peace.svg</a><br><a href="eleazar-elephant-peace-preview.png">eleazar-elephant-peace-preview.png</a></sub><br>
 <sub>Reverse: kneeling in the battle, refusing to charge.</sub>
+</td>
+<td align="center" width="25%">
+<a href="thomas-platypus-preview.png"><img src="thomas-platypus-preview.png" width="200" alt="thomas-platypus"></a><br>
+<b>thomas-platypus</b><br>
+<sub><a href="thomas-platypus.svg">thomas-platypus.svg</a><br><a href="thomas-platypus-preview.png">thomas-platypus-preview.png</a></sub><br>
+<sub>The last animal Adam named, because nobody could decide.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="thomas-platypus-doubt-preview.png"><img src="thomas-platypus-doubt-preview.png" width="200" alt="thomas-platypus-doubt"></a><br>
+<b>thomas-platypus-doubt</b><br>
+<sub><a href="thomas-platypus-doubt.svg">thomas-platypus-doubt.svg</a><br><a href="thomas-platypus-doubt-preview.png">thomas-platypus-doubt-preview.png</a></sub><br>
+<sub>Reverse: poked by a doubter.</sub>
 </td>
 <td align="center" width="25%">
 <a href="panoplia-pangolin-preview.png"><img src="panoplia-pangolin-preview.png" width="200" alt="panoplia-pangolin"></a><br>
@@ -285,13 +337,25 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Reverse: the first weathercock on the first steeple.</sub>
 </td>
 <td align="center" width="25%">
+<a href="pavo-peacock-preview.png"><img src="pavo-peacock-preview.png" width="200" alt="pavo-peacock"></a><br>
+<b>pavo-peacock</b><br>
+<sub><a href="pavo-peacock.svg">pavo-peacock.svg</a><br><a href="pavo-peacock-preview.png">pavo-peacock-preview.png</a></sub><br>
+<sub>Arriving on Solomon's ships of Tarshish.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="pavo-peacock-fountain-preview.png"><img src="pavo-peacock-fountain-preview.png" width="200" alt="pavo-peacock-fountain"></a><br>
+<b>pavo-peacock-fountain</b><br>
+<sub><a href="pavo-peacock-fountain.svg">pavo-peacock-fountain.svg</a><br><a href="pavo-peacock-fountain-preview.png">pavo-peacock-fountain-preview.png</a></sub><br>
+<sub>Reverse: at the fountain of life.</sub>
+</td>
+<td align="center" width="25%">
 <a href="sergius-dodo-preview.png"><img src="sergius-dodo-preview.png" width="200" alt="sergius-dodo"></a><br>
 <b>sergius-dodo</b><br>
 <sub><a href="sergius-dodo.svg">sergius-dodo.svg</a><br><a href="sergius-dodo-preview.png">sergius-dodo-preview.png</a></sub><br>
 <sub>Late for the Ark.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="sergius-dodo-ascent-preview.png"><img src="sergius-dodo-ascent-preview.png" width="200" alt="sergius-dodo-ascent"></a><br>
 <b>sergius-dodo-ascent</b><br>
@@ -304,6 +368,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="selah-flamingo.svg">selah-flamingo.svg</a><br><a href="selah-flamingo-preview.png">selah-flamingo-preview.png</a></sub><br>
 <sub>Thirty-seven years on one leg on a pillar.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="selah-flamingo-timbrel-preview.png"><img src="selah-flamingo-timbrel-preview.png" width="200" alt="selah-flamingo-timbrel"></a><br>
 <b>selah-flamingo-timbrel</b><br>
@@ -316,8 +382,6 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="polyglot-parrot.svg">polyglot-parrot.svg</a><br><a href="polyglot-parrot-preview.png">polyglot-parrot-preview.png</a></sub><br>
 <sub>Pentecost: he caught a tongue of fire by mistake.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="polyglot-parrot-psalter-preview.png"><img src="polyglot-parrot-psalter-preview.png" width="200" alt="polyglot-parrot-psalter"></a><br>
 <b>polyglot-parrot-psalter</b><br>
@@ -330,6 +394,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="brendan-puffin.svg">brendan-puffin.svg</a><br><a href="brendan-puffin-preview.png">brendan-puffin-preview.png</a></sub><br>
 <sub>Easter morning, on an island that is really a whale.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="brendan-puffin-iceberg-preview.png"><img src="brendan-puffin-iceberg-preview.png" width="200" alt="brendan-puffin-iceberg"></a><br>
 <b>brendan-puffin-iceberg</b><br>
@@ -342,8 +408,6 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="hopkins-frog.svg">hopkins-frog.svg</a><br><a href="hopkins-frog-preview.png">hopkins-frog-preview.png</a></sub><br>
 <sub>The plague of frogs: he reached the throne.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="hopkins-frog-jordan-preview.png"><img src="hopkins-frog-jordan-preview.png" width="200" alt="hopkins-frog-jordan"></a><br>
 <b>hopkins-frog-jordan</b><br>
@@ -356,11 +420,25 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="methuselah-tortoise.svg">methuselah-tortoise.svg</a><br><a href="methuselah-tortoise-preview.png">methuselah-tortoise-preview.png</a></sub><br>
 <sub>Watching the sun and moon set in the sky on the fourth day.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="methuselah-tortoise-jerusalem-preview.png"><img src="methuselah-tortoise-jerusalem-preview.png" width="200" alt="methuselah-tortoise-jerusalem"></a><br>
 <b>methuselah-tortoise-jerusalem</b><br>
 <sub><a href="methuselah-tortoise-jerusalem.svg">methuselah-tortoise-jerusalem.svg</a><br><a href="methuselah-tortoise-jerusalem-preview.png">methuselah-tortoise-jerusalem-preview.png</a></sub><br>
 <sub>Reverse: arriving at the New Jerusalem, a little late.</sub>
+</td>
+<td align="center" width="25%">
+<a href="leviathan-crocodile-preview.png"><img src="leviathan-crocodile-preview.png" width="200" alt="leviathan-crocodile"></a><br>
+<b>leviathan-crocodile</b><br>
+<sub><a href="leviathan-crocodile.svg">leviathan-crocodile.svg</a><br><a href="leviathan-crocodile-preview.png">leviathan-crocodile-preview.png</a></sub><br>
+<sub>Canst thou draw out leviathan with a hook? No.</sub>
+</td>
+<td align="center" width="25%">
+<a href="leviathan-crocodile-moses-preview.png"><img src="leviathan-crocodile-moses-preview.png" width="200" alt="leviathan-crocodile-moses"></a><br>
+<b>leviathan-crocodile-moses</b><br>
+<sub><a href="leviathan-crocodile-moses.svg">leviathan-crocodile-moses.svg</a><br><a href="leviathan-crocodile-moses-preview.png">leviathan-crocodile-moses-preview.png</a></sub><br>
+<sub>Reverse: guarding the basket in the bulrushes.</sub>
 </td>
 <td align="center" width="25%">
 <a href="sylvester-viper-preview.png"><img src="sylvester-viper-preview.png" width="200" alt="sylvester-viper"></a><br>
@@ -415,13 +493,25 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Reverse: leaping out of the Tigris at Tobias.</sub>
 </td>
 <td align="center" width="25%">
+<a href="nicodemus-crab-preview.png"><img src="nicodemus-crab-preview.png" width="200" alt="nicodemus-crab"></a><br>
+<b>nicodemus-crab</b><br>
+<sub><a href="nicodemus-crab.svg">nicodemus-crab.svg</a><br><a href="nicodemus-crab-preview.png">nicodemus-crab-preview.png</a></sub><br>
+<sub>Born again, by night, into a new shell.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="nicodemus-crab-camino-preview.png"><img src="nicodemus-crab-camino-preview.png" width="200" alt="nicodemus-crab-camino"></a><br>
+<b>nicodemus-crab-camino</b><br>
+<sub><a href="nicodemus-crab-camino.svg">nicodemus-crab-camino.svg</a><br><a href="nicodemus-crab-camino-preview.png">nicodemus-crab-camino-preview.png</a></sub><br>
+<sub>Reverse: walking the Way of Saint James in a scallop shell.</sub>
+</td>
+<td align="center" width="25%">
 <a href="unicornus-narwhal-preview.png"><img src="unicornus-narwhal-preview.png" width="200" alt="unicornus-narwhal"></a><br>
 <b>unicornus-narwhal</b><br>
 <sub><a href="unicornus-narwhal.svg">unicornus-narwhal.svg</a><br><a href="unicornus-narwhal-preview.png">unicornus-narwhal-preview.png</a></sub><br>
 <sub>The unicorn of the King James Bible declines the yoke.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="unicornus-narwhal-marah-preview.png"><img src="unicornus-narwhal-marah-preview.png" width="200" alt="unicornus-narwhal-marah"></a><br>
 <b>unicornus-narwhal-marah</b><br>
@@ -434,6 +524,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="apollonia-bee.svg">apollonia-bee.svg</a><br><a href="apollonia-bee-preview.png">apollonia-bee-preview.png</a></sub><br>
 <sub>Out of the strong came forth sweetness.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="apollonia-bee-grapes-preview.png"><img src="apollonia-bee-grapes-preview.png" width="200" alt="apollonia-bee-grapes"></a><br>
 <b>apollonia-bee-grapes</b><br>
@@ -441,13 +533,37 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Reverse: over the giant grapes of Canaan.</sub>
 </td>
 <td align="center" width="25%">
+<a href="mandible-ant-preview.png"><img src="mandible-ant-preview.png" width="200" alt="mandible-ant"></a><br>
+<b>mandible-ant</b><br>
+<sub><a href="mandible-ant.svg">mandible-ant.svg</a><br><a href="mandible-ant-preview.png">mandible-ant-preview.png</a></sub><br>
+<sub>Go to the ant, thou sluggard (that's Bonifacius up the tree).</sub>
+</td>
+<td align="center" width="25%">
+<a href="mandible-ant-granary-preview.png"><img src="mandible-ant-granary-preview.png" width="200" alt="mandible-ant-granary"></a><br>
+<b>mandible-ant-granary</b><br>
+<sub><a href="mandible-ant-granary.svg">mandible-ant-granary.svg</a><br><a href="mandible-ant-granary-preview.png">mandible-ant-granary-preview.png</a></sub><br>
+<sub>Reverse: advising Joseph on the granaries of Egypt.</sub>
+</td>
+<td align="center" width="25%">
+<a href="lucia-firefly-preview.png"><img src="lucia-firefly-preview.png" width="200" alt="lucia-firefly"></a><br>
+<b>lucia-firefly</b><br>
+<sub><a href="lucia-firefly.svg">lucia-firefly.svg</a><br><a href="lucia-firefly-preview.png">lucia-firefly-preview.png</a></sub><br>
+<sub>Lighting the catacombs for Saint Lucy.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="lucia-firefly-bushel-preview.png"><img src="lucia-firefly-bushel-preview.png" width="200" alt="lucia-firefly-bushel"></a><br>
+<b>lucia-firefly-bushel</b><br>
+<sub><a href="lucia-firefly-bushel.svg">lucia-firefly-bushel.svg</a><br><a href="lucia-firefly-bushel-preview.png">lucia-firefly-bushel-preview.png</a></sub><br>
+<sub>Reverse: lifting the bushel off the lamp.</sub>
+</td>
+<td align="center" width="25%">
 <a href="philomena-butterfly-preview.png"><img src="philomena-butterfly-preview.png" width="200" alt="philomena-butterfly"></a><br>
 <b>philomena-butterfly</b><br>
 <sub><a href="philomena-butterfly.svg">philomena-butterfly.svg</a><br><a href="philomena-butterfly-preview.png">philomena-butterfly-preview.png</a></sub><br>
 <sub>Holy Saturday: a chrysalis by the sealed tomb.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="philomena-butterfly-easter-preview.png"><img src="philomena-butterfly-easter-preview.png" width="200" alt="philomena-butterfly-easter"></a><br>
 <b>philomena-butterfly-easter</b><br>
@@ -460,6 +576,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="khepri-scarab.svg">khepri-scarab.svg</a><br><a href="khepri-scarab-preview.png">khepri-scarab-preview.png</a></sub><br>
 <sub>Holding the sun still over Gibeon.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="khepri-scarab-sundial-preview.png"><img src="khepri-scarab-sundial-preview.png" width="200" alt="khepri-scarab-sundial"></a><br>
 <b>khepri-scarab-sundial</b><br>
@@ -472,8 +590,6 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="prudentia-spider.svg">prudentia-spider.svg</a><br><a href="prudentia-spider-preview.png">prudentia-spider-preview.png</a></sub><br>
 <sub>Spinning the web that hid the Holy Family.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="prudentia-spider-palace-preview.png"><img src="prudentia-spider-palace-preview.png" width="200" alt="prudentia-spider-palace"></a><br>
 <b>prudentia-spider-palace</b><br>
@@ -486,6 +602,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="microbus-tardigrade.svg">microbus-tardigrade.svg</a><br><a href="microbus-tardigrade-preview.png">microbus-tardigrade-preview.png</a></sub><br>
 <sub>Walking unharmed in the fiery furnace.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="microbus-tardigrade-stars-preview.png"><img src="microbus-tardigrade-stars-preview.png" width="200" alt="microbus-tardigrade-stars"></a><br>
 <b>microbus-tardigrade-stars</b><br>
@@ -577,6 +695,30 @@ Gregory was chosen as the scapegoat in the Year of the Great Drought, and walked
 
 Bovina belonged to Isidore, a farmer outside Madrid who went to Mass every morning and was therefore always late to the field. His neighbours complained; but each morning, they swore, an angel took the plough and Bovina did the work of three oxen without being asked. She considered this ordinary. On her death she was offered the position of Saint Luke's ox, one of the four living creatures around the throne, a job that came with wings, a halo and a very heavy book, and she has held it ever since. Patron of farmers, of people who cover for their colleagues, and of the victims of punctuality.
 
+### Barnabas the Donkey
+
+<a href="barnabas-donkey-preview.png"><img src="barnabas-donkey-preview.png" width="130" alt="barnabas-donkey"></a> <a href="barnabas-donkey-palms-preview.png"><img src="barnabas-donkey-palms-preview.png" width="130" alt="barnabas-donkey-palms"></a>
+
+[barnabas-donkey.svg](barnabas-donkey.svg) · [barnabas-donkey-palms.svg](barnabas-donkey-palms.svg)
+
+Barnabas was the donkey who saw the angel before his rider did, lay down in the road, and was beaten for it three times, after which he said so, out loud, in perfect Moabite. It is the only recorded instance of a donkey winning an argument. Some twelve centuries later, very old indeed, he carried a far more important rider into Jerusalem over a road paved with palm branches, and donkeys have worn the dark cross on their shoulders ever since in memory of that day. Patron of the unheeded, of those who are right too early, and of anyone who has been told to just keep walking.
+
+### Cuthbert the Otter
+
+<a href="cuthbert-otter-preview.png"><img src="cuthbert-otter-preview.png" width="130" alt="cuthbert-otter"></a> <a href="cuthbert-otter-nets-preview.png"><img src="cuthbert-otter-nets-preview.png" width="130" alt="cuthbert-otter-nets"></a>
+
+[cuthbert-otter.svg](cuthbert-otter.svg) · [cuthbert-otter-nets.svg](cuthbert-otter-nets.svg)
+
+When the monk Cuthbert of Lindisfarne went down to the sea each night to pray up to his neck in the freezing water, two otters came out after him and warmed his feet. This is the larger of the two. He picked up the habit himself and prayed afloat on his back every night of his life, paws folded, in all weathers. On a pilgrimage east he once helped the fishermen of Galilee haul in a net so full it began to break, and was paid in fish, which he considers the only sensible currency. Patron of swimmers, of cold feet, and of people who pray in the bath.
+
+### Hubert the Stag
+
+<a href="hubert-stag-preview.png"><img src="hubert-stag-preview.png" width="130" alt="hubert-stag"></a> <a href="hubert-stag-brook-preview.png"><img src="hubert-stag-brook-preview.png" width="130" alt="hubert-stag-brook"></a>
+
+[hubert-stag.svg](hubert-stag.svg) · [hubert-stag-brook.svg](hubert-stag-brook.svg)
+
+On Good Friday in the year 683 a nobleman called Hubert went hunting in the Ardennes instead of going to church, and cornered a great stag who turned, looked him in the eye, and displayed a glowing cross between his antlers. Hubert the man became a bishop; Hubert the stag, named in gratitude, became the most famous deer in Europe and spent the rest of his life being unhunted. He grew old by a spring in the mountains, which he said was the only thing he had ever panted after. Patron of hunters, of foresters, and of anyone who has been stopped in their tracks.
+
 ### Behemoth the Hippopotamus
 
 <a href="behemoth-hippo-preview.png"><img src="behemoth-hippo-preview.png" width="130" alt="behemoth-hippo"></a> <a href="behemoth-hippo-nile-preview.png"><img src="behemoth-hippo-nile-preview.png" width="130" alt="behemoth-hippo-nile"></a>
@@ -625,6 +767,14 @@ Jacob slept on a stone at Bethel and dreamed of a ladder reaching to heaven with
 
 Eleazar carried the Queen of Sheba's gifts to Solomon, a hundred and twenty talents of gold and spices beyond counting, and was so struck by the wisdom of the king that he stayed on in Jerusalem as a palace elephant for some years. Much later, under King Antiochus, he was put in armour, fitted with a fighting tower and driven into battle against the Maccabees; he knelt down in the middle of the field and refused to move, and the battle had to be called off for the day. Patron of conscientious objectors, of those who remember, and of carriers of other people's gifts.
 
+### Thomas the Platypus
+
+<a href="thomas-platypus-preview.png"><img src="thomas-platypus-preview.png" width="130" alt="thomas-platypus"></a> <a href="thomas-platypus-doubt-preview.png"><img src="thomas-platypus-doubt-preview.png" width="130" alt="thomas-platypus-doubt"></a>
+
+[thomas-platypus.svg](thomas-platypus.svg) · [thomas-platypus-doubt.svg](thomas-platypus-doubt.svg)
+
+Thomas was the last animal brought to Adam to be named, because nobody, including Adam, could decide what he was. Duck? Beaver? Otter? Adam eventually gave up and left him unnamed for some thousands of years. When naturalists in London were first presented with his skin in 1799 they assumed it was a hoax and searched it for stitches; one of them poked him, which he remembers. He took the name of the apostle who also needed to touch before he would believe. Patron of the improbable, of the hard to categorise, and of honest doubters.
+
 ### Panoplia the Pangolin
 
 <a href="panoplia-pangolin-preview.png"><img src="panoplia-pangolin-preview.png" width="130" alt="panoplia-pangolin"></a> <a href="panoplia-pangolin-sling-preview.png"><img src="panoplia-pangolin-sling-preview.png" width="130" alt="panoplia-pangolin-sling"></a>
@@ -648,6 +798,14 @@ On the night before the crucifixion, in the garden of Gethsemane, the disciples 
 [gallus-rooster.svg](gallus-rooster.svg) · [gallus-rooster-steeple.svg](gallus-rooster-steeple.svg)
 
 Gallus crowed at dawn in the courtyard of the high priest on the morning a frightened fisherman denied three times that he knew his friend, and was mortified to learn later what his crowing had meant. He has been trying to make up for it ever since. In the ninth century Pope Nicholas I ordered a rooster put on top of every church steeple as a reminder of that morning, and Gallus volunteered for the first one; he has been turning in the wind and crowing at sunrise ever since. Patron of early risers, of reminders, and of those who repent.
+
+### Pavo the Peacock
+
+<a href="pavo-peacock-preview.png"><img src="pavo-peacock-preview.png" width="130" alt="pavo-peacock"></a> <a href="pavo-peacock-fountain-preview.png"><img src="pavo-peacock-fountain-preview.png" width="130" alt="pavo-peacock-fountain"></a>
+
+[pavo-peacock.svg](pavo-peacock.svg) · [pavo-peacock-fountain.svg](pavo-peacock-fountain.svg)
+
+Pavo arrived in Jerusalem on one of Solomon's ships of Tarshish, which came in every three years bringing gold, silver, ivory, apes and peacocks, and spent the rest of his life displaying in the palace gardens. The early Christians believed that the flesh of the peacock never decayed, and so carved him beside the fountain of life on their tombs as a sign of eternal life; Pavo considers this the least they could have done. Patron of the vain, of travellers, of jewellers, and of eternity.
 
 ### Sergius the Dodo
 
@@ -697,6 +855,14 @@ Hopkins was one of the frogs of the second plague of Egypt and the only one to r
 
 Methuselah was there on the fourth day of Creation when the sun, the moon and the stars were set in the sky, and he has been walking ever since. He is not to be confused with the man of the same name who lived nine hundred and sixty-nine years, whom he regarded as a youngster. He set out for the New Jerusalem the moment it was promised and expects to arrive, by his own calculation, just after it opens; he would like everyone to keep a seat for him. Patron of the long-lived, of the patient, of geologists, and of anyone who is still on their way.
 
+### Leviathan the Crocodile
+
+<a href="leviathan-crocodile-preview.png"><img src="leviathan-crocodile-preview.png" width="130" alt="leviathan-crocodile"></a> <a href="leviathan-crocodile-moses-preview.png"><img src="leviathan-crocodile-moses-preview.png" width="130" alt="leviathan-crocodile-moses"></a>
+
+[leviathan-crocodile.svg](leviathan-crocodile.svg) · [leviathan-crocodile-moses.svg](leviathan-crocodile-moses.svg)
+
+God asked Job whether he could draw out Leviathan with a hook, and fishermen have been asking Leviathan the same question ever since; the answer remains no. 'His scales are his pride,' says the Book of Job, 'shut up together as with a close seal.' What the Book of Job does not mention is that when a mother hid her baby in a basket among the bulrushes of the Nile, it was Leviathan who floated beside it all day and saw off the other crocodiles until the princess came down to bathe. Patron of guardians, of the misjudged, and of the very well armoured.
+
 ### Sylvester the Viper
 
 <a href="sylvester-viper-preview.png"><img src="sylvester-viper-preview.png" width="130" alt="sylvester-viper"></a> <a href="sylvester-viper-ireland-preview.png"><img src="sylvester-viper-ireland-preview.png" width="130" alt="sylvester-viper-ireland"></a>
@@ -729,6 +895,14 @@ When Saint Anthony of Padua preached to the fishes at Rimini in 1222, because th
 
 Phineas swallowed a silver coin in the Sea of Galilee and was caught on the very next cast by a fisherman named Simon, who had been told to go fishing to pay the temple tax; he puffed up in indignation and has been indignant ever since. Earlier, as a young fish in the Tigris, he had leapt out at the foot of a boy named Tobias, and the archangel travelling with the boy had him keep the fish's gall, which later cured his father's blindness. Phineas would like it known that he has been extremely useful to scripture. Patron of taxpayers, of those who are taken advantage of, and of the easily offended.
 
+### Nicodemus the Hermit Crab
+
+<a href="nicodemus-crab-preview.png"><img src="nicodemus-crab-preview.png" width="130" alt="nicodemus-crab"></a> <a href="nicodemus-crab-camino-preview.png"><img src="nicodemus-crab-camino-preview.png" width="130" alt="nicodemus-crab-camino"></a>
+
+[nicodemus-crab.svg](nicodemus-crab.svg) · [nicodemus-crab-camino.svg](nicodemus-crab-camino.svg)
+
+Nicodemus came to the teacher by night, as the Gospel of John says, to ask how a grown creature could be born again; he was told, and went straight back to the beach and moved into a new shell, and has changed shells every few years since. In the twelfth century he walked the Way of Saint James from the Pyrenees to Compostela wearing a scallop shell for a house, which pilgrims have copied ever since. Patron of pilgrims, of people moving house, of questions asked at night, and of fresh starts.
+
 ### Unicornus the Narwhal
 
 <a href="unicornus-narwhal-preview.png"><img src="unicornus-narwhal-preview.png" width="130" alt="unicornus-narwhal"></a> <a href="unicornus-narwhal-marah-preview.png"><img src="unicornus-narwhal-marah-preview.png" width="130" alt="unicornus-narwhal-marah"></a>
@@ -744,6 +918,22 @@ The King James Bible mentions the unicorn nine times, and in every case the crea
 [apollonia-bee.svg](apollonia-bee.svg) · [apollonia-bee-grapes.svg](apollonia-bee-grapes.svg)
 
 Apollonia built her hive inside the bones of the lion that Samson had killed in the vineyards of Timnah, and Samson made a riddle of it: 'Out of the eater came forth meat, and out of the strong came forth sweetness.' Nobody guessed it. Her daughters followed the spies into Canaan and found a land flowing with milk and honey, and a bunch of grapes so large it took two men to carry it on a pole. Patron of beekeepers, of riddles, of hard workers, and of sweetness from unlikely places.
+
+### Mandible the Ant
+
+<a href="mandible-ant-preview.png"><img src="mandible-ant-preview.png" width="130" alt="mandible-ant"></a> <a href="mandible-ant-granary-preview.png"><img src="mandible-ant-granary-preview.png" width="130" alt="mandible-ant-granary"></a>
+
+[mandible-ant.svg](mandible-ant.svg) · [mandible-ant-granary.svg](mandible-ant-granary.svg)
+
+When Solomon wrote 'Go to the ant, thou sluggard; consider her ways, and be wise', he was looking at Mandible, who was at that moment carrying a grain of wheat four times her own weight past a sloth who had been asleep in the same tree for eleven years. The sloth is believed to have been Bonifacius. She had learned the trade in Egypt, where in the seven years of plenty she advised Joseph on the storage of grain, and Pharaoh's granaries were laid out exactly like her nest. Patron of the industrious, of planners, of storekeepers, and of those who carry more than their share.
+
+### Lucia the Firefly
+
+<a href="lucia-firefly-preview.png"><img src="lucia-firefly-preview.png" width="130" alt="lucia-firefly"></a> <a href="lucia-firefly-bushel-preview.png"><img src="lucia-firefly-bushel-preview.png" width="130" alt="lucia-firefly-bushel"></a>
+
+[lucia-firefly.svg](lucia-firefly.svg) · [lucia-firefly-bushel.svg](lucia-firefly-bushel.svg)
+
+When the young Lucy of Syracuse carried bread to the Christians hiding in the catacombs, she wore a wreath of candles on her head to keep her hands free; the candles were Lucia's idea, and so was the light in the narrowest tunnels, which she supplied herself. She later made a career of finding lamps that had been put under bushels and lifting the bushels off. Patron of light, of the blind, of guides in dark places, and of those who refuse to be hidden.
 
 ### Philomena the Butterfly
 
