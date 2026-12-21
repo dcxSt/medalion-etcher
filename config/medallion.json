@@ -1,0 +1,24 @@
+{
+  "_comment": "STRICT physical facts about the medallion blank and the laser. Do not change these unless the owner says the physical medallion or laser changed. All values in mm. Origin is the top-left of a square canvas the size of the medallion; y points down.",
+  "diameter_mm": 35.0,
+  "hole": {
+    "diameter_mm": 10.0,
+    "center_from_top_mm": 8.375,
+    "center_from_left_mm": 17.5
+  },
+  "clearance": {
+    "min_gap_hole_edge_mm": 0.6,
+    "min_gap_rim_mm": 0.95
+  },
+  "laser": {
+    "type": "galvo, 50 W",
+    "mode": "line only - every element is a stroke, nothing is a fill",
+    "lead_fill_step_mm": 0.045,
+    "detail_min_length_mm": 0.12
+  },
+  "output": {
+    "canvas": "square, same size as the medallion, medallion centred on it",
+    "stroke_color": "#000000",
+    "stroke_width_mm": 0.05
+  }
+}
