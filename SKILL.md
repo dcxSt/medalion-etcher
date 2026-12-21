@@ -46,24 +46,59 @@ pip install -r requirements.txt        # shapely, numpy
    python scripts/build.py subjects/<subject>.py [--style config/style-<name>.json]
    ```
    This writes `out/<subject>.svg` and `out/<subject>-preview.png`. It prints a report: `ok`, gaps to the rim and hole, scale, and pane counts per role. It places and scales the subject itself and draws the whole frame (border, hole collar, rays, crosses).
-5. **Look and iterate.** Open the preview PNG and judge it against the style's `direction` and against `examples/snail-preview.png`:
+5. **Look and iterate.** Open the preview PNG and judge it against the style's `direction`, the **Aesthetic standards** below, and the finished designs in `examples/` (see `examples/README.md`):
    - Does the silhouette read instantly?
    - Are the pieces large, with no slivers?
    - Do the leads follow the form?
    - Is the halo visible behind the head?
    - Do any rays run along a thin part?
    - Is any detail too dense to etch?
-   
-   Change the subject file and rebuild. Expect 2-4 rounds. Fix the art in the subject file. Only touch the library for real generator bugs, and if you do, rebuild `subjects/snail.py` to check nothing regressed.
+
+   Then **zoom in**: render the SVG at ~4000 px (`rsvg-convert -w 4000 out/<subject>.svg -b white -o big.png`) and crop to the subject. The full preview hides most jank. Go through the zoom checklist in the standards below.
+
+   Change the subject file and rebuild. Expect 3-6 rounds. Fix the art in the subject file. Only touch the library for real generator bugs, and if you do, rebuild `subjects/snail.py` to check nothing regressed.
 6. **Validate.** The build already checks the limits and exits non-zero if they fail. For any SVG edited by hand, run:
    ```bash
    python scripts/validate.py out/<subject>.svg
    ```
    It must print `OK`.
-7. **Deliver.** Hand over `out/<subject>.svg` and the preview. Tell the owner:
+7. **Add it to the gallery.** Copy `out/<subject>.svg` and `out/<subject>-preview.png` into `examples/`, and add a cell for it to the table in `examples/README.md`.
+8. **Deliver.** Hand over `out/<subject>.svg` and the preview. Tell the owner:
    - The canvas is the medallion size; centre it on the blank.
    - Run everything in line mode.
    - Report the gaps to the rim and hole from the build report.
+
+## Aesthetic standards (no jank)
+
+Passing the build only means it is safe to etch. It does not mean it looks good. Do not deliver until every point here holds. These come from real mistakes made in this repo.
+
+**Silhouette**
+- Draw the main body as **one continuous outline**, a `catmull` blob through 15-25 points running crown → face → chest → belly → back. Never build an animal from primitives glued together, like a circle head on a tube body: that looks like a toy.
+- Give the animal its real proportions and its characteristic shape: pear-shaped penguin, spiral snail shell, and so on. A straight-sided body looks stiff.
+- Limbs, flippers, wings and fins are **tapered blades** (wide at the root, soft point at the tip). Constant-width `tube`s with round caps read as human arms or sausages. Use `tube` only for things that really are uniform, like eye stalks or antennae.
+- Beaks, snouts and horns attach along a **wide base** and taper. A cone stuck on top of a round head reads as a party hat. Keep them at least ~1 mm wide over most of their length so glass shows inside the lead.
+- Pose tells the story. Choose a gesture (head lifted, flippers raised in prayer, stalks lifted to heaven) and make the whole outline commit to it.
+
+**Leads**
+- Every lead must **end on another lead or on the outline**. A lead that stops in the middle of a pane is a dangling end, and it looks broken.
+- A lead that splits a marking (belly vs back) must not poke past the boundary into the next region. Start and end it exactly on the boundary lead.
+- Interior leads are **curves that follow the form**, like arcs around a round belly or lines along a back. Never use straight parallel stripes.
+- Markings sit where the real animal has them, as one clean shape each (for example the emperor penguin's gold band from behind the eye down to the chest). Check that a marking can't be misread as a mouth, an eye or a hole.
+
+**Secondary symbols (dove, crown, arrows, palm...)**
+- The subject is the hero. Extra symbols go in the **two shoulders beside the hole collar**, the only free space. Anything under the collar steals height and shrinks the subject a lot.
+- A symbol needs ~6 mm to read. Pick the version of it that **reads at tiny size**:
+  - A dove in profile with its wings raised reads. A front-on dove with spread wings looks like a moth.
+  - A crown with three pearl points reads. A martyr's palm frond looks like a leaf.
+- Keep symbols ~0.5 mm or more clear of the subject's outline so the two silhouettes don't merge.
+- Check placement numerically. The builder centres the bounding box of everything, so a symbol sticking out on one side shoves the subject sideways and off the bottom ring. Aim for a scale at least ~95% of the subject alone, with the subject still resting on the ring. Sweep a few positions if needed.
+
+**Zoom checklist (at ~4000 px)**
+- Head: eye placed on the head (not floating), beak/snout joined cleanly, no odd lens-shaped pieces.
+- Ends: limb tips, feet and tails are smooth with no wobbly outlines or spikes.
+- Leads: no dangling ends, no stubs, no slivers thinner than about two lead widths.
+- Textures: no texture crammed into a tiny pane, and no lone texture fragment in an otherwise empty pane.
+- Misreadings: name anything the design could be mistaken for (hat, moth, tulip, leaf, mouth). If something comes to mind, fix it.
 
 ## Rules for the output (the build enforces these)
 

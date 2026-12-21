@@ -6,6 +6,8 @@ top. It's built for a 50 W galvo laser running in line mode.
 
 ![snail example](examples/snail-preview.png)
 
+Browse every finished design in the [examples gallery](examples/README.md).
+
 The default style is a one-colour Catholic stained-glass rose window:
 - bold leads
 - heraldic hatching standing in for glass colours
@@ -43,7 +45,7 @@ scripts/build.py            build one subject -> SVG + preview
 scripts/validate.py         check any SVG against the medallion limits
 subjects/snail.py           the reference design
 subjects/_template.py       minimal example to copy for a new subject
-examples/                   reference output
+examples/                   finished designs (SVG + preview), gallery in examples/README.md
 ```
 
 ## Medallion facts (from `config/medallion.json`)
