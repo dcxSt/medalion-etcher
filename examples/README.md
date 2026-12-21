@@ -45,19 +45,25 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Daniel's den: the lions fall asleep during his lecture on circles.</sub>
 </td>
 <td align="center" width="25%">
+<a href="archimedes-fox-syracuse-preview.png"><img src="archimedes-fox-syracuse-preview.png" width="200" alt="archimedes-fox-syracuse"></a><br>
+<b>archimedes-fox-syracuse</b><br>
+<sub><a href="archimedes-fox-syracuse.svg">archimedes-fox-syracuse.svg</a><br><a href="archimedes-fox-syracuse-preview.png">archimedes-fox-syracuse-preview.png</a></sub><br>
+<sub>Reverse: martyred at Syracuse. "Do not disturb my circles."</sub>
+</td>
+<td align="center" width="25%">
 <a href="bartholomew-giraffe-preview.png"><img src="bartholomew-giraffe-preview.png" width="200" alt="bartholomew-giraffe"></a><br>
 <b>bartholomew-giraffe</b><br>
 <sub><a href="bartholomew-giraffe.svg">bartholomew-giraffe.svg</a><br><a href="bartholomew-giraffe-preview.png">bartholomew-giraffe-preview.png</a></sub><br>
 <sub>Noah's Ark: keeping watch from the roof hatch as the dove returns.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="bonifacius-sloth-preview.png"><img src="bonifacius-sloth-preview.png" width="200" alt="bonifacius-sloth"></a><br>
 <b>bonifacius-sloth</b><br>
 <sub><a href="bonifacius-sloth.svg">bonifacius-sloth.svg</a><br><a href="bonifacius-sloth-preview.png">bonifacius-sloth-preview.png</a></sub><br>
 <sub>Eden: politely declining the serpent's apple.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="caspar-camel-preview.png"><img src="caspar-camel-preview.png" width="200" alt="caspar-camel"></a><br>
 <b>caspar-camel</b><br>
@@ -65,10 +71,24 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>The fourth magus, following the Star of Bethlehem.</sub>
 </td>
 <td align="center" width="25%">
+<a href="caspar-camel-needle-preview.png"><img src="caspar-camel-needle-preview.png" width="200" alt="caspar-camel-needle"></a><br>
+<b>caspar-camel-needle</b><br>
+<sub><a href="caspar-camel-needle.svg">caspar-camel-needle.svg</a><br><a href="caspar-camel-needle-preview.png">caspar-camel-needle-preview.png</a></sub><br>
+<sub>Reverse: through the eye of a needle. "Snug."</sub>
+</td>
+<td align="center" width="25%">
 <a href="cornelius-capybara-preview.png"><img src="cornelius-capybara-preview.png" width="200" alt="cornelius-capybara"></a><br>
 <b>cornelius-capybara</b><br>
 <sub><a href="cornelius-capybara.svg">cornelius-capybara.svg</a><br><a href="cornelius-capybara-preview.png">cornelius-capybara-preview.png</a></sub><br>
 <sub>Jonah's whale: Brother Cornelius, unbothered, in its open mouth.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="cornelius-capybara-hierapolis-preview.png"><img src="cornelius-capybara-hierapolis-preview.png" width="200" alt="cornelius-capybara-hierapolis"></a><br>
+<b>cornelius-capybara-hierapolis</b><br>
+<sub><a href="cornelius-capybara-hierapolis.svg">cornelius-capybara-hierapolis.svg</a><br><a href="cornelius-capybara-hierapolis-preview.png">cornelius-capybara-hierapolis-preview.png</a></sub><br>
+<sub>Reverse: dying of contentment in the hot springs of Hierapolis.</sub>
 </td>
 <td align="center" width="25%">
 <a href="hezekiah-hedgehog-preview.png"><img src="hezekiah-hedgehog-preview.png" width="200" alt="hezekiah-hedgehog"></a><br>
@@ -89,9 +109,9 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 
 ### Archimedes the Arctic Fox
 
-<a href="archimedes-fox-preview.png"><img src="archimedes-fox-preview.png" width="130" alt="archimedes-fox"></a>
+<a href="archimedes-fox-preview.png"><img src="archimedes-fox-preview.png" width="130" alt="archimedes-fox"></a> <a href="archimedes-fox-syracuse-preview.png"><img src="archimedes-fox-syracuse-preview.png" width="130" alt="archimedes-fox-syracuse"></a>
 
-[archimedes-fox.svg](archimedes-fox.svg)
+[archimedes-fox.svg](archimedes-fox.svg) · [archimedes-fox-syracuse.svg](archimedes-fox-syracuse.svg)
 
 A geometer of the far north, Archimedes wandered south looking for a perfect circle, and found one in the mouth of a Babylonian lions' den. Thrown in alongside Daniel for declining to pray to King Darius, he spent the whole night explaining the area of a circle to the lions until every one of them fell asleep, and in the morning he and Daniel walked out without a scratch. He settled at last on the beach at Syracuse, drawing circles in the wet sand, and was martyred there in the 287th year of our Lord by a Roman soldier who stepped on his diagrams. His last words were "Do not disturb my circles." Patron of mathematicians, insomniacs, and anyone explaining something to an audience that has stopped listening.
 
@@ -113,17 +133,17 @@ The only creature in Eden offered the apple who said no: not from virtue, but be
 
 ### Caspar the Camel
 
-<a href="caspar-camel-preview.png"><img src="caspar-camel-preview.png" width="130" alt="caspar-camel"></a>
+<a href="caspar-camel-preview.png"><img src="caspar-camel-preview.png" width="130" alt="caspar-camel"></a> <a href="caspar-camel-needle-preview.png"><img src="caspar-camel-needle-preview.png" width="130" alt="caspar-camel-needle"></a>
 
-[caspar-camel.svg](caspar-camel.svg)
+[caspar-camel.svg](caspar-camel.svg) · [caspar-camel-needle.svg](caspar-camel-needle.svg)
 
 Tradition says there were three wise men; the camels have always maintained there were four wise beings and three passengers. Caspar navigated by the star, carried the gold (and quietly the frankincense too, since the man assigned to it kept losing it), and was the only one who thought asking King Herod for directions was a bad idea. In his old age he gave away every coin he had ever carried, and in the 51st year of our Lord, at Antioch, became the first camel ever to pass through the eye of a needle, which he described as "snug". Patron of navigators, couriers, and anyone who did all the work on a group project.
 
 ### Brother Cornelius the Capybara
 
-<a href="cornelius-capybara-preview.png"><img src="cornelius-capybara-preview.png" width="130" alt="cornelius-capybara"></a>
+<a href="cornelius-capybara-preview.png"><img src="cornelius-capybara-preview.png" width="130" alt="cornelius-capybara"></a> <a href="cornelius-capybara-hierapolis-preview.png"><img src="cornelius-capybara-hierapolis-preview.png" width="130" alt="cornelius-capybara-hierapolis"></a>
 
-[cornelius-capybara.svg](cornelius-capybara.svg)
+[cornelius-capybara.svg](cornelius-capybara.svg) · [cornelius-capybara-hierapolis.svg](cornelius-capybara-hierapolis.svg)
 
 The calmest creature in the Levant, Cornelius went along with Jonah as moral support, or was possibly mistaken for luggage. In the belly of the great fish he founded the Order of the Damp Contemplatives, whose rule is three days of silence and a warm bath, and the whale was so moved that it delivered him to Nineveh personally. He spent his old age in the hot springs of Hierapolis (Colossians 4:13), where birds, a tortoise and one very small monkey rested on him while he contemplated. He died of contentment in the 141st year of our Lord, having refused for nine years to leave the water. His feast is kept by sitting in warm water and saying nothing.
 
