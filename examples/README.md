@@ -116,6 +116,84 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="hezekiah-hedgehog-manna.svg">hezekiah-hedgehog-manna.svg</a><br><a href="hezekiah-hedgehog-manna-preview.png">hezekiah-hedgehog-manna-preview.png</a></sub><br>
 <sub>Reverse: gathering manna in the wilderness by rolling in it.</sub>
 </td>
+<td align="center" width="25%">
+<a href="lupo-wolf-preview.png"><img src="lupo-wolf-preview.png" width="200" alt="lupo-wolf"></a><br>
+<b>lupo-wolf</b><br>
+<sub><a href="lupo-wolf.svg">lupo-wolf.svg</a><br><a href="lupo-wolf-preview.png">lupo-wolf-preview.png</a></sub><br>
+<sub>The wolf of Gubbio puts his paw in the friar's hand.</sub>
+</td>
+<td align="center" width="25%">
+<a href="lupo-wolf-sheepskin-preview.png"><img src="lupo-wolf-sheepskin-preview.png" width="200" alt="lupo-wolf-sheepskin"></a><br>
+<b>lupo-wolf-sheepskin</b><br>
+<sub><a href="lupo-wolf-sheepskin.svg">lupo-wolf-sheepskin.svg</a><br><a href="lupo-wolf-sheepskin-preview.png">lupo-wolf-sheepskin-preview.png</a></sub><br>
+<sub>Reverse: retired, in an unconvincing sheepskin.</sub>
+</td>
+<td align="center" width="25%">
+<a href="gallus-rooster-preview.png"><img src="gallus-rooster-preview.png" width="200" alt="gallus-rooster"></a><br>
+<b>gallus-rooster</b><br>
+<sub><a href="gallus-rooster.svg">gallus-rooster.svg</a><br><a href="gallus-rooster-preview.png">gallus-rooster-preview.png</a></sub><br>
+<sub>Dawn in the high priest's courtyard.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="gallus-rooster-steeple-preview.png"><img src="gallus-rooster-steeple-preview.png" width="200" alt="gallus-rooster-steeple"></a><br>
+<b>gallus-rooster-steeple</b><br>
+<sub><a href="gallus-rooster-steeple.svg">gallus-rooster-steeple.svg</a><br><a href="gallus-rooster-steeple-preview.png">gallus-rooster-steeple-preview.png</a></sub><br>
+<sub>Reverse: the first weathercock on the first steeple.</sub>
+</td>
+<td align="center" width="25%">
+<a href="methuselah-tortoise-preview.png"><img src="methuselah-tortoise-preview.png" width="200" alt="methuselah-tortoise"></a><br>
+<b>methuselah-tortoise</b><br>
+<sub><a href="methuselah-tortoise.svg">methuselah-tortoise.svg</a><br><a href="methuselah-tortoise-preview.png">methuselah-tortoise-preview.png</a></sub><br>
+<sub>Watching the sun and moon set in the sky on the fourth day.</sub>
+</td>
+<td align="center" width="25%">
+<a href="methuselah-tortoise-jerusalem-preview.png"><img src="methuselah-tortoise-jerusalem-preview.png" width="200" alt="methuselah-tortoise-jerusalem"></a><br>
+<b>methuselah-tortoise-jerusalem</b><br>
+<sub><a href="methuselah-tortoise-jerusalem.svg">methuselah-tortoise-jerusalem.svg</a><br><a href="methuselah-tortoise-jerusalem-preview.png">methuselah-tortoise-jerusalem-preview.png</a></sub><br>
+<sub>Reverse: arriving at the New Jerusalem, a little late.</sub>
+</td>
+<td align="center" width="25%">
+<a href="ignatius-octopus-preview.png"><img src="ignatius-octopus-preview.png" width="200" alt="ignatius-octopus"></a><br>
+<b>ignatius-octopus</b><br>
+<sub><a href="ignatius-octopus.svg">ignatius-octopus.svg</a><br><a href="ignatius-octopus-preview.png">ignatius-octopus-preview.png</a></sub><br>
+<sub>Front row at Saint Anthony's sermon to the fishes.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="ignatius-octopus-scriptorium-preview.png"><img src="ignatius-octopus-scriptorium-preview.png" width="200" alt="ignatius-octopus-scriptorium"></a><br>
+<b>ignatius-octopus-scriptorium</b><br>
+<sub><a href="ignatius-octopus-scriptorium.svg">ignatius-octopus-scriptorium.svg</a><br><a href="ignatius-octopus-scriptorium-preview.png">ignatius-octopus-scriptorium-preview.png</a></sub><br>
+<sub>Reverse: copying four gospels at once, in his own ink.</sub>
+</td>
+<td align="center" width="25%">
+<a href="khepri-scarab-preview.png"><img src="khepri-scarab-preview.png" width="200" alt="khepri-scarab"></a><br>
+<b>khepri-scarab</b><br>
+<sub><a href="khepri-scarab.svg">khepri-scarab.svg</a><br><a href="khepri-scarab-preview.png">khepri-scarab-preview.png</a></sub><br>
+<sub>Holding the sun still over Gibeon.</sub>
+</td>
+<td align="center" width="25%">
+<a href="khepri-scarab-sundial-preview.png"><img src="khepri-scarab-sundial-preview.png" width="200" alt="khepri-scarab-sundial"></a><br>
+<b>khepri-scarab-sundial</b><br>
+<sub><a href="khepri-scarab-sundial.svg">khepri-scarab-sundial.svg</a><br><a href="khepri-scarab-sundial-preview.png">khepri-scarab-sundial-preview.png</a></sub><br>
+<sub>Reverse: rolling it back ten degrees on the sundial of Ahaz.</sub>
+</td>
+<td align="center" width="25%">
+<a href="prudentia-spider-preview.png"><img src="prudentia-spider-preview.png" width="200" alt="prudentia-spider"></a><br>
+<b>prudentia-spider</b><br>
+<sub><a href="prudentia-spider.svg">prudentia-spider.svg</a><br><a href="prudentia-spider-preview.png">prudentia-spider-preview.png</a></sub><br>
+<sub>Spinning the web that hid the Holy Family.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="prudentia-spider-palace-preview.png"><img src="prudentia-spider-palace-preview.png" width="200" alt="prudentia-spider-palace"></a><br>
+<b>prudentia-spider-palace</b><br>
+<sub><a href="prudentia-spider-palace.svg">prudentia-spider-palace.svg</a><br><a href="prudentia-spider-palace-preview.png">prudentia-spider-palace-preview.png</a></sub><br>
+<sub>Reverse: in kings' palaces, behind Solomon's throne.</sub>
+</td>
 </tr>
 </table>
 
@@ -168,3 +246,51 @@ The calmest creature in the Levant, Cornelius went along with Jonah as moral sup
 [hezekiah-hedgehog.svg](hezekiah-hedgehog.svg) · [hezekiah-hedgehog-manna.svg](hezekiah-hedgehog-manna.svg)
 
 Small, prickly and chronically underestimated, Hezekiah was walking point when Moses raised the staff. Being low to the ground he was first onto the seabed, and he spent the whole crossing pointing out interesting fish to anyone who would listen. In the wilderness of Sin, when bread fell from heaven, he gathered more manna than anyone by the simple method of rolling in it, and fed his tribe from his spines for forty years. He was martyred in the 302nd year of our Lord under the emperor Diocletian, who sat on him; Diocletian is remembered fondly by neither hedgehogs nor historians. Patron of the overlooked, the low to the ground, and people who bring snacks.
+
+### Frater Lupo the Wolf
+
+<a href="lupo-wolf-preview.png"><img src="lupo-wolf-preview.png" width="130" alt="lupo-wolf"></a> <a href="lupo-wolf-sheepskin-preview.png"><img src="lupo-wolf-sheepskin-preview.png" width="130" alt="lupo-wolf-sheepskin"></a>
+
+[lupo-wolf.svg](lupo-wolf.svg) · [lupo-wolf-sheepskin.svg](lupo-wolf-sheepskin.svg)
+
+Frater Lupo terrorised the hill town of Gubbio until the year 1220, when a small barefoot friar walked out of the gate and offered him a deal: three meals a day, paid for by the town, in exchange for good behaviour. Lupo put his paw in the friar's hand and kept the bargain for two years, becoming the best-fed and best-mannered wolf in Umbria. In later life, worried that his reputation still frightened the lambs, he took to wearing a sheepskin to the pasture; the sheep were not fooled for a moment, but they appreciated the effort. He died of old age, much mourned, and the town gave him a proper burial. Patron of reformed characters and of people who are trying their best.
+
+### Gallus the Rooster
+
+<a href="gallus-rooster-preview.png"><img src="gallus-rooster-preview.png" width="130" alt="gallus-rooster"></a> <a href="gallus-rooster-steeple-preview.png"><img src="gallus-rooster-steeple-preview.png" width="130" alt="gallus-rooster-steeple"></a>
+
+[gallus-rooster.svg](gallus-rooster.svg) · [gallus-rooster-steeple.svg](gallus-rooster-steeple.svg)
+
+Gallus crowed at dawn in the courtyard of the high priest on the morning a frightened fisherman denied three times that he knew his friend, and was mortified to learn later what his crowing had meant. He has been trying to make up for it ever since. In the ninth century Pope Nicholas I ordered a rooster put on top of every church steeple as a reminder of that morning, and Gallus volunteered for the first one; he has been turning in the wind and crowing at sunrise ever since. Patron of early risers, of reminders, and of those who repent.
+
+### Methuselah the Tortoise
+
+<a href="methuselah-tortoise-preview.png"><img src="methuselah-tortoise-preview.png" width="130" alt="methuselah-tortoise"></a> <a href="methuselah-tortoise-jerusalem-preview.png"><img src="methuselah-tortoise-jerusalem-preview.png" width="130" alt="methuselah-tortoise-jerusalem"></a>
+
+[methuselah-tortoise.svg](methuselah-tortoise.svg) · [methuselah-tortoise-jerusalem.svg](methuselah-tortoise-jerusalem.svg)
+
+Methuselah was there on the fourth day of Creation when the sun, the moon and the stars were set in the sky, and he has been walking ever since. He is not to be confused with the man of the same name who lived nine hundred and sixty-nine years, whom he regarded as a youngster. He set out for the New Jerusalem the moment it was promised and expects to arrive, by his own calculation, just after it opens; he would like everyone to keep a seat for him. Patron of the long-lived, of the patient, of geologists, and of anyone who is still on their way.
+
+### Ignatius the Octopus
+
+<a href="ignatius-octopus-preview.png"><img src="ignatius-octopus-preview.png" width="130" alt="ignatius-octopus"></a> <a href="ignatius-octopus-scriptorium-preview.png"><img src="ignatius-octopus-scriptorium-preview.png" width="130" alt="ignatius-octopus-scriptorium"></a>
+
+[ignatius-octopus.svg](ignatius-octopus.svg) · [ignatius-octopus-scriptorium.svg](ignatius-octopus-scriptorium.svg)
+
+When Saint Anthony of Padua preached to the fishes at Rimini in 1222, because the townspeople would not listen to him, the fishes lined up in rows with their heads out of the water, and the one in the front row taking notes was Ignatius. So moved was he that he entered a monastery as a scribe, where he copied four gospels at once in his own ink, never needing an inkpot, and produced more manuscripts than the rest of the scriptorium together. He signed none of them. Patron of scribes, of multitaskers, of preachers to empty churches, and of those who take notes.
+
+### Khepri the Scarab
+
+<a href="khepri-scarab-preview.png"><img src="khepri-scarab-preview.png" width="130" alt="khepri-scarab"></a> <a href="khepri-scarab-sundial-preview.png"><img src="khepri-scarab-sundial-preview.png" width="130" alt="khepri-scarab-sundial"></a>
+
+[khepri-scarab.svg](khepri-scarab.svg) · [khepri-scarab-sundial.svg](khepri-scarab-sundial.svg)
+
+The Egyptians believed a scarab rolled the sun across the sky every day, and Khepri never corrected them, because it was true. On the day Joshua commanded 'Sun, stand thou still upon Gibeon', Khepri dug in his heels and held it for a whole day, which put his back out for a century. When King Hezekiah asked for a sign that he would recover from his illness, Khepri rolled the sun back ten degrees on the sundial of Ahaz, which no other beetle has ever attempted. Patron of those who hold things up, of timekeepers, and of heavy lifting.
+
+### Prudentia the Spider
+
+<a href="prudentia-spider-preview.png"><img src="prudentia-spider-preview.png" width="130" alt="prudentia-spider"></a> <a href="prudentia-spider-palace-preview.png"><img src="prudentia-spider-palace-preview.png" width="130" alt="prudentia-spider-palace"></a>
+
+[prudentia-spider.svg](prudentia-spider.svg) · [prudentia-spider-palace.svg](prudentia-spider-palace.svg)
+
+When King Herod's soldiers were searching for the child, a family fleeing to Egypt hid in a cave by the road, and Prudentia spun a web across the entrance so quickly and so thickly that the soldiers took one look and said nobody could have gone in there for weeks. She has carried a cross on her back ever since. In old age she retired to the palace of Solomon where, as the Proverbs say, the spider takes hold with her hands and is in kings' palaces; she spun the finest web in Jerusalem behind the ivory throne, and the king was wise enough to leave it. Patron of hiding places, of weavers, of the patient, and of uninvited residents.
