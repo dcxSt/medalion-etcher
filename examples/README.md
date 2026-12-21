@@ -74,7 +74,7 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <a href="bonifacius-sloth-gate-preview.png"><img src="bonifacius-sloth-gate-preview.png" width="200" alt="bonifacius-sloth-gate"></a><br>
 <b>bonifacius-sloth-gate</b><br>
 <sub><a href="bonifacius-sloth-gate.svg">bonifacius-sloth-gate.svg</a><br><a href="bonifacius-sloth-gate-preview.png">bonifacius-sloth-gate-preview.png</a></sub><br>
-<sub>Reverse (draft, needs a polish pass): still leaving Eden as the flaming sword guards the gate.</sub>
+<sub>Reverse: still leaving Eden as the flaming sword guards the gate.</sub>
 </td>
 <td align="center" width="25%">
 <a href="caspar-camel-preview.png"><img src="caspar-camel-preview.png" width="200" alt="caspar-camel"></a><br>
