@@ -1,54 +1,1073 @@
 {
-  "_comment": "Source for examples/README.md. Edit this, then run: python3 scripts/gallery.py. Coins whose SVG is not in examples/ yet are skipped, so legends can name coins that are still in progress.",
+  "_comment": "Source for examples/README.md. Edit this, then run: python3 scripts/gallery.py. Coins whose SVG is not in examples/ yet are skipped (and so are legends with no coin yet). Legends may carry design briefs: 'look' (how the animal looks), 'front' and 'reverse' (the two scenes).",
   "coins": [
-    {"name": "snail", "caption": "The reference design."},
-    {"name": "snail02-the-good", "caption": "Gazing up as the Holy Spirit descends as a dove."},
-    {"name": "snail03-the-persecuted", "caption": "Martyr snail: arrows in the shell, crown of life above."},
-    {"name": "penguin-holy", "caption": "Emperor penguin in prayer in shafts of light, with sea, ice floe and a whimsical iceberg."},
-    {"name": "penguin-miracle", "caption": "The holy penguin multiplies the fish for a crowd of penguins."},
-    {"name": "archimedes-fox", "caption": "Daniel's den: the lions fall asleep during his lecture on circles."},
-    {"name": "archimedes-fox-syracuse", "caption": "Reverse: martyred at Syracuse. \"Do not disturb my circles.\""},
-    {"name": "bartholomew-giraffe", "caption": "Noah's Ark: keeping watch from the roof hatch as the dove returns."},
-    {"name": "bartholomew-giraffe-babel", "caption": "Reverse: the only one who understood everyone at Babel."},
-    {"name": "bonifacius-sloth", "caption": "Eden: politely declining the serpent's apple."},
-    {"name": "bonifacius-sloth-gate", "caption": "Reverse (draft, needs a polish pass): still leaving Eden as the flaming sword guards the gate."},
-    {"name": "caspar-camel", "caption": "The fourth magus, following the Star of Bethlehem."},
-    {"name": "caspar-camel-needle", "caption": "Reverse: through the eye of a needle. \"Snug.\""},
-    {"name": "cornelius-capybara", "caption": "Jonah's whale: Brother Cornelius, unbothered, in its open mouth."},
-    {"name": "cornelius-capybara-hierapolis", "caption": "Reverse: dying of contentment in the hot springs of Hierapolis."},
-    {"name": "hezekiah-hedgehog", "caption": "The Red Sea parts; Hezekiah leads with his crook."},
-    {"name": "hezekiah-hedgehog-manna", "caption": "Reverse: gathering manna in the wilderness by rolling in it."}
+    {
+      "name": "snail",
+      "caption": "The reference design."
+    },
+    {
+      "name": "snail02-the-good",
+      "caption": "Gazing up as the Holy Spirit descends as a dove."
+    },
+    {
+      "name": "snail03-the-persecuted",
+      "caption": "Martyr snail: arrows in the shell, crown of life above."
+    },
+    {
+      "name": "penguin-holy",
+      "caption": "Emperor penguin in prayer in shafts of light, with sea, ice floe and a whimsical iceberg."
+    },
+    {
+      "name": "penguin-miracle",
+      "caption": "The holy penguin multiplies the fish for a crowd of penguins."
+    },
+    {
+      "name": "archimedes-fox",
+      "caption": "Daniel's den: the lions fall asleep during his lecture on circles."
+    },
+    {
+      "name": "archimedes-fox-syracuse",
+      "caption": "Reverse: martyred at Syracuse. \"Do not disturb my circles.\""
+    },
+    {
+      "name": "bartholomew-giraffe",
+      "caption": "Noah's Ark: keeping watch from the roof hatch as the dove returns."
+    },
+    {
+      "name": "bartholomew-giraffe-babel",
+      "caption": "Reverse: the only one who understood everyone at Babel."
+    },
+    {
+      "name": "bonifacius-sloth",
+      "caption": "Eden: politely declining the serpent's apple."
+    },
+    {
+      "name": "bonifacius-sloth-gate",
+      "caption": "Reverse (draft, needs a polish pass): still leaving Eden as the flaming sword guards the gate."
+    },
+    {
+      "name": "caspar-camel",
+      "caption": "The fourth magus, following the Star of Bethlehem."
+    },
+    {
+      "name": "caspar-camel-needle",
+      "caption": "Reverse: through the eye of a needle. \"Snug.\""
+    },
+    {
+      "name": "cornelius-capybara",
+      "caption": "Jonah's whale: Brother Cornelius, unbothered, in its open mouth."
+    },
+    {
+      "name": "cornelius-capybara-hierapolis",
+      "caption": "Reverse: dying of contentment in the hot springs of Hierapolis."
+    },
+    {
+      "name": "hezekiah-hedgehog",
+      "caption": "The Red Sea parts; Hezekiah leads with his crook."
+    },
+    {
+      "name": "hezekiah-hedgehog-manna",
+      "caption": "Reverse: gathering manna in the wilderness by rolling in it."
+    },
+    {
+      "name": "lupo-wolf",
+      "caption": "The wolf of Gubbio puts his paw in the friar's hand."
+    },
+    {
+      "name": "lupo-wolf-sheepskin",
+      "caption": "Reverse: retired, in an unconvincing sheepskin."
+    },
+    {
+      "name": "agnes-lamb",
+      "caption": "The lost sheep, about to be fetched."
+    },
+    {
+      "name": "agnes-lamb-seals",
+      "caption": "Reverse: the Lamb on the book of seven seals."
+    },
+    {
+      "name": "gregory-goat",
+      "caption": "The scapegoat, delighted to have the day off."
+    },
+    {
+      "name": "gregory-goat-judgement",
+      "caption": "Reverse: sneaking in among the sheep in a woolly jumper."
+    },
+    {
+      "name": "bovina-ox",
+      "caption": "Ploughing with an angel while the farmer is at Mass."
+    },
+    {
+      "name": "bovina-ox-evangelist",
+      "caption": "Reverse: promoted to Saint Luke's winged ox."
+    },
+    {
+      "name": "barnabas-donkey",
+      "caption": "Balaam's donkey, who saw the angel first."
+    },
+    {
+      "name": "barnabas-donkey-palms",
+      "caption": "Reverse: Palm Sunday, over a road of branches."
+    },
+    {
+      "name": "prudence-pig",
+      "caption": "The one Gadarene pig who looked before she leapt."
+    },
+    {
+      "name": "prudence-pig-anthony",
+      "caption": "Reverse: Saint Anthony's pig, with her bell."
+    },
+    {
+      "name": "ursus-bear",
+      "caption": "Carrying the bishop's luggage over the Alps."
+    },
+    {
+      "name": "ursus-bear-firewood",
+      "caption": "Reverse: firewood for the hermit Gall, paid in bread."
+    },
+    {
+      "name": "cuthbert-otter",
+      "caption": "Praying afloat in the North Sea off Lindisfarne."
+    },
+    {
+      "name": "cuthbert-otter-nets",
+      "caption": "Reverse: helping haul the miraculous catch."
+    },
+    {
+      "name": "hubert-stag",
+      "caption": "Good Friday in the Ardennes: the cross between his antlers."
+    },
+    {
+      "name": "hubert-stag-brook",
+      "caption": "Reverse: as the hart panteth after the water brooks."
+    },
+    {
+      "name": "behemoth-hippo",
+      "caption": "Behold now behemoth, eating grass like an ox."
+    },
+    {
+      "name": "behemoth-hippo-nile",
+      "caption": "Reverse: ferrying the flight into Egypt across the Nile."
+    },
+    {
+      "name": "ezekiel-bat",
+      "caption": "Living in a cast-off idol, as Isaiah foretold."
+    },
+    {
+      "name": "ezekiel-bat-lazarus",
+      "caption": "Reverse: Lazarus, come forth (the bat came first)."
+    },
+    {
+      "name": "zacchaeus-raccoon",
+      "caption": "Too short to see, so up the sycamore."
+    },
+    {
+      "name": "zacchaeus-raccoon-fourfold",
+      "caption": "Reverse: giving it all back, four times over."
+    },
+    {
+      "name": "ambrose-mole",
+      "caption": "Tending the roots of the mustard seed."
+    },
+    {
+      "name": "ambrose-mole-jericho",
+      "caption": "Reverse: Jericho falls (he says he dug under it)."
+    },
+    {
+      "name": "fidelis-dog",
+      "caption": "Bringing bread to Saint Roch in the forest."
+    },
+    {
+      "name": "fidelis-dog-tobias",
+      "caption": "Reverse: on the road with Tobias and an archangel."
+    },
+    {
+      "name": "theodora-cat",
+      "caption": "Under the table at the Last Supper, waiting for fish."
+    },
+    {
+      "name": "theodora-cat-manger",
+      "caption": "Reverse: keeping the manger warm, which is how tabbies got their M."
+    },
+    {
+      "name": "jacob-kangaroo",
+      "caption": "Bethel: hopping up the ladder after the angels."
+    },
+    {
+      "name": "jacob-kangaroo-jabbok",
+      "caption": "Reverse: boxing the angel at the Jabbok."
+    },
+    {
+      "name": "hosea-leopard",
+      "caption": "Trying very hard to change his spots."
+    },
+    {
+      "name": "hosea-leopard-kid",
+      "caption": "Reverse: lying down with the kid instead."
+    },
+    {
+      "name": "eleazar-elephant",
+      "caption": "Carrying the Queen of Sheba's gifts to Solomon."
+    },
+    {
+      "name": "eleazar-elephant-peace",
+      "caption": "Reverse: kneeling in the battle, refusing to charge."
+    },
+    {
+      "name": "thomas-platypus",
+      "caption": "The last animal Adam named, because nobody could decide."
+    },
+    {
+      "name": "thomas-platypus-doubt",
+      "caption": "Reverse: poked by a doubter."
+    },
+    {
+      "name": "hippolyta-horse",
+      "caption": "The road to Damascus: she saw the light first."
+    },
+    {
+      "name": "hippolyta-horse-rider",
+      "caption": "Reverse: the white horse when the heavens open."
+    },
+    {
+      "name": "ruth-mouse",
+      "caption": "Gleaning the barley of Boaz."
+    },
+    {
+      "name": "ruth-mouse-threshing",
+      "caption": "Reverse: asleep on the grain heap, not eating any."
+    },
+    {
+      "name": "nehemiah-meerkat",
+      "caption": "The watchman on the walls of Jerusalem."
+    },
+    {
+      "name": "nehemiah-meerkat-walls",
+      "caption": "Reverse: rebuilding the walls, trowel in one paw, sword in the other."
+    },
+    {
+      "name": "panoplia-pangolin",
+      "caption": "Wearing the whole armour of God."
+    },
+    {
+      "name": "panoplia-pangolin-sling",
+      "caption": "Reverse: mistaken for the fifth smooth stone."
+    },
+    {
+      "name": "euphemia-owl",
+      "caption": "Gethsemane: the only one who stayed awake."
+    },
+    {
+      "name": "euphemia-owl-desert",
+      "caption": "Reverse: the owl of the desert."
+    },
+    {
+      "name": "gallus-rooster",
+      "caption": "Dawn in the high priest's courtyard."
+    },
+    {
+      "name": "gallus-rooster-steeple",
+      "caption": "Reverse: the first weathercock on the first steeple."
+    },
+    {
+      "name": "corvus-raven",
+      "caption": "Bread for Elijah at the brook Cherith."
+    },
+    {
+      "name": "corvus-raven-flood",
+      "caption": "Reverse: the raven who never came back to the Ark."
+    },
+    {
+      "name": "pavo-peacock",
+      "caption": "Arriving on Solomon's ships of Tarshish."
+    },
+    {
+      "name": "pavo-peacock-fountain",
+      "caption": "Reverse: at the fountain of life."
+    },
+    {
+      "name": "sergius-dodo",
+      "caption": "Late for the Ark."
+    },
+    {
+      "name": "sergius-dodo-ascent",
+      "caption": "Reverse: taken up to heaven, with better wings."
+    },
+    {
+      "name": "gabriel-hummingbird",
+      "caption": "At the lily, the day of the Annunciation."
+    },
+    {
+      "name": "gabriel-hummingbird-lilies",
+      "caption": "Reverse: among the lilies of the field."
+    },
+    {
+      "name": "selah-flamingo",
+      "caption": "Thirty-seven years on one leg on a pillar."
+    },
+    {
+      "name": "selah-flamingo-timbrel",
+      "caption": "Reverse: leading the dance with timbrels at the Red Sea."
+    },
+    {
+      "name": "polyglot-parrot",
+      "caption": "Pentecost: he caught a tongue of fire by mistake."
+    },
+    {
+      "name": "polyglot-parrot-psalter",
+      "caption": "Reverse: singing the Psalms in the choir, never flat."
+    },
+    {
+      "name": "patmos-eagle",
+      "caption": "Holding the ink on Patmos."
+    },
+    {
+      "name": "patmos-eagle-wings",
+      "caption": "Reverse: bearing his young on his wings."
+    },
+    {
+      "name": "brendan-puffin",
+      "caption": "Easter morning, on an island that is really a whale."
+    },
+    {
+      "name": "brendan-puffin-iceberg",
+      "caption": "Reverse: the crystal pillar in the sea."
+    },
+    {
+      "name": "hopkins-frog",
+      "caption": "The plague of frogs: he reached the throne."
+    },
+    {
+      "name": "hopkins-frog-jordan",
+      "caption": "Reverse: on his lily pad at the Jordan when the heavens opened."
+    },
+    {
+      "name": "methuselah-tortoise",
+      "caption": "Watching the sun and moon set in the sky on the fourth day."
+    },
+    {
+      "name": "methuselah-tortoise-jerusalem",
+      "caption": "Reverse: arriving at the New Jerusalem, a little late."
+    },
+    {
+      "name": "leviathan-crocodile",
+      "caption": "Canst thou draw out leviathan with a hook? No."
+    },
+    {
+      "name": "leviathan-crocodile-moses",
+      "caption": "Reverse: guarding the basket in the bulrushes."
+    },
+    {
+      "name": "sylvester-viper",
+      "caption": "Malta: he was only trying to get warm."
+    },
+    {
+      "name": "sylvester-viper-ireland",
+      "caption": "Reverse: the last snake out of Ireland, with a packed lunch."
+    },
+    {
+      "name": "lazarus-axolotl",
+      "caption": "Always first into the pool of Bethesda."
+    },
+    {
+      "name": "lazarus-axolotl-naaman",
+      "caption": "Reverse: showing Naaman how to dip seven times."
+    },
+    {
+      "name": "nessa-plesiosaur",
+      "caption": "Saint Columba raises the cross at the River Ness."
+    },
+    {
+      "name": "nessa-plesiosaur-loch",
+      "caption": "Reverse: playing in the loch, as the Psalm says."
+    },
+    {
+      "name": "ignatius-octopus",
+      "caption": "Front row at Saint Anthony's sermon to the fishes."
+    },
+    {
+      "name": "ignatius-octopus-scriptorium",
+      "caption": "Reverse: copying four gospels at once, in his own ink."
+    },
+    {
+      "name": "phineas-pufferfish",
+      "caption": "Caught with the temple tax in his mouth."
+    },
+    {
+      "name": "phineas-pufferfish-tobias",
+      "caption": "Reverse: leaping out of the Tigris at Tobias."
+    },
+    {
+      "name": "nicodemus-crab",
+      "caption": "Born again, by night, into a new shell."
+    },
+    {
+      "name": "nicodemus-crab-camino",
+      "caption": "Reverse: walking the Way of Saint James in a scallop shell."
+    },
+    {
+      "name": "unicornus-narwhal",
+      "caption": "The unicorn of the King James Bible declines the yoke."
+    },
+    {
+      "name": "unicornus-narwhal-marah",
+      "caption": "Reverse: sweetening the bitter waters of Marah."
+    },
+    {
+      "name": "apollonia-bee",
+      "caption": "Out of the strong came forth sweetness."
+    },
+    {
+      "name": "apollonia-bee-grapes",
+      "caption": "Reverse: over the giant grapes of Canaan."
+    },
+    {
+      "name": "mandible-ant",
+      "caption": "Go to the ant, thou sluggard (that's Bonifacius up the tree)."
+    },
+    {
+      "name": "mandible-ant-granary",
+      "caption": "Reverse: advising Joseph on the granaries of Egypt."
+    },
+    {
+      "name": "lucia-firefly",
+      "caption": "Lighting the catacombs for Saint Lucy."
+    },
+    {
+      "name": "lucia-firefly-bushel",
+      "caption": "Reverse: lifting the bushel off the lamp."
+    },
+    {
+      "name": "philomena-butterfly",
+      "caption": "Holy Saturday: a chrysalis by the sealed tomb."
+    },
+    {
+      "name": "philomena-butterfly-easter",
+      "caption": "Reverse: Easter morning, out at the same moment as the stone."
+    },
+    {
+      "name": "khepri-scarab",
+      "caption": "Holding the sun still over Gibeon."
+    },
+    {
+      "name": "khepri-scarab-sundial",
+      "caption": "Reverse: rolling it back ten degrees on the sundial of Ahaz."
+    },
+    {
+      "name": "prudentia-spider",
+      "caption": "Spinning the web that hid the Holy Family."
+    },
+    {
+      "name": "prudentia-spider-palace",
+      "caption": "Reverse: in kings' palaces, behind Solomon's throne."
+    },
+    {
+      "name": "microbus-tardigrade",
+      "caption": "Walking unharmed in the fiery furnace."
+    },
+    {
+      "name": "microbus-tardigrade-stars",
+      "caption": "Reverse: unbothered as the stars fall like figs."
+    }
   ],
   "legends": [
     {
       "title": "Archimedes the Arctic Fox",
-      "coins": ["archimedes-fox", "archimedes-fox-syracuse"],
+      "coins": [
+        "archimedes-fox",
+        "archimedes-fox-syracuse"
+      ],
       "story": "A geometer of the far north, Archimedes wandered south looking for a perfect circle, and found one in the mouth of a Babylonian lions' den. Thrown in alongside Daniel for declining to pray to King Darius, he spent the whole night explaining the area of a circle to the lions until every one of them fell asleep, and in the morning he and Daniel walked out without a scratch. He settled at last on the beach at Syracuse, drawing circles in the wet sand, and was martyred there in the 287th year of our Lord by a Roman soldier who stepped on his diagrams. His last words were \"Do not disturb my circles.\" Patron of mathematicians, insomniacs, and anyone explaining something to an audience that has stopped listening."
     },
     {
       "title": "Bartholomew the Giraffe",
-      "coins": ["bartholomew-giraffe", "bartholomew-giraffe-babel"],
+      "coins": [
+        "bartholomew-giraffe",
+        "bartholomew-giraffe-babel"
+      ],
       "story": "The tallest and most anxious of Noah's passengers, Bartholomew was assigned to the bottom deck through a clerical error, and spent forty days and forty nights with his head out of the roof hatch. This made him the first to see the dove come back with the olive branch, and the last to be believed. When the waters went down he found work on the plain of Shinar, lifting bricks to the top of a tower meant to reach heaven. When the Lord confounded the builders' tongues, Bartholomew, who had never said a word in his life, was the only one unaffected, and he stood at the top of the unfinished tower for some years, patiently waiting for someone to understand him. Patron of lookouts, ceiling painters, and anyone who has been told \"you'll see it when you see it\"."
     },
     {
       "title": "Saint Bonifacius the Sloth",
-      "coins": ["bonifacius-sloth", "bonifacius-sloth-gate"],
+      "coins": [
+        "bonifacius-sloth",
+        "bonifacius-sloth-gate"
+      ],
       "story": "The only creature in Eden offered the apple who said no: not from virtue, but because reaching for it looked like a lot of effort. The serpent spent eleven years offering; Bonifacius took eleven years to decline. When Adam and Eve were driven out and the cherub set a flaming sword at the east gate, Bonifacius was still making his way down the tree, and so became the last creature to leave Eden. Some say he hasn't finished leaving yet. Canonized in 1302 by a council that had meant to get around to it in 803. Patron of procrastinators, and of temptations that arrive too quickly to be bothered with."
     },
     {
       "title": "Caspar the Camel",
-      "coins": ["caspar-camel", "caspar-camel-needle"],
+      "coins": [
+        "caspar-camel",
+        "caspar-camel-needle"
+      ],
       "story": "Tradition says there were three wise men; the camels have always maintained there were four wise beings and three passengers. Caspar navigated by the star, carried the gold (and quietly the frankincense too, since the man assigned to it kept losing it), and was the only one who thought asking King Herod for directions was a bad idea. In his old age he gave away every coin he had ever carried, and in the 51st year of our Lord, at Antioch, became the first camel ever to pass through the eye of a needle, which he described as \"snug\". Patron of navigators, couriers, and anyone who did all the work on a group project."
     },
     {
       "title": "Brother Cornelius the Capybara",
-      "coins": ["cornelius-capybara", "cornelius-capybara-hierapolis"],
+      "coins": [
+        "cornelius-capybara",
+        "cornelius-capybara-hierapolis"
+      ],
       "story": "The calmest creature in the Levant, Cornelius went along with Jonah as moral support, or was possibly mistaken for luggage. In the belly of the great fish he founded the Order of the Damp Contemplatives, whose rule is three days of silence and a warm bath, and the whale was so moved that it delivered him to Nineveh personally. He spent his old age in the hot springs of Hierapolis (Colossians 4:13), where birds, a tortoise and one very small monkey rested on him while he contemplated. He died of contentment in the 141st year of our Lord, having refused for nine years to leave the water. His feast is kept by sitting in warm water and saying nothing."
     },
     {
       "title": "Hezekiah the Hedgehog",
-      "coins": ["hezekiah-hedgehog", "hezekiah-hedgehog-manna"],
+      "coins": [
+        "hezekiah-hedgehog",
+        "hezekiah-hedgehog-manna"
+      ],
       "story": "Small, prickly and chronically underestimated, Hezekiah was walking point when Moses raised the staff. Being low to the ground he was first onto the seabed, and he spent the whole crossing pointing out interesting fish to anyone who would listen. In the wilderness of Sin, when bread fell from heaven, he gathered more manna than anyone by the simple method of rolling in it, and fed his tribe from his spines for forty years. He was martyred in the 302nd year of our Lord under the emperor Diocletian, who sat on him; Diocletian is remembered fondly by neither hedgehogs nor historians. Patron of the overlooked, the low to the ground, and people who bring snacks."
+    },
+    {
+      "title": "Frater Lupo the Wolf",
+      "coins": [
+        "lupo-wolf",
+        "lupo-wolf-sheepskin"
+      ],
+      "story": "Frater Lupo terrorised the hill town of Gubbio until the year 1220, when a small barefoot friar walked out of the gate and offered him a deal: three meals a day, paid for by the town, in exchange for good behaviour. Lupo put his paw in the friar's hand and kept the bargain for two years, becoming the best-fed and best-mannered wolf in Umbria. In later life, worried that his reputation still frightened the lambs, he took to wearing a sheepskin to the pasture; the sheep were not fooled for a moment, but they appreciated the effort. He died of old age, much mourned, and the town gave him a proper burial. Patron of reformed characters and of people who are trying their best.",
+      "look": "Grey wolf: long muzzle, upright pointed ears, ruff of thick fur at the neck, lean long legs, bushy tail.",
+      "front": "The wolf of Gubbio (1220): before the walled hill town of Gubbio (stone gate, towers), Lupo solemnly places his paw in a human hand reaching in from the side (brown Franciscan sleeve with a knotted rope cord). The pact.",
+      "reverse": "The wolf in sheep's clothing (Matthew 7:15), in retirement: Lupo on a green hillside wearing an unconvincing sheepskin (a woolly coat with a lamb's-head hood pushed back), among a few real sheep who are clearly not fooled; a shepherd's crook leaning on a fence."
+    },
+    {
+      "title": "Agnes the Lamb",
+      "coins": [
+        "agnes-lamb",
+        "agnes-lamb-seals"
+      ],
+      "story": "Agnes was the hundredth sheep, the one who wandered. She got herself stuck on a ledge above a ravine for most of an afternoon, chewing a thistle and admiring the view, until the shepherd left the ninety-nine to come and fetch her, which she maintains was the plan all along. The other sheep never quite forgave her for the fuss. She went on to be the model for every Lamb of God in every rose window in Christendom, posing for nine centuries of glaziers with a banner tucked under her foreleg, standing on a book she was not allowed to eat. Patron of wanderers, of the easily distracted, and of anyone who has been fetched.",
+      "look": "Young lamb: fleece of curly scalloped wool (big curl panes, not fine texture), clear face, small ears, slim legs with neat hooves.",
+      "front": "The lost sheep (Luke 15:4): Agnes stranded on a rocky ledge among thorn bushes above a ravine at dusk, bleating, as a shepherd's crook reaches down from above to hook her; the ninety-nine as tiny shapes on a far hill.",
+      "reverse": "Agnus Dei (Revelation 5): Agnes standing on the closed book sealed with seven seals, a victory banner (pennant with a cross) on a staff held under her foreleg, a cross-nimbus behind her head, radiance. The classic Lamb of God of a thousand rose windows."
+    },
+    {
+      "title": "Gregory the Goat",
+      "coins": [
+        "gregory-goat",
+        "gregory-goat-judgement"
+      ],
+      "story": "Gregory was chosen as the scapegoat in the Year of the Great Drought, and walked out into the wilderness carrying the sins of all Israel, which he described as surprisingly light. He spent forty pleasant years in the hills of Judea eating whatever he liked. Being a goat he lived long, and being Gregory he spent his last decade practising for the Last Judgement, where he intends to slip into the queue of sheep wearing a woolly jumper. Theologians are divided on whether this will work. Patron of scapegoats, of people who always get the blame, and of optimists.",
+      "look": "Billy goat: backward-curving ridged horns, beard, rectangular-pupil eye, shaggy coat, short upright tail, neat hooves.",
+      "front": "The scapegoat (Leviticus 16): Gregory trotting cheerfully out into the wilderness with a scarlet cord tied between his horns, the camp of tents and the smoke of the tabernacle behind him, bare desert hills ahead. He looks delighted to have the day off.",
+      "reverse": "The sheep and the goats (Matthew 25:32-33): at the Last Judgement the flock is being sorted. Gregory has slipped into the line of sheep wearing a fluffy wool jumper, horns poking through and beard showing; a great hand (or sceptre) points him gently to the other side."
+    },
+    {
+      "title": "Bovina the Ox",
+      "coins": [
+        "bovina-ox",
+        "bovina-ox-evangelist"
+      ],
+      "story": "Bovina belonged to Isidore, a farmer outside Madrid who went to Mass every morning and was therefore always late to the field. His neighbours complained; but each morning, they swore, an angel took the plough and Bovina did the work of three oxen without being asked. She considered this ordinary. On her death she was offered the position of Saint Luke's ox, one of the four living creatures around the throne, a job that came with wings, a halo and a very heavy book, and she has held it ever since. Patron of farmers, of people who cover for their colleagues, and of the victims of punctuality.",
+      "look": "Sturdy ox: wide curved horns, broad muzzle, heavy dewlap and shoulders, cloven hooves, tail with a tuft.",
+      "front": "Saint Isidore's angel plough (Madrid, 12th century): Bovina pulling a wooden plough by herself across a field in neat furrows, guided by a pair of angel's wings and a hand on the plough handle (only wings and hand), while a small chapel stands in the distance (the farmer is at Mass); sunrise.",
+      "reverse": "The winged ox of Saint Luke: Bovina with a great pair of wings and a halo, holding the closed Gospel book between her forehooves, among stars, in the formal pose of the evangelist symbol."
+    },
+    {
+      "title": "Barnabas the Donkey",
+      "coins": [
+        "barnabas-donkey",
+        "barnabas-donkey-palms"
+      ],
+      "story": "Barnabas was the donkey who saw the angel before his rider did, lay down in the road, and was beaten for it three times, after which he said so, out loud, in perfect Moabite. It is the only recorded instance of a donkey winning an argument. Some twelve centuries later, very old indeed, he carried a far more important rider into Jerusalem over a road paved with palm branches, and donkeys have worn the dark cross on their shoulders ever since in memory of that day. Patron of the unheeded, of those who are right too early, and of anyone who has been told to just keep walking.",
+      "look": "Grey donkey: very long ears, pale muzzle and eye rings, a dark cross-shaped stripe across the shoulders and down the back (the donkey's cross), short upright mane, tufted tail.",
+      "front": "Balaam's donkey (Numbers 22): in a narrow vineyard path between two stone walls with vines, Barnabas has lain down and refuses to move, looking up at an angel shown only as great wings and a flaming sword barring the way; the edge of a raised staff and a stirrup at the side (rider implied).",
+      "reverse": "Palm Sunday: Barnabas walking proudly through the gate of Jerusalem over palm fronds and cloaks laid on the road, palm branches waving from the sides; his saddle cloth, a fold of a rider's robe (implied rider)."
+    },
+    {
+      "title": "Prudence the Pig",
+      "coins": [
+        "prudence-pig",
+        "prudence-pig-anthony"
+      ],
+      "story": "Of the two thousand pigs of Gadara, Prudence was the only one who looked before she leapt. When the herd went over the cliff into the sea, she stayed exactly where she was and finished her lunch. Having lost her entire family in one afternoon she took up the religious life and joined Saint Anthony in the Egyptian desert, wearing a bell so he could always find her; the bell and the pig have appeared beside him in every picture since. Patron of the cautious, of those who don't follow the crowd, and of people who read the instructions first.",
+      "look": "Plump pig: round snout disc with nostrils, floppy ears, curly tail, small hooves, bristly hide.",
+      "front": "The Gadarene swine (Mark 5:13): on a grassy cliff top above the Sea of Galilee, the whole herd (small pigs) leaping off into the sea far below with splash rings, while Prudence stands firmly at the edge with her front hooves planted, declining.",
+      "reverse": "Saint Anthony the Abbot's pig: Prudence with a little bell on her collar beside the hermit's cell in the Egyptian desert (stone hut or cave), the T-shaped tau-cross staff leaning against it, a small fire, a palm."
+    },
+    {
+      "title": "Ursus the Bear",
+      "coins": [
+        "ursus-bear",
+        "ursus-bear-firewood"
+      ],
+      "story": "On the road to Rome in the year 724 Ursus ate Bishop Corbinian's packhorse, and the bishop, rather than complain, simply loaded the luggage onto him. Ursus carried it over the Alps, past the customs posts and all the way to the Pope, an experience he described as character-building. Released with a blessing, he wandered north into the forests of Switzerland, where he carried firewood for the hermit Gall in exchange for a loaf of bread a day, and so founded, in a manner of speaking, the Abbey of St Gall. The bear on the arms of Freising still carries the bishop's bags. Patron of porters, of people making amends, and of anyone carrying someone else's luggage.",
+      "look": "Big brown bear: round ears, shoulder hump, heavy body, broad paws with claws, short tail, shaggy fur.",
+      "front": "Saint Corbinian's bear (724): on a winding Alpine pass, Ursus plods along carrying a large pack strapped on his back (bundles, saddlebags, a bishop's crozier tied on top), looking resigned; faceted snowy peaks, the domes of Rome tiny in the far distance.",
+      "reverse": "Saint Gall and the bear: in a fir forest clearing at night, Ursus carrying a log to a campfire beside a hermit's little wooden cell, a loaf of bread waiting on a stump as his wages."
+    },
+    {
+      "title": "Cuthbert the Otter",
+      "coins": [
+        "cuthbert-otter",
+        "cuthbert-otter-nets"
+      ],
+      "story": "When the monk Cuthbert of Lindisfarne went down to the sea each night to pray up to his neck in the freezing water, two otters came out after him and warmed his feet. This is the larger of the two. He picked up the habit himself and prayed afloat on his back every night of his life, paws folded, in all weathers. On a pilgrimage east he once helped the fishermen of Galilee haul in a net so full it began to break, and was paid in fish, which he considers the only sensible currency. Patron of swimmers, of cold feet, and of people who pray in the bath.",
+      "look": "Sleek otter: long body, small round ears, whiskers, webbed paws, thick tapering tail, glossy fur.",
+      "front": "Night vigil at Lindisfarne: the moonlit North Sea with long waves, Cuthbert floating on his back with his paws folded in prayer, the arches of Lindisfarne priory on the island behind him, stars.",
+      "reverse": "The miraculous draught of fishes (Luke 5:6): a fishing boat on the Sea of Galilee, the net bursting with fish, Cuthbert hauling on the rope alongside the fishermen (hands on the rope only), fish spilling everywhere."
+    },
+    {
+      "title": "Hubert the Stag",
+      "coins": [
+        "hubert-stag",
+        "hubert-stag-brook"
+      ],
+      "story": "On Good Friday in the year 683 a nobleman called Hubert went hunting in the Ardennes instead of going to church, and cornered a great stag who turned, looked him in the eye, and displayed a glowing cross between his antlers. Hubert the man became a bishop; Hubert the stag, named in gratitude, became the most famous deer in Europe and spent the rest of his life being unhunted. He grew old by a spring in the mountains, which he said was the only thing he had ever panted after. Patron of hunters, of foresters, and of anyone who has been stopped in their tracks.",
+      "look": "Red deer stag: great branching antlers with many points, neck ruff, noble head, slender legs, short tail.",
+      "front": "The vision of Saint Hubert (Ardennes, Good Friday 683): in a deep forest glade Hubert stands facing us with a radiant cross shining between his antlers; a hunter's horn and a dropped bow lie in the bracken (hunter implied).",
+      "reverse": "'As the hart panteth after the water brooks' (Psalm 42): Hubert drinking from a clear mountain spring that falls over rocks into a pool, ferns around, a mountain behind, ripples on the water."
+    },
+    {
+      "title": "Behemoth the Hippopotamus",
+      "coins": [
+        "behemoth-hippo",
+        "behemoth-hippo-nile"
+      ],
+      "story": "God himself boasted of Behemoth to Job: he eateth grass as an ox, his strength is in his loins, he drinketh up a river and hasteth not. Behemoth took this as a compliment and hasted not for several centuries. He was lying in the Nile near Heliopolis, still not hasting, when a tired family with a donkey came down from Judea fleeing King Herod, and he carried them all across the river on his back without being asked, which the donkey has never stopped talking about. Patron of the large, of the unhurried, and of ferrymen.",
+      "look": "Hippopotamus: massive barrel body, huge broad muzzle, small ears and eyes high on the head, stubby legs, tiny tail, smooth skin.",
+      "front": "'Behold now behemoth... he eateth grass as an ox' (Job 40:15-23): Behemoth lounging in the river Jordan among reeds and lotus, chewing a mouthful of grass, the river visibly lower behind him ('he drinketh up a river'), the mountains of Lebanon behind.",
+      "reverse": "The flight into Egypt: Behemoth ferrying the Holy Family's donkey (with its saddle bundle) across the Nile on his broad back, palms and a pyramid on the far bank, the star above."
+    },
+    {
+      "title": "Ezekiel the Bat",
+      "coins": [
+        "ezekiel-bat",
+        "ezekiel-bat-lazarus"
+      ],
+      "story": "When Isaiah prophesied that the idols of the nations would be thrown to the moles and to the bats, Ezekiel took it literally and spent sixty years living in a golden idol in a ruined temple, which he found comfortable but cold. He moved on to a quiet tomb in Bethany, and was asleep upside down in it on the fourth day when the stone was rolled away and a voice said 'Lazarus, come forth'; Ezekiel came forth first, and has been apologising ever since. Patron of night workers, of the misunderstood, and of anyone who has been woken unexpectedly.",
+      "look": "Fruit bat: membranous wings with long finger bones (the bones make natural leads), big ears, fox-like face, clawed feet, furry body.",
+      "front": "'In that day a man shall cast his idols... to the moles and to the bats' (Isaiah 2:20): Ezekiel hanging upside down from the arm of a toppled golden idol in a ruined temple at night, broken columns, the moon, looking unimpressed.",
+      "reverse": "The raising of Lazarus (John 11): the rock tomb with its round stone rolled away, and Ezekiel bursting out of the dark doorway first, startled, wings spread, a strip of grave-cloth fluttering after him; dawn."
+    },
+    {
+      "title": "Zacchaeus the Raccoon",
+      "coins": [
+        "zacchaeus-raccoon",
+        "zacchaeus-raccoon-fourfold"
+      ],
+      "story": "Zacchaeus was a chief tax collector in Jericho, and a raccoon, and so twice over the most mistrusted creature in town. Too short to see over the crowd, he climbed a sycamore tree to get a look at the teacher passing through, and was invited, to everyone's horror, to host dinner. The next morning he went from door to door giving back four times everything he had ever pocketed, which took most of a year and all of his savings. He kept the mask; he said it was part of who he was. Patron of tax collectors, of the short, and of second chances.",
+      "look": "Raccoon: black eye mask on a pale face, pointed snout, small rounded ears, ringed bushy tail (the rings as alternating panes), nimble hand-like paws.",
+      "front": "Up the sycamore (Luke 19:4): Zacchaeus on a branch of a sycamore-fig in Jericho, peering down over the street (flat roofs, palms, a suggestion of a crowd as heads or hats) at someone passing below.",
+      "reverse": "Restoring fourfold (Luke 19:8): Zacchaeus going from door to door in Jericho returning everything he took, four times over: stacks of coins, cups, sandals, a goose, neatly in fours at a doorstep, his mask a little sheepish."
+    },
+    {
+      "title": "Ambrose the Mole",
+      "coins": [
+        "ambrose-mole",
+        "ambrose-mole-jericho"
+      ],
+      "story": "Ambrose spent his life underground and so saw very little of the history he took part in. He planted the mustard seed of the parable, the least of all seeds, and tended its roots for thirty years until the birds of the air nested in its branches, though he never saw them himself. He also claims, on no evidence whatsoever, that the walls of Jericho fell at the seventh trumpet because he had been digging under them for the previous six days. Patron of gardeners, of the unseen, and of those who quietly do the groundwork while others blow the trumpets.",
+      "look": "Mole: velvety black body, pink pointed snout, huge pink spade-like front claws, tiny eyes, short tail.",
+      "front": "The mustard seed (Matthew 13:31-32): a cut-away view: underground, Ambrose in his tunnels tending the roots of a sprouting mustard plant among soil layers and stones; above ground, a great mustard tree with birds nesting in its branches.",
+      "reverse": "The walls of Jericho (Joshua 6:20): the great walls tumbling apart block by block, rams'-horn trumpets sounding at the side, and Ambrose popping up out of a molehill at the foot of the walls, dusting off his claws."
+    },
+    {
+      "title": "Fidelis the Dog",
+      "coins": [
+        "fidelis-dog",
+        "fidelis-dog-tobias"
+      ],
+      "story": "When the pilgrim Roch caught the plague in 1317 and crawled into the forest to die, a dog he had never met brought him a loaf of bread from his master's table, every day, until he recovered. That was Fidelis. He had been on the road before, as a young dog, when he walked to Media and back with Tobias and a stranger who turned out to be an archangel; he is the only dog in all of scripture who went anywhere on purpose. Patron of faithful friends, of those who bring food to the sick, and of companions on long journeys.",
+      "look": "Scruffy medium hound (brown-and-white, spaniel-ish): floppy ears, collar, earnest face, curled wagging tail.",
+      "front": "Saint Roch's dog (1317): Fidelis trotting through a forest with a loaf of bread in his mouth toward a small woodland hut, where a pilgrim's staff and a scallop-shell hat hang by the door (the sick saint inside).",
+      "reverse": "The journey of Tobias (Tobit 5-6, 11:4): Fidelis walking ahead on the road to Media beside the archangel Raphael (great wings and a staff) and young Tobias carrying a big fish (a hand with the fish); the river Tigris and hills."
+    },
+    {
+      "title": "Theodora the Cat",
+      "coins": [
+        "theodora-cat",
+        "theodora-cat-manger"
+      ],
+      "story": "Theodora was born in a stable in Bethlehem on the same night as the most famous baby in history, and curled up beside him in the straw to keep him warm. His mother stroked her forehead in thanks, and every tabby cat since has carried the letter M there. Thirty-three years later she was found, very old, under the table of an upper room in Jerusalem during a certain supper, waiting for fish; Ghirlandaio painted her there in 1480 on the evidence of eyewitnesses. Patron of cats, of overlooked guests at great occasions, and of anyone who was there and saw everything.",
+      "look": "Tabby cat: striped coat, the tabby 'M' marking on her forehead, ringed tail, pointed ears, whiskers.",
+      "front": "The Last Supper (Ghirlandaio's fresco of 1480 has a cat): under the long table with its hanging white cloth, Theodora sits watching; the table edge above shows bread, a cup and a fish; arched windows behind. No figures, just the table.",
+      "reverse": "The Nativity: Theodora curled in the straw beside the manger, purring to keep the baby warm (manger with swaddling and a small halo), the ox and ass heads in the stable, the star above."
+    },
+    {
+      "title": "Jacob the Kangaroo",
+      "coins": [
+        "jacob-kangaroo",
+        "jacob-kangaroo-jabbok"
+      ],
+      "story": "Jacob slept on a stone at Bethel and dreamed of a ladder reaching to heaven with angels going up and down it, and, being a kangaroo, simply hopped up after them, two rungs at a time. He was sent back down with a blessing and a warning. Years later, at the ford of the Jabbok, a stranger wrestled him all night long; Jacob, being a kangaroo, boxed, and the stranger had to touch his hip to win. He limped ever after and was very proud of it. Patron of boxers, of those who argue with God, and of the restless.",
+      "look": "Red kangaroo: upright on big hind legs, long thick tail, small forearms, long ears, pouch.",
+      "front": "Jacob's ladder (Genesis 28:12): night at Bethel, a stone pillow, and a great ladder rising into heaven (toward the hole), small winged angels going up and down it, and Jacob hopping up the rungs two at a time.",
+      "reverse": "Jacob wrestles the angel (Genesis 32:24): at the ford of the Jabbok at dawn, Jacob in a boxing stance squaring off with an angel shown as great wings and a pair of hands; river stones, the sun rising."
+    },
+    {
+      "title": "Hosea the Leopard",
+      "coins": [
+        "hosea-leopard",
+        "hosea-leopard-kid"
+      ],
+      "story": "Jeremiah asked whether the leopard could change his spots, and Hosea, who was standing within earshot, took it as a challenge. He spent seven years in the Jordan with a scrubbing brush, and every one of his spots is still exactly where it was. Concluding that the prophet had a point, he gave up on changing his appearance and changed his diet instead, and became the first leopard in history to lie down with a kid, a scene Isaiah later wrote up as a prophecy. Patron of the reformed, of those who cannot change how they look, and of vegetarians.",
+      "look": "Leopard: rosette spots (small rings as panes or bold texture), long tail, rounded ears, lean powerful body, whiskers.",
+      "front": "'Can the leopard change his spots?' (Jeremiah 13:23): Hosea standing knee-deep in the Jordan scrubbing at his spots with a brush, soap bubbles around him, the spots very much still there; reeds, a puzzled heron.",
+      "reverse": "The peaceable kingdom (Isaiah 11:6): Hosea lying asleep beside a young goat kid under a spreading tree, both curled up peacefully, flowers, gentle hills."
+    },
+    {
+      "title": "Eleazar the Elephant",
+      "coins": [
+        "eleazar-elephant",
+        "eleazar-elephant-peace"
+      ],
+      "story": "Eleazar carried the Queen of Sheba's gifts to Solomon, a hundred and twenty talents of gold and spices beyond counting, and was so struck by the wisdom of the king that he stayed on in Jerusalem as a palace elephant for some years. Much later, under King Antiochus, he was put in armour, fitted with a fighting tower and driven into battle against the Maccabees; he knelt down in the middle of the field and refused to move, and the battle had to be called off for the day. Patron of conscientious objectors, of those who remember, and of carriers of other people's gifts.",
+      "look": "Asian elephant: domed head, big ears, trunk, tusks, wrinkled skin, round feet, small tufted tail.",
+      "front": "The Queen of Sheba comes to Solomon (1 Kings 10:2): Eleazar at the head of the caravan carrying a canopied howdah piled with gifts (spice jars, gold, gems), arriving at the columned gate of Solomon's Jerusalem.",
+      "reverse": "The elephant who would not fight (1 Maccabees 6): Eleazar in war harness with a wooden fighting tower on his back, kneeling in the middle of the battlefield and refusing to charge, trunk lowered, haloed; spears lying on the ground."
+    },
+    {
+      "title": "Thomas the Platypus",
+      "coins": [
+        "thomas-platypus",
+        "thomas-platypus-doubt"
+      ],
+      "story": "Thomas was the last animal brought to Adam to be named, because nobody, including Adam, could decide what he was. Duck? Beaver? Otter? Adam eventually gave up and left him unnamed for some thousands of years. When naturalists in London were first presented with his skin in 1799 they assumed it was a hoax and searched it for stitches; one of them poked him, which he remembers. He took the name of the apostle who also needed to touch before he would believe. Patron of the improbable, of the hard to categorise, and of honest doubters.",
+      "look": "Platypus: flat duck bill, flat beaver tail, webbed feet, sleek fur, small eyes.",
+      "front": "Adam names the animals (Genesis 2:19-20): Eden with its rivers and trees; a line of named animals walking away, and Thomas presenting himself last; Adam shown only as a hovering hand, finger raised, clearly stumped.",
+      "reverse": "Doubting Thomas (John 20:27): in an upper room with arched windows, a doubtful human hand reaches in to poke Thomas's bill with one finger to check that he is real; Thomas looks patiently affronted."
+    },
+    {
+      "title": "Hippolyta the Horse",
+      "coins": [
+        "hippolyta-horse",
+        "hippolyta-horse-rider"
+      ],
+      "story": "Hippolyta was the mare who carried Saul of Tarsus toward Damascus in the year 34, when a light from heaven struck them both on the road. She reared, he fell, and only one of them was blinded; she maintains that she saw the light first and had the sense to shut her eyes. Retired from persecution work, she was eventually chosen, as the only white horse with relevant experience, to carry the rider called Faithful and True when the heavens open at the end of time. She is waiting at the gate, saddled. Patron of horses, of sudden changes of direction, and of the patient.",
+      "look": "Grey Arabian mare: arched neck, flowing mane and tail (long panes), dished face, slender legs, bridle and saddle.",
+      "front": "The road to Damascus (Acts 9:3): Hippolyta rearing on the road as a blinding light from heaven (from the hole) strikes down; her rider has fallen (only a helmet, a cloak and a sword in the dust); the walls of Damascus in the distance.",
+      "reverse": "The white horse of Revelation (Revelation 19:11): Hippolyta galloping through the opened heavens among clouds and rays, a banner streaming and a crown above the saddle (the rider called Faithful and True implied, not drawn)."
+    },
+    {
+      "title": "Ruth the Field Mouse",
+      "coins": [
+        "ruth-mouse",
+        "ruth-mouse-threshing"
+      ],
+      "story": "Ruth followed her mother-in-law from Moab to Bethlehem because, she said, 'whither thou goest, I will go', and gleaned the leftover barley in the fields of a kind landowner called Boaz, who left extra ears behind on purpose. She stored enough to see the family through the winter, and on the night of the threshing she slept at his feet on the grain heap and did not eat a single kernel, which in a mouse is a miracle of the first order. Patron of gleaners, of immigrants, of mothers-in-law, and of loyalty.",
+      "look": "Field mouse: big round ears, large dark eye, pointed nose with whiskers, long thin tail, small paws; tawny back and pale belly.",
+      "front": "Gleaning in the fields of Boaz (Ruth 2): Ruth among tall barley stalks at harvest, carrying ears of grain bigger than herself, sheaves standing in the field, a sickle lying on the ground, Bethlehem on its hill, sun.",
+      "reverse": "The threshing floor at night (Ruth 3): Ruth asleep on a heap of winnowed grain beside the corner of a sleeper's cloak and a sandal, a winnowing fork leaning on the heap, a full moon and stars."
+    },
+    {
+      "title": "Nehemiah the Meerkat",
+      "coins": [
+        "nehemiah-meerkat",
+        "nehemiah-meerkat-walls"
+      ],
+      "story": "Nehemiah was appointed watchman over Jerusalem, a job for which meerkats are uniquely qualified, and stood on the wall every morning for twelve years without once sitting down. When the exiles came back from Babylon to rebuild the broken walls he organised his whole family into shifts, every one of them building with a trowel in one paw and a sword in the other, and the wall was finished in fifty-two days. Patron of security guards, of builders, of lookouts, and of anyone doing two jobs at once.",
+      "look": "Meerkat: standing bolt upright, dark eye patches, slim body, thin pointed tail, tiny ears, forepaws held up.",
+      "front": "The watchman (Ezekiel 33:6): Nehemiah standing bolt upright on a high stone watchtower on the walls of Jerusalem at dawn, a ram's horn (shofar) raised to sound the alarm, looking out over the desert at an approaching dust cloud.",
+      "reverse": "Rebuilding the walls (Nehemiah 4:17): Nehemiah and a few other meerkats rebuilding the wall of Jerusalem, each with a trowel in one paw and a small sword at the belt; stones, mortar, a gate half finished."
+    },
+    {
+      "title": "Panoplia the Pangolin",
+      "coins": [
+        "panoplia-pangolin",
+        "panoplia-pangolin-sling"
+      ],
+      "story": "Panoplia was born already wearing armour, which she considered a head start. When Saint Paul wrote to the Ephesians about the whole armour of God, the belt of truth, the breastplate of righteousness, the shield of faith and the helmet of salvation, she was the model he had in mind. Long before that, as a very young pangolin asleep in a brook in the valley of Elah, she was picked up by a shepherd boy who mistook her for a smooth stone, which explains a good deal about that famous afternoon. Patron of the shy, of the armoured, and of those who curl up and hope for the best.",
+      "look": "Pangolin: covered in big overlapping scales (each scale a pane: a natural stained-glass animal), small pointed head, long tail, curved claws; can curl into a ball.",
+      "front": "The whole armour of God (Ephesians 6:11-17): Panoplia standing on her hind legs wearing the helmet of salvation, the breastplate of righteousness and the belt of truth, carrying the shield of faith and the short sword of the Spirit, her own scales a second armour; a Roman arch behind.",
+      "reverse": "David and Goliath (1 Samuel 17:40): curled into a ball, Panoplia sits in the pouch of David's sling as the fifth smooth stone; the giant shown only by a towering armoured shin and the rim of a huge shield; the brook with four other smooth stones."
+    },
+    {
+      "title": "Euphemia the Owl",
+      "coins": [
+        "euphemia-owl",
+        "euphemia-owl-desert"
+      ],
+      "story": "On the night before the crucifixion, in the garden of Gethsemane, the disciples were asked to stay awake and watch, and every one of them fell asleep. Euphemia was sitting in an olive tree a few feet away and stayed awake the whole night, which she points out was rather the point of being an owl. She spent her later years in the ruins of the desert, like the owl in the Psalm, keeping watch over places where nobody else would. Patron of night watchmen, of insomniacs, of nurses on the night shift, and of everyone who stayed awake.",
+      "look": "Eagle-owl: ear tufts, round facial disc, huge round eyes, hooked beak, barred chest feathers, feathered legs and talons.",
+      "front": "The garden of Gethsemane (Matthew 26:40): gnarled olive trees at night, the walls of Jerusalem beyond, a full moon; three cloaked, hooded shapes asleep on the ground; Euphemia wide awake on an olive branch, eyes huge.",
+      "reverse": "'I am like an owl of the desert' (Psalm 102:6): Euphemia alone on a broken column among desert ruins under a sky of stars, keeping her own vigil."
+    },
+    {
+      "title": "Gallus the Rooster",
+      "coins": [
+        "gallus-rooster",
+        "gallus-rooster-steeple"
+      ],
+      "story": "Gallus crowed at dawn in the courtyard of the high priest on the morning a frightened fisherman denied three times that he knew his friend, and was mortified to learn later what his crowing had meant. He has been trying to make up for it ever since. In the ninth century Pope Nicholas I ordered a rooster put on top of every church steeple as a reminder of that morning, and Gallus volunteered for the first one; he has been turning in the wind and crowing at sunrise ever since. Patron of early risers, of reminders, and of those who repent.",
+      "look": "Rooster: big comb and wattles, open beak crowing, puffed chest, great arched sickle tail feathers (big panes), spurs.",
+      "front": "The denial of Peter (Luke 22:60): the courtyard of the high priest at first light, a charcoal brazier still glowing, a cloak dropped beside it (Peter implied, gone), and Gallus on top of the courtyard wall crowing at the paling sky.",
+      "reverse": "The weathercock: Gallus as the golden weathercock on top of a church steeple, with the four compass arms below him (arrow points, no letters), over the rooftops of a medieval town, clouds blowing past."
+    },
+    {
+      "title": "Corvus the Raven",
+      "coins": [
+        "corvus-raven",
+        "corvus-raven-flood"
+      ],
+      "story": "Corvus was the first bird Noah sent out of the Ark to look for dry land, and he never came back; he spent the whole flood flying to and fro and perching on driftwood, and has been defensive about it ever since. Years later he made amends by delivering bread and meat to the prophet Elijah in the ravine of Cherith, morning and evening, for the whole of a long drought, and never once ate any of it himself. Patron of delivery drivers, of second chances, and of those who don't come straight home.",
+      "look": "Raven: big glossy black bird (dark glass), shaggy throat hackles, heavy curved beak, wedge-shaped tail, strong feet.",
+      "front": "Elijah fed by the ravens (1 Kings 17:6): the brook Cherith in a rocky ravine, the mouth of the prophet's cave, and Corvus flying in with a loaf of bread in his beak; morning light down the ravine.",
+      "reverse": "Noah's raven (Genesis 8:7): over the endless flood, the Ark small on the horizon, Corvus perched alone on a drifting log, going to and fro until the waters dried up; one mountaintop just emerging."
+    },
+    {
+      "title": "Pavo the Peacock",
+      "coins": [
+        "pavo-peacock",
+        "pavo-peacock-fountain"
+      ],
+      "story": "Pavo arrived in Jerusalem on one of Solomon's ships of Tarshish, which came in every three years bringing gold, silver, ivory, apes and peacocks, and spent the rest of his life displaying in the palace gardens. The early Christians believed that the flesh of the peacock never decayed, and so carved him beside the fountain of life on their tombs as a sign of eternal life; Pavo considers this the least they could have done. Patron of the vain, of travellers, of jewellers, and of eternity.",
+      "look": "Peacock: crested head, long neck, and a fanned train of eye-spot feathers (the eyespots radiating like a rose window), sturdy legs.",
+      "front": "The ships of Tarshish (1 Kings 10:22): a merchant ship with a square sail coming into port laden with gold, ivory, apes and peacocks: Pavo on the prow with his tail displayed, a small monkey in the rigging.",
+      "reverse": "The fountain of life: Pavo drinking from a chalice-shaped fountain, the early Christian sign of eternal life, his tail fanned behind him, vines around."
+    },
+    {
+      "title": "Sergius the Dodo",
+      "coins": [
+        "sergius-dodo",
+        "sergius-dodo-ascent"
+      ],
+      "story": "Sergius was late for the Ark. He set out the moment he heard, but dodos are not built for speed, and he arrived at the gangplank as the door was being shut, which is why there are no dodos today. Some scholars hold that he swam the flood; others that he spent forty days on the roof. All agree that when the last of his kind died out on Mauritius in 1681 he was taken up into heaven bodily on a cloud, as a mercy, and given a better pair of wings. Patron of latecomers, of the extinct, and of those who missed the boat.",
+      "look": "Dodo: bulky body, big hooked beak, bald face, stubby little wings, tuft of tail feathers, sturdy legs.",
+      "front": "Missing the Ark (Genesis 7:16): pouring rain, the gangplank being drawn up and the great door of the Ark closing, Sergius waddling up at full speed through the puddles, too late.",
+      "reverse": "The assumption of the dodo: Sergius rising on a cloud into the opened heavens (toward the hole), a new pair of angel's wings on his back, light pouring down, looking pleased with himself."
+    },
+    {
+      "title": "Gabriel the Hummingbird",
+      "coins": [
+        "gabriel-hummingbird",
+        "gabriel-hummingbird-lilies"
+      ],
+      "story": "Gabriel was in the room at Nazareth on the day of the Annunciation, hovering over the lily in the vase by the window, and is the only one who heard every word; he has refused to repeat any of it. He spent the rest of his life in the hills of Galilee among the lilies of the field, which neither toil nor spin, and he says neither did he, though his wings beat seventy times a second. Patron of messengers, of good news, and of the very busy who appear to be doing nothing.",
+      "look": "Hummingbird: long needle beak, iridescent throat patch, blurred upswept wings, forked tail, tiny feet.",
+      "front": "The Annunciation: through the arched window of a quiet room in Nazareth, Gabriel hovers before a tall white lily in a vase; a beam of light from heaven (from the hole) falls through the window; a prayer stool and an open book.",
+      "reverse": "'Consider the lilies of the field' (Matthew 6:28): Gabriel sipping from wildflowers in a meadow of lilies on the hills of Galilee, the lake below, the sun."
+    },
+    {
+      "title": "Selah the Flamingo",
+      "coins": [
+        "selah-flamingo",
+        "selah-flamingo-timbrel"
+      ],
+      "story": "Selah danced with Miriam on the shore of the Red Sea with a timbrel in her beak, and danced so long and so hard that she spent the next several centuries resting on one leg. In the fifth century she climbed a pillar in the Syrian desert beside Saint Simeon Stylites and stood on top of it, on one foot, for thirty-seven years, which she describes as restful. Pilgrims came from all over the empire to ask her advice, which was always to stand on one leg. Patron of dancers, of balance, and of those who rest standing up.",
+      "look": "Flamingo: long S-curved neck, bent black-tipped beak, long legs with backward knees, one leg tucked up, pink plumage (red hatch).",
+      "front": "The pillar saint (Saint Simeon Stylites, Syria, 5th century): Selah standing on one leg on top of a tall stone pillar in the Syrian desert, a basket of food being hauled up on a rope, pilgrims' tents at the foot of the pillar.",
+      "reverse": "The song of Miriam (Exodus 15:20): on the far shore of the Red Sea, a line of flamingos dancing with timbrels (tambourines), Selah leading, the sea closing behind them."
+    },
+    {
+      "title": "Polyglot the Parrot",
+      "coins": [
+        "polyglot-parrot",
+        "polyglot-parrot-psalter"
+      ],
+      "story": "Polyglot was sitting in the window of the upper room on the day of Pentecost when the tongues of fire came down, and caught one by mistake; he has spoken every language under heaven ever since, including several that have died out. Unable to stop, he retired to a Benedictine monastery where his gift was put to use reciting all hundred and fifty Psalms every week in Latin, Greek and Hebrew from the lectern in the choir. The monks say he is never late and never sings flat. Patron of translators, of choir singers, and of those who cannot stop talking.",
+      "look": "Scarlet macaw: big hooked beak, bare face patch, long tapering tail, feet gripping a perch, bold wing feathers.",
+      "front": "Pentecost (Acts 2:3): the upper room with arched windows, tongues of fire coming down from heaven (from the hole) onto a ring of haloes, and Polyglot on a perch in the window with a tongue of flame above his own head, beak open, speaking every language.",
+      "reverse": "The monastery choir: Polyglot perched on the lectern in the choir reciting the Psalms from a huge open psalter (square music notes, no letters), carved choir stalls, candles."
+    },
+    {
+      "title": "Patmos the Eagle",
+      "coins": [
+        "patmos-eagle",
+        "patmos-eagle-wings"
+      ],
+      "story": "Patmos was the eagle who held the inkpot for the old apostle John in his cave on the island of Patmos while he wrote down the Revelation, which took a very long time and a great deal of ink; that is why the eagle has been John's symbol ever since. Earlier in life Patmos had carried his own children up the mountains on his back, as in the song of Moses, 'as an eagle stirreth up her nest, beareth them on her wings', and he says the second job was easier. Patron of writers, of fathers, and of those who carry others.",
+      "look": "Golden eagle: hooked beak, fierce brow, feathered legs, great broad wings with fingered tips, fanned tail.",
+      "front": "Patmos (Revelation 1:9-11): on the rocky island of Patmos above the sea, the eagle holding an inkpot in his talons for the old apostle's quill (a hand with a quill and a scroll), a door opened in heaven (the hole) with seven stars.",
+      "reverse": "On eagles' wings (Deuteronomy 32:11; Exodus 19:4): Patmos soaring over mountain peaks with an eaglet riding on his back between his wings, the nest on a crag below."
+    },
+    {
+      "title": "Brendan the Puffin",
+      "coins": [
+        "brendan-puffin",
+        "brendan-puffin-iceberg"
+      ],
+      "story": "Brendan sailed with the abbot Brendan of Clonfert on his seven-year voyage in search of the Promised Land of the Saints, and is the puffin who, on Easter morning, first pointed out that the island where the monks had lit their cooking fire was moving. It was a whale. Later in the voyage he found the crystal pillar standing in the sea, an iceberg, and is said to have stood on it for three days admiring the light. Patron of sailors, of explorers, of navigators, and of those who notice things first.",
+      "look": "Atlantic puffin: huge striped triangular beak (stripes as panes), white face, black back and wings, upright stance, orange feet.",
+      "front": "Easter on the whale's back (Voyage of Saint Brendan): a small leather boat with a cross on its sail pulled up beside an island that is really a great whale's back, a little cooking fire lit on it, Brendan the puffin standing on the whale, which is just starting to wake (a spout).",
+      "reverse": "The crystal pillar (Voyage of Saint Brendan): the leather boat sailing toward a towering faceted iceberg in the North Atlantic, Brendan standing on the bow, an arch through the ice, the sea."
+    },
+    {
+      "title": "Hopkins the Frog",
+      "coins": [
+        "hopkins-frog",
+        "hopkins-frog-jordan"
+      ],
+      "story": "Hopkins was one of the frogs of the second plague of Egypt and the only one to reach the throne room, where he sat on Pharaoh's own seat for a whole afternoon wearing the double crown before anyone could bring themselves to pick him up. Having seen the inside of a palace he decided it was overrated and moved to the river Jordan, where he lived on a lily pad and was present, by his own account, when the heavens opened and the dove came down over the water. Patron of plagues, of the uninvited, and of those who are where history happens.",
+      "look": "Green frog: big bulging eyes, wide mouth, long folded hind legs, webbed toes, spotted back.",
+      "front": "The plague of frogs (Exodus 8:3): inside Pharaoh's palace, Hopkins sitting on Pharaoh's golden throne (lion-headed arms) wearing the fallen royal crown, other frogs on the steps; Egyptian columns with lotus capitals.",
+      "reverse": "The baptism in the Jordan (Matthew 3:16): Hopkins on a lily pad in the Jordan as the heavens open and the dove comes down (in the light from the hole), ripples, reeds, the riverbank."
+    },
+    {
+      "title": "Methuselah the Tortoise",
+      "coins": [
+        "methuselah-tortoise",
+        "methuselah-tortoise-jerusalem"
+      ],
+      "story": "Methuselah was there on the fourth day of Creation when the sun, the moon and the stars were set in the sky, and he has been walking ever since. He is not to be confused with the man of the same name who lived nine hundred and sixty-nine years, whom he regarded as a youngster. He set out for the New Jerusalem the moment it was promised and expects to arrive, by his own calculation, just after it opens; he would like everyone to keep a seat for him. Patron of the long-lived, of the patient, of geologists, and of anyone who is still on their way.",
+      "look": "Giant tortoise: domed shell of hexagonal scutes (each scute a pane: stained glass on legs), wrinkled neck, elephant-like legs, wise old eyes.",
+      "front": "The fourth day of Creation (Genesis 1:16): Methuselah on the newly made land watching the sun, the moon and the stars being set in the sky (the hole as the sun, a crescent moon, stars), the waters gathered, the first plants.",
+      "reverse": "The New Jerusalem (Revelation 21): Methuselah finally arriving at the jewelled city with its gates of pearl and its walls in courses of precious stone, the river of life flowing out, very late and very pleased."
+    },
+    {
+      "title": "Leviathan the Crocodile",
+      "coins": [
+        "leviathan-crocodile",
+        "leviathan-crocodile-moses"
+      ],
+      "story": "God asked Job whether he could draw out Leviathan with a hook, and fishermen have been asking Leviathan the same question ever since; the answer remains no. 'His scales are his pride,' says the Book of Job, 'shut up together as with a close seal.' What the Book of Job does not mention is that when a mother hid her baby in a basket among the bulrushes of the Nile, it was Leviathan who floated beside it all day and saw off the other crocodiles until the princess came down to bathe. Patron of guardians, of the misjudged, and of the very well armoured.",
+      "look": "Nile crocodile: long toothy snout, rows of armoured scutes down the back (row panes), sprawling legs, long ridged tail.",
+      "front": "'Canst thou draw out leviathan with an hook?' (Job 41:1): Leviathan lounging in the Nile, a tiny fishing hook dangling on a line in front of his snout (the rod tip just entering the frame), looking utterly unimpressed; papyrus, a pyramid.",
+      "reverse": "Moses in the bulrushes (Exodus 2:3): Leviathan floating protectively beside the little woven basket among the bulrushes (the basket with swaddling and a tiny hand), the steps of the princess's palace in the distance."
+    },
+    {
+      "title": "Sylvester the Viper",
+      "coins": [
+        "sylvester-viper",
+        "sylvester-viper-ireland"
+      ],
+      "story": "Sylvester was cold. After the shipwreck on Malta in the year 60 he crawled into a bundle of sticks to warm up, the bundle was put on the fire, and he bit the nearest hand on the way out, which belonged to Saint Paul, who shook him into the flames and suffered no harm whatsoever. Sylvester also suffered no harm, but was deeply embarrassed. He emigrated to Ireland to make a fresh start, and was the last snake to leave when Saint Patrick drove them all into the sea in the fifth century; he took a packed lunch. Patron of the misunderstood, of emigrants, and of those who were only trying to get warm.",
+      "look": "Viper: diamond zigzag pattern down the back (zigzag panes), triangular head, slit eye, forked tongue (fine line), coiled body.",
+      "front": "Paul on Malta (Acts 28:3-5): a beach campfire of brushwood after the shipwreck, the wreck on the rocks behind, a hand shaking Sylvester off into the fire, where he sits unharmed in the flames, looking embarrassed (he was only cold).",
+      "reverse": "Saint Patrick drives the snakes from Ireland: Sylvester swimming away from the green cliffs of Ireland with a little bundle on a stick, a Celtic high cross and a round tower on the clifftop, waves."
+    },
+    {
+      "title": "Lazarus the Axolotl",
+      "coins": [
+        "lazarus-axolotl",
+        "lazarus-axolotl-naaman"
+      ],
+      "story": "Lazarus lived in the pool of Bethesda in Jerusalem, where an angel troubled the water from time to time and the first one in afterwards was healed; being already in, he was healed every time, and still is, which is why axolotls can regrow anything they lose. Sent down to the Jordan to show the Syrian general Naaman how it was done, he dipped seven times with him and has been counting in sevens ever since. Patron of healing, of those who start again, and of people who are always already there.",
+      "look": "Axolotl: wide smiling mouth, three feathery gill fronds on each side of the head (fronds as panes), small eyes, long finned tail, little limbs.",
+      "front": "The pool of Bethesda (John 5:2-4): the pool with its five porches (colonnades), an angel's wings stirring the water from above, and Lazarus swimming in the middle of the troubled water, first in.",
+      "reverse": "Naaman dips seven times in the Jordan (2 Kings 5:14): Lazarus in the Jordan counting the dips (seven ripple rings or seven bubbles in a row), a Syrian chariot and horse waiting on the bank."
+    },
+    {
+      "title": "Nessa the Plesiosaur",
+      "coins": [
+        "nessa-plesiosaur",
+        "nessa-plesiosaur-loch"
+      ],
+      "story": "In the year 565 the abbot Columba found the people of the River Ness burying a man who had been bitten by a water beast, and sent one of his monks swimming across the river as bait. Nessa rose up roaring; Columba raised his hand and made the sign of the cross, and she fled 'more quickly than if she had been pulled back with ropes'. She has been extremely shy ever since, and lives quietly in Loch Ness, playing in the water as the Psalm says leviathan was made to do, and surfacing only when there is nobody around with a camera. Patron of the shy, of the rarely seen, and of second chances.",
+      "look": "Plesiosaur: small head on a very long neck, broad body, four paddle flippers, short tail, smooth dappled skin.",
+      "front": "Saint Columba at the River Ness (Life of Columba, 565): Nessa rearing her long neck out of the river with her mouth open to lunge, and stopping dead before a Celtic cross raised from the bank (a hand holding up the cross); pines and Highland hills.",
+      "reverse": "'There is that leviathan, whom thou hast made to play therein' (Psalm 104:26): Nessa playing in Loch Ness by moonlight, humps above the water, the ruin of Urquhart Castle on the shore, a leaping salmon, stars."
+    },
+    {
+      "title": "Ignatius the Octopus",
+      "coins": [
+        "ignatius-octopus",
+        "ignatius-octopus-scriptorium"
+      ],
+      "story": "When Saint Anthony of Padua preached to the fishes at Rimini in 1222, because the townspeople would not listen to him, the fishes lined up in rows with their heads out of the water, and the one in the front row taking notes was Ignatius. So moved was he that he entered a monastery as a scribe, where he copied four gospels at once in his own ink, never needing an inkpot, and produced more manuscripts than the rest of the scriptorium together. He signed none of them. Patron of scribes, of multitaskers, of preachers to empty churches, and of those who take notes.",
+      "look": "Octopus: bulbous mantle, big expressive eyes, eight curling arms with sucker dots.",
+      "front": "Saint Anthony preaches to the fishes (Rimini, 1222): under the sea off Rimini, Ignatius on a rock pulpit preaching with four arms raised, rows of fish with their heads out of the water listening in neat ranks, the shore and town above the waterline.",
+      "reverse": "The scriptorium: Ignatius as a monastic scribe at a slanted writing desk in a cloister, writing four manuscripts at once with four quills dipped in his own ink, an illuminated initial (ornament, no letters) on the page, candles, arches."
+    },
+    {
+      "title": "Phineas the Pufferfish",
+      "coins": [
+        "phineas-pufferfish",
+        "phineas-pufferfish-tobias"
+      ],
+      "story": "Phineas swallowed a silver coin in the Sea of Galilee and was caught on the very next cast by a fisherman named Simon, who had been told to go fishing to pay the temple tax; he puffed up in indignation and has been indignant ever since. Earlier, as a young fish in the Tigris, he had leapt out at the foot of a boy named Tobias, and the archangel travelling with the boy had him keep the fish's gall, which later cured his father's blindness. Phineas would like it known that he has been extremely useful to scripture. Patron of taxpayers, of those who are taken advantage of, and of the easily offended.",
+      "look": "Pufferfish: round puffed body covered in short spines (radial dash texture), big eyes, small pursed mouth, little fins and tail.",
+      "front": "The coin in the fish's mouth (Matthew 17:27): Phineas caught on a line in the Sea of Galilee, puffed up with indignation, a silver coin in his mouth; the hull of a fishing boat above the water.",
+      "reverse": "Tobias and the fish (Tobit 6:2): Phineas leaping out of the river Tigris at the foot of a young traveller (a foot and the hem of a robe), the wings of the archangel beside them, reeds."
+    },
+    {
+      "title": "Nicodemus the Hermit Crab",
+      "coins": [
+        "nicodemus-crab",
+        "nicodemus-crab-camino"
+      ],
+      "story": "Nicodemus came to the teacher by night, as the Gospel of John says, to ask how a grown creature could be born again; he was told, and went straight back to the beach and moved into a new shell, and has changed shells every few years since. In the twelfth century he walked the Way of Saint James from the Pyrenees to Compostela wearing a scallop shell for a house, which pilgrims have copied ever since. Patron of pilgrims, of people moving house, of questions asked at night, and of fresh starts.",
+      "look": "Hermit crab: one big claw and one small, stalked eyes, long antennae, jointed legs, living in a spiral shell (whorls as panes).",
+      "front": "Born again (John 3:3-4): at night on a beach by lantern light, Nicodemus climbing out of his old cramped shell into a new, larger, beautiful one; the moon over the sea; the old shell left behind.",
+      "reverse": "The Way of Saint James: Nicodemus walking the pilgrim road with a staff and a gourd, wearing a great scallop shell as his house, the towers of Santiago de Compostela in the distance, the Milky Way (the Field of Stars) above."
+    },
+    {
+      "title": "Unicornus the Narwhal",
+      "coins": [
+        "unicornus-narwhal",
+        "unicornus-narwhal-marah"
+      ],
+      "story": "The King James Bible mentions the unicorn nine times, and in every case the creature meant was Unicornus, who was asked by Job whether he would serve a farmer and abide by his crib, or harrow the valleys after him; he would not. He did, however, travel all the way south to the desert of Shur to dip his tusk into the bitter waters of Marah and make them sweet for a thirsty people, which medieval writers later credited to unicorns in general. He has never corrected them. Patron of those mistaken for something else, of water purifiers, and of those who will not be yoked.",
+      "look": "Narwhal: long spiral tusk (the spiral as diagonal bands), mottled body, small rounded head, flippers, fluked tail.",
+      "front": "'Will the unicorn be willing to serve thee?' (Job 39:9-10, King James Version): Unicornus in an Arctic sea politely declining to be yoked to a plough (the empty yoke and plough floating beside him), icebergs, a farmer's field on the shore.",
+      "reverse": "The bitter waters of Marah (Exodus 15:23-25): Unicornus dipping his tusk into a desert spring to make the bitter water sweet (as the medieval unicorn's horn purified water), ripples spreading, tents and palms around."
+    },
+    {
+      "title": "Apollonia the Honeybee",
+      "coins": [
+        "apollonia-bee",
+        "apollonia-bee-grapes"
+      ],
+      "story": "Apollonia built her hive inside the bones of the lion that Samson had killed in the vineyards of Timnah, and Samson made a riddle of it: 'Out of the eater came forth meat, and out of the strong came forth sweetness.' Nobody guessed it. Her daughters followed the spies into Canaan and found a land flowing with milk and honey, and a bunch of grapes so large it took two men to carry it on a pole. Patron of beekeepers, of riddles, of hard workers, and of sweetness from unlikely places.",
+      "look": "Honeybee: striped abdomen (stripe panes), fuzzy thorax, translucent veined wings (the veins as leads, like stained glass), antennae, pollen baskets on the legs.",
+      "front": "Samson's riddle (Judges 14:8-14): 'Out of the strong came forth sweetness': honeycomb (hexagon panes) built inside the arching ribs of a long-dead lion, stylised like the vault of a nave (tasteful, architectural, not gory), Apollonia flying out with honey; the vineyards of Timnah.",
+      "reverse": "The land of milk and honey (Numbers 13:23): the two spies' pole with an enormous cluster of grapes hanging from it (only the pole ends shown), Apollonia buzzing over the grapes, flowers, the hills of Canaan."
+    },
+    {
+      "title": "Mandible the Ant",
+      "coins": [
+        "mandible-ant",
+        "mandible-ant-granary"
+      ],
+      "story": "When Solomon wrote 'Go to the ant, thou sluggard; consider her ways, and be wise', he was looking at Mandible, who was at that moment carrying a grain of wheat four times her own weight past a sloth who had been asleep in the same tree for eleven years. The sloth is believed to have been Bonifacius. She had learned the trade in Egypt, where in the seven years of plenty she advised Joseph on the storage of grain, and Pharaoh's granaries were laid out exactly like her nest. Patron of the industrious, of planners, of storekeepers, and of those who carry more than their share.",
+      "look": "Ant: three body segments (head, thorax, round gaster), elbowed antennae, mandibles, six jointed legs, carrying something bigger than herself.",
+      "front": "'Go to the ant, thou sluggard' (Proverbs 6:6): a cut-away anthill with chambers of stored grain, Mandible carrying a grain of wheat up the path at harvest, and above, on a branch, a sloth fast asleep (a cameo of Bonifacius the Sloth, the sluggard).",
+      "reverse": "Joseph's granaries (Genesis 41:48): in Egypt in the seven years of plenty, the great domed granaries of Pharaoh being filled, Mandible directing a line of ants carrying grain alongside the workers' baskets; pyramids behind."
+    },
+    {
+      "title": "Lucia the Firefly",
+      "coins": [
+        "lucia-firefly",
+        "lucia-firefly-bushel"
+      ],
+      "story": "When the young Lucy of Syracuse carried bread to the Christians hiding in the catacombs, she wore a wreath of candles on her head to keep her hands free; the candles were Lucia's idea, and so was the light in the narrowest tunnels, which she supplied herself. She later made a career of finding lamps that had been put under bushels and lifting the bushels off. Patron of light, of the blind, of guides in dark places, and of those who refuse to be hidden.",
+      "look": "Firefly beetle: two wing cases (two panes), head shield, antennae, small legs, and a glowing lantern abdomen radiating light (radial lines).",
+      "front": "The catacombs of Syracuse (the legend of Saint Lucy): Lucia lighting a dark catacomb passage with her glowing tail, burial niches in the rock walls, a basket of bread being carried along the passage (just the basket), the arch of the tunnel receding.",
+      "reverse": "The lamp under a bushel (Matthew 5:15): Lucia lifting an upturned bushel basket off an oil lamp so its light shines out across a dark room, the lamp on its stand, rays of light."
+    },
+    {
+      "title": "Philomena the Butterfly",
+      "coins": [
+        "philomena-butterfly",
+        "philomena-butterfly-easter"
+      ],
+      "story": "Philomena spent the three days between Good Friday and Easter morning as a chrysalis hanging from an olive twig in the garden near the tomb, which she says was the longest weekend of her life. When the stone was rolled away at dawn on the third day she broke out of her case at the same moment and flew straight out over the lilies, and the early Church took the butterfly as a sign of the resurrection ever after. Patron of transformation, of patience, of those waiting for good news, and of new beginnings.",
+      "look": "Swallowtail butterfly: big wings with veins as leads and eyespots, tails on the hind wings, slender body, clubbed antennae. On the front she is still a chrysalis.",
+      "front": "Holy Saturday: a chrysalis hanging from an olive twig in the garden near the sealed tomb (the round stone in place with its seal), night, stillness, the guards' small lamp.",
+      "reverse": "Easter morning: the stone rolled away from the empty tomb, the empty chrysalis on the twig, and Philomena flying out into the dawn over Easter lilies; sunrise rays from the hole."
+    },
+    {
+      "title": "Khepri the Scarab",
+      "coins": [
+        "khepri-scarab",
+        "khepri-scarab-sundial"
+      ],
+      "story": "The Egyptians believed a scarab rolled the sun across the sky every day, and Khepri never corrected them, because it was true. On the day Joshua commanded 'Sun, stand thou still upon Gibeon', Khepri dug in his heels and held it for a whole day, which put his back out for a century. When King Hezekiah asked for a sign that he would recover from his illness, Khepri rolled the sun back ten degrees on the sundial of Ahaz, which no other beetle has ever attempted. Patron of those who hold things up, of timekeepers, and of heavy lifting.",
+      "look": "Scarab (dung beetle): domed shiny wing cases, toothed head shield, spiky front legs, pushing a ball with his back legs.",
+      "front": "'Sun, stand thou still upon Gibeon' (Joshua 10:12-13): Khepri braced on a hilltop, holding the sun in place in the sky with his back legs (the hole is the sun), the moon over the valley of Aijalon, banners of the armies far below.",
+      "reverse": "The sundial of Ahaz (2 Kings 20:9-11): the shadow on the great stepped sundial going back ten degrees, Khepri rolling the sun backwards along the steps, the palace of King Hezekiah behind."
+    },
+    {
+      "title": "Prudentia the Spider",
+      "coins": [
+        "prudentia-spider",
+        "prudentia-spider-palace"
+      ],
+      "story": "When King Herod's soldiers were searching for the child, a family fleeing to Egypt hid in a cave by the road, and Prudentia spun a web across the entrance so quickly and so thickly that the soldiers took one look and said nobody could have gone in there for weeks. She has carried a cross on her back ever since. In old age she retired to the palace of Solomon where, as the Proverbs say, the spider takes hold with her hands and is in kings' palaces; she spun the finest web in Jerusalem behind the ivory throne, and the king was wise enough to leave it. Patron of hiding places, of weavers, of the patient, and of uninvited residents.",
+      "look": "Garden orb-weaver: round abdomen marked with a white cross (the European garden spider really has one), eight jointed legs, and her web (radial spokes and spiral: a natural rose window).",
+      "front": "The web over the cave (a legend of the flight into Egypt): Prudentia spinning a great web across the mouth of the cave where the Holy Family hides (a donkey's ear and lamp-glow inside), soldiers' torches and spear tips passing outside at night, the moon.",
+      "reverse": "'The spider taketh hold with her hands, and is in kings' palaces' (Proverbs 30:28): Prudentia's web in the corner of Solomon's throne room, the ivory throne with lions on its steps (1 Kings 10:18-20), the king's crown on a cushion, columns."
+    },
+    {
+      "title": "Microbus the Tardigrade",
+      "coins": [
+        "microbus-tardigrade",
+        "microbus-tardigrade-stars"
+      ],
+      "story": "Microbus is less than half a millimetre long and cannot be destroyed by anything. He walked through Nebuchadnezzar's furnace, heated seven times hotter than usual, alongside Shadrach, Meshach and Abednego, and nobody noticed him at all. He has survived boiling, freezing, the vacuum of space and several theologians, and intends to see out the end of the world described in the Book of Revelation, when the stars fall from heaven like figs from a shaken tree; he will be floating nearby, unbothered, waiting to see what happens next. Patron of the indestructible, of the small, and of survivors.",
+      "look": "Tardigrade (water bear): plump segmented barrel body, eight stubby legs with tiny claws, round tube mouth, small eyespots. Draw him big and charming, like a little bear.",
+      "front": "The fiery furnace (Daniel 3:25): inside the furnace heated seven times hotter, tall flames all around (big tongue-shaped flame panes), three haloes of the young men and a fourth radiance among them, and Microbus walking calmly among the flames, unharmed.",
+      "reverse": "The stars fall from heaven (Revelation 6:12-14): Microbus floating serenely in space as the stars fall like figs from a shaken fig tree (stars and figs falling), the sun gone dark, the moon like blood (a red-hatched crescent), the sky rolling up like a scroll."
     }
   ]
 }
