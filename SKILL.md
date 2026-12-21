@@ -105,6 +105,13 @@ Passing the build only means it is safe to etch. It does not mean it looks good.
 - Hard materials get hard edges. Ice, rock and crystal are **faceted** (straight segments), lit on one side and hatched on the shadow side, split by ridge leads that run to the base. Smooth curves make ice look like cloth or a slab.
 - Whimsy belongs in the shape (twin peaks, an arch worn through at the waterline), not in extra bits. A round hole floating in a shape reads as a porthole or a moon. Open it onto an edge instead.
 
+**Groups and crowds**
+- Draw the saint bigger than the crowd (hierarchical scale, as in medieval windows). It reads as intended and keeps the hero big.
+- Overlap figures so that the one in front hides only a **plain** part of the one behind. If onlookers face inward, their bright fronts are on the inner side, so the **outer** ones stand nearest (lower, a bit bigger). The other way round, the bright fronts get hidden and the crowd turns into dark lumps with slivers.
+- Small figures need simple markings. Start each marking lead on the outline (for example right under the beak) and use plain bright glass for the light areas: fine textures turn to mush at 4-5 mm.
+- Repeated small things (fish, birds, stars) need clear gaps between them, or they read as a chain or garland.
+- Let the group follow the round frame: figures further out stand higher, so the group doesn't hit the ring's sides and float.
+
 **Zoom checklist (at ~4000 px)**
 - Head: eye placed on the head (not floating), beak/snout joined cleanly, no odd lens-shaped pieces.
 - Ends: limb tips, feet and tails are smooth with no wobbly outlines or spikes.

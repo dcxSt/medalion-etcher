@@ -29,6 +29,14 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Emperor penguin in prayer in shafts of light, with sea, ice floe and a whimsical iceberg.</sub>
 </td>
 </tr>
+<tr>
+<td align="center" width="25%">
+<a href="penguin-miracle-preview.png"><img src="penguin-miracle-preview.png" width="200" alt="penguin-miracle"></a><br>
+<b>penguin-miracle</b><br>
+<sub><a href="penguin-miracle.svg">penguin-miracle.svg</a><br><a href="penguin-miracle-preview.png">penguin-miracle-preview.png</a></sub><br>
+<sub>The holy penguin multiplies the fish for a crowd of penguins.</sub>
+</td>
+</tr>
 </table>
 
 <!-- Add new subjects as another <td> cell; start a new <tr> after every 4. -->
