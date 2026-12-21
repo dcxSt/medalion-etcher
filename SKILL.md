@@ -62,11 +62,12 @@ pip install -r requirements.txt        # shapely, numpy
    Then **zoom in**: render the SVG at ~4000 px (`rsvg-convert -w 4000 out/<subject>.svg -b white -o big.png`) and crop to the subject. The full preview hides most jank. Go through the zoom checklist in the standards below.
 
    Change the subject file and rebuild. Expect 3-6 rounds. Fix the art in the subject file. Only touch the library for real generator bugs, and if you do, rebuild `subjects/snail.py` to check nothing regressed.
-6. **Validate.** The build already checks the limits and exits non-zero if they fail. For any SVG edited by hand, run:
+6. **Validate. Every etching file, every time.** The build checks the limits and exits non-zero if they fail. Then run:
    ```bash
    python scripts/validate.py out/<subject>.svg
    ```
-   It must print `OK`.
+   It must print `OK`. Never hand over or commit an SVG that fails.
+   - Each SVG built by `build.py` is **stamped with the blank spec** it was built for (hole position and size, diameter, clearances). `validate.py` rejects any SVG whose stamp is missing or doesn't match the current `config/medallion.json`. A file made before the hole or blank config changed can't slip through. Rebuild it.
 7. **Add it to the gallery.** Copy `out/<subject>.svg` and `out/<subject>-preview.png` into `examples/`, and add a cell for it to the table in `examples/README.md`.
 8. **Deliver.** Hand over `out/<subject>.svg` and the preview. Tell the owner:
    - The canvas is the medallion size; centre it on the blank.
@@ -127,6 +128,8 @@ Passing the build only means it is safe to etch. It does not mean it looks good.
 
 ## Common requests
 
-- **"Move the hole" or "the blank is different":** update `config/medallion.json`, but only with the owner's numbers. Rebuild and report the new gaps. If the frame no longer fits, the build says so. Then offer a thinner `ring_band_mm` in a style file.
+- **"Move the hole" or "the blank is different":** update `config/medallion.json`, but only with the owner's numbers. Repeat them back first. If they come from a photo, measure against the etched rings, whose true radii are known (not the blurry coin edge), and say how sure you are.
+  - Then **rebuild every subject**, copy each into `examples/`, and run `python scripts/validate.py examples/*.svg`. Every file must pass, since old ones are now stale.
+  - Report the new gaps. If the frame no longer fits, the build says so. Then offer a thinner `ring_band_mm` in a style file.
 - **"More/less holy", "thicker border", "fewer rays":** these are style settings (`frame`, `crosses`, `halo`, `leads_mm`). Change them in the style file, not in code.
 - **"Different texture for X":** change `roles` (or add a texture) in the style file, or return a different role from the subject.

@@ -575,7 +575,7 @@ def build_medallion(subject: Subject, med: dict, style: dict, out_svg: str,
     report = check_lines(all_lines, med)
     report.update({"scale_mm_per_unit": round(k, 4), "panes": len(panes),
                    "lead_lines": len(LEAD_LINES), "detail_lines": len(LINES), "roles": role_count})
-    write_svg(out_svg, all_lines, D, med["output"]["stroke_color"], med["output"]["stroke_width_mm"])
+    write_svg(out_svg, all_lines, D, med["output"]["stroke_color"], med["output"]["stroke_width_mm"], med=med)
     if preview_png:
         mock = os.path.splitext(preview_png)[0] + "-mock.svg"
         write_svg(mock, all_lines, D, "#1a1a1a", 0.07, mock=(c0, hole_c, hole_r))
@@ -608,15 +608,30 @@ def check_lines(lines, med):
             "paths": len(lines)}
 
 
+def blank_spec(med):
+    """The physical facts an etching depends on (blank, hole, clearances), canonical, plus a short hash.
+
+    Every built SVG is stamped with this; validate.py refuses an SVG whose stamp does not match the
+    current config/medallion.json, so a file built for an old blank or hole can never be etched by mistake.
+    """
+    import hashlib
+    spec = {"diameter_mm": med["diameter_mm"], "hole": med["hole"], "clearance": med["clearance"]}
+    text = json.dumps(spec, sort_keys=True, separators=(",", ":"))
+    return text, hashlib.sha256(text.encode()).hexdigest()[:12]
+
+
 def _fmt(v):
     return f"{v:.3f}".rstrip("0").rstrip(".")
 
 
-def write_svg(path, lines, D, color, width, mock=None):
+def write_svg(path, lines, D, color, width, mock=None, med=None):
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w") as f:
         f.write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{_fmt(D)}mm" height="{_fmt(D)}mm" '
                 f'viewBox="0 0 {_fmt(D)} {_fmt(D)}">\n')
+        if med is not None:
+            spec, h = blank_spec(med)
+            f.write(f'<metadata id="medallion-blank" data-hash="{h}">{spec}</metadata>\n')
         if mock:
             c0, hc, hr = mock
             f.write(f'<circle cx="{c0[0]}" cy="{c0[1]}" r="{D / 2}" fill="#e9e6df"/>\n'

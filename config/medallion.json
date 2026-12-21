@@ -1,9 +1,9 @@
 {
-  "_comment": "STRICT physical facts about the medallion blank and the laser. Do not change these unless the owner says the physical medallion or laser changed. All values in mm. Origin is the top-left of a square canvas the size of the medallion; y points down.",
+  "_comment": "STRICT physical facts (hole position measured from an etched blank on 2026-12-20: centre 8.6 mm from the top edge, diameter 10.0 mm) about the medallion blank and the laser. Do not change these unless the owner says the physical medallion or laser changed. All values in mm. Origin is the top-left of a square canvas the size of the medallion; y points down.",
   "diameter_mm": 35.0,
   "hole": {
     "diameter_mm": 10.0,
-    "center_from_top_mm": 8.375,
+    "center_from_top_mm": 8.6,
     "center_from_left_mm": 17.5
   },
   "clearance": {

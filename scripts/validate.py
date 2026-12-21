@@ -2,10 +2,15 @@
 """Check any SVG against the medallion limits.
 
     python scripts/validate.py out/penguin.svg
+    python scripts/validate.py examples/*.svg          # several at once
 
-Checks: canvas size, every element is a stroke with no fill, nothing closer to
-the rim or the hole than config/medallion.json allows. Reads M/L/H/V/Z path
-data and basic shapes; curves are checked at their control points.
+Checks:
+  * the SVG was built for the CURRENT blank: its stamp (hole position and size,
+    diameter, clearances) must match config/medallion.json exactly. A file built
+    before the blank spec changed is rejected; rebuild it.
+  * canvas size, every element is a stroke with no fill,
+  * nothing closer to the rim or the hole than config/medallion.json allows.
+Reads M/L/H/V/Z path data and basic shapes; curves are checked at their control points.
 """
 import argparse
 import os
@@ -53,13 +58,32 @@ def path_points(d):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("svg")
+    ap.add_argument("svg", nargs="+")
     ap.add_argument("--medallion", default=ml.DEFAULT_MEDALLION)
     a = ap.parse_args()
     med = ml.load_json(a.medallion)
+    failed = [p for p in a.svg if not validate(p, med, multi=len(a.svg) > 1)]
+    if failed:
+        if len(a.svg) > 1:
+            print(f"\n{len(failed)} of {len(a.svg)} FAILED: " + ", ".join(failed))
+        sys.exit(1)
+
+
+def validate(path, med, multi=False):
     D = med["diameter_mm"]
-    root = ET.parse(a.svg).getroot()
+    if multi:
+        print(f"{path}: ", end="")
+    root = ET.parse(path).getroot()
     problems = []
+    spec, h = ml.blank_spec(med)
+    stamp = next((el for el in root.iter() if el.tag.split("}")[-1] == "metadata"
+                  and el.get("id") == "medallion-blank"), None)
+    if stamp is None:
+        problems.append("no blank-spec stamp: not built by scripts/build.py (or built before stamping existed). Rebuild it.")
+    elif stamp.get("data-hash") != h or (stamp.text or "").strip() != spec:
+        problems.append(f"built for a different blank spec (stamp {stamp.get('data-hash')}, current {h}). "
+                        f"The hole/blank config changed since this file was made: rebuild it.\n"
+                        f"      file:    {(stamp.text or '').strip()}\n      current: {spec}")
     if root.get("viewBox", "").split() != ["0", "0", ml._fmt(D), ml._fmt(D)]:
         problems.append(f"viewBox should be '0 0 {ml._fmt(D)} {ml._fmt(D)}' (got '{root.get('viewBox')}')")
     pts, n = [], 0
@@ -96,8 +120,9 @@ def main():
             problems.append("too close to the rim or the hole")
     if problems:
         print("FAIL:\n  - " + "\n  - ".join(problems))
-        sys.exit(1)
+        return False
     print("OK")
+    return True
 
 
 if __name__ == "__main__":

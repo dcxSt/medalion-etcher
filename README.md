@@ -31,7 +31,7 @@ and hands back `out/penguin.svg` with a preview PNG.
 ```bash
 pip install -r requirements.txt           # shapely, numpy (+ rsvg-convert or cairosvg for previews)
 python scripts/build.py subjects/snail.py # -> out/snail.svg, out/snail-preview.png
-python scripts/validate.py out/snail.svg  # checks lines-only + clearances
+python scripts/validate.py out/snail.svg  # checks blank-spec stamp, lines-only, clearances
 ```
 
 ## Layout
@@ -42,7 +42,7 @@ config/medallion.json       FIXED physical facts: size, hole, clearances, laser 
 config/style-default.json   art direction + frame/texture settings (change freely)
 scripts/medallion_lib.py    frame, placement, rays, textures, lines-only leads, checks, SVG writer
 scripts/build.py            build one subject -> SVG + preview
-scripts/validate.py         check any SVG against the medallion limits
+scripts/validate.py         check SVGs against the current blank spec and the medallion limits
 subjects/snail.py           the reference design
 subjects/_template.py       minimal example to copy for a new subject
 examples/                   finished designs (SVG + preview), gallery in examples/README.md
@@ -50,6 +50,7 @@ examples/                   finished designs (SVG + preview), gallery in example
 
 ## Medallion facts (from `config/medallion.json`)
 
-- 35 mm diameter, 10 mm hole, hole centre 8.375 mm from the top edge
+- 35 mm diameter, 10 mm hole, hole centre 8.6 mm from the top edge (measured from an etched blank)
 - nothing within 0.6 mm of the hole edge or 0.95 mm of the rim
+- every SVG is stamped with the blank spec it was built for; `validate.py` rejects stale files
 - lines only; leads drawn as nested lines 0.045 mm apart so they mark solid
