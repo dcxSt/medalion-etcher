@@ -13,7 +13,9 @@ It builds the subject (to a temp file, not out/) and reports:
     (more than 0.08 mm from any other lead or outline);
   * FLOODED panes: glass panes that the builder's nested lead fill swamped with lead lines, so
     they etch solid black. This happens where leads meet at shallow angles or curves are very
-    dense; it passes the build and validate, and is easy to miss in the preview.
+    dense; it passes the build and validate, and is easy to miss in the preview;
+  * LEAD BLOBS: solid black lead areas more than 2 mm across (inscribed radius > 1 mm), e.g. a
+    whole region filled solid because its geometry kept a fixed precision grid (see SKILL.md).
 Exit code 1 if anything is flagged, so it can gate delivery. --zoom crops are for your eyes:
 look at every one (SKILL.md zoom checklist).
 """
@@ -56,6 +58,16 @@ def main():
     cap = {"polys": [], "scene": []}
     orig_polys, orig_ctx, orig_check = ml.polys, ml.Ctx.__init__, ml.check_lines
 
+    orig_union = ml.unary_union
+
+    def spy_union(g, *args, **kw):
+        r = orig_union(g, *args, **kw)
+        try:
+            cap.setdefault("unions", []).append((len(g), r))
+        except TypeError:
+            pass
+        return r
+
     def spy_check(lines, med_):
         cap["lines"] = lines
         return orig_check(lines, med_)
@@ -70,7 +82,7 @@ def main():
         orig_ctx(self, k, off, *rest, **kw)
         cap["ctx"] = self
 
-    ml.polys, ml.Ctx.__init__, ml.check_lines = spy_polys, spy_ctx, spy_check
+    ml.polys, ml.Ctx.__init__, ml.check_lines, ml.unary_union = spy_polys, spy_ctx, spy_check, spy_union
     if subj.scenery:
         user_scenery = subj.scenery
 
@@ -84,7 +96,7 @@ def main():
     try:
         rep = ml.build_medallion(subj, med, style, tmp, None, verbose=False)
     finally:
-        ml.polys, ml.Ctx.__init__, ml.check_lines = orig_polys, orig_ctx, orig_check
+        ml.polys, ml.Ctx.__init__, ml.check_lines, ml.unary_union = orig_polys, orig_ctx, orig_check, orig_union
 
     ctx, k = cap["ctx"], cap["k"]
     D = med["diameter_mm"]
@@ -153,6 +165,16 @@ def main():
         if not hit.is_empty and hit.length > 3 * core.length + 1:
             flooded.append((p.area, np.array(p.representative_point().coords[0])))
 
+    # --- lead blobs: the merged lead mask (the builder's largest union) with a fat solid region ---
+    blobs = []
+    if cap.get("unions"):
+        lead_mask = max(cap["unions"], key=lambda t: t[0])[1]
+        for p in ml.polys(lead_mask):
+            pole = polylabel(p, 0.005)
+            r = pole.distance(p.boundary)
+            if r > 1.0:
+                blobs.append((r, np.array(pole.coords[0])))
+
     print(f"{os.path.basename(a.subject)}: ok={rep['ok']} scale={rep['scale_mm_per_unit']} "
           f"gap_rim={rep['gap_to_rim_mm']} gap_hole={rep['gap_to_hole_edge_mm']} panes={rep['panes']}")
     for ar, inr, pt in sorted(slivers, key=lambda s: s[1]):
@@ -161,7 +183,9 @@ def main():
         print(f"  DANGLING {kind} lead end at ({end[0]:.2f}, {end[1]:.2f}) mm, {d:.2f} mm from any lead")
     for ar, pt in flooded:
         print(f"  FLOODED pane at ({pt[0]:.2f}, {pt[1]:.2f}) mm: area {ar:.2f} mm^2 filled with lead (etches solid black)")
-    print(f"  {len(slivers)} slivers, {len(dangles)} dangling lead ends, {len(flooded)} flooded panes")
+    for r, pt in blobs:
+        print(f"  LEAD BLOB at ({pt[0]:.2f}, {pt[1]:.2f}) mm: solid black {2 * r:.1f} mm across")
+    print(f"  {len(slivers)} slivers, {len(dangles)} dangling lead ends, {len(flooded)} flooded panes, {len(blobs)} lead blobs")
 
     if a.zoom:
         os.makedirs(a.zoom, exist_ok=True)
@@ -181,7 +205,7 @@ def main():
             print(f"  crops: {a.zoom}/crop-{{tl,tr,bl,br}}.png (subject bounding box in quarters)")
         except ImportError:
             print("  (install Pillow for crops)")
-    sys.exit(1 if (slivers or dangles or flooded or not rep["ok"]) else 0)
+    sys.exit(1 if (slivers or dangles or flooded or blobs or not rep["ok"]) else 0)
 
 
 if __name__ == "__main__":
