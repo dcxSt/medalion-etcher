@@ -123,6 +123,8 @@ def main():
     all_lines = sub_leads + scene_leads
     base = unary_union([SIL.boundary, field_edge, collar_edge] + scene_bounds)
     for i, g in enumerate(all_lines):
+        if g.is_closed:
+            continue                                   # a closed ring (an eye, a cross outline) has no loose ends
         others = unary_union([base] + [h for j, h in enumerate(all_lines) if j != i])
         for end in (g.coords[0], g.coords[-1]):
             if np.linalg.norm(np.array(end) - c0) > r_ring + 0.2:
