@@ -3,7 +3,8 @@
 
     python3 scripts/gallery.py
 
-Coins listed in gallery.json whose SVG isn't in examples/ yet are skipped, and coins
+Coins listed in gallery.json whose SVG isn't in examples/ yet are skipped (and so are legends
+with no coin yet), and coins
 found in examples/ but missing from gallery.json are added at the end with no caption.
 """
 import glob
@@ -48,7 +49,8 @@ def main():
         out += [cell(c) for c in coins[i:i + PER_ROW]]
         out.append("</tr>")
     out += ["</table>", "", "## Legends of the saints", ""]
-    for lg in data["legends"]:
+    legends = [lg for lg in data["legends"] if any(have(n) for n in lg["coins"])]
+    for lg in legends:
         out += [f"### {lg['title']}", ""]
         shown = [n for n in lg["coins"] if have(n)]
         if shown:
@@ -59,7 +61,7 @@ def main():
             out.append("")
         out += [lg["story"], ""]
     open(os.path.join(EX, "README.md"), "w").write("\n".join(out))
-    print(f"examples/README.md: {len(coins)} coins, {len(data['legends'])} legends")
+    print(f"examples/README.md: {len(coins)} coins, {len(legends)} legends shown ({len(data['legends'])} written)")
 
 
 if __name__ == "__main__":

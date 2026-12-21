@@ -59,9 +59,15 @@ pip install -r requirements.txt        # shapely, numpy
    - Do any rays run along a thin part?
    - Is any detail too dense to etch?
 
-   Then **zoom in**: render the SVG at ~4000 px (`rsvg-convert -w 4000 out/<subject>.svg -b white -o big.png`) and crop to the subject. The full preview hides most jank. Go through the zoom checklist in the standards below.
+   Then **audit and zoom in**:
+   ```bash
+   python3 scripts/audit.py subjects/<subject>.py --zoom <scratch dir>
+   ```
+   - It lists **slivers** (glass panes too thin or small to etch well, frame pieces excluded) and **dangling leads** (lead ends that stop in mid-pane), with their positions in mm. It also writes a 4000 px render and four crops of the picture.
+   - Fix every flag, or justify it in your report. A spiral that ends in its own centre is a legitimate dangling end; a stub poking past a boundary is not.
+   - Look at every crop and go through the zoom checklist below. The full preview hides most jank.
 
-   Change the subject file and rebuild. Expect 3-6 rounds. Fix the art in the subject file. Only touch the library for real generator bugs, and if you do, rebuild `subjects/snail.py` to check nothing regressed.
+   Change the subject file and rebuild. Expect 5-15 rounds for a scene. Fix the art in the subject file. Only touch the library for real generator bugs, and if you do, rebuild `subjects/snail.py` to check nothing regressed.
 6. **Validate. Every etching file, every time.** The build checks the limits and exits non-zero if they fail. Then run:
    ```bash
    python scripts/validate.py out/<subject>.svg
@@ -119,6 +125,18 @@ Passing the build only means it is safe to etch. It does not mean it looks good.
 - Leads: no dangling ends, no stubs, no slivers thinner than about two lead widths.
 - Textures: no texture crammed into a tiny pane, and no lone texture fragment in an otherwise empty pane.
 - Misreadings: name anything the design could be mistaken for (hat, moth, tulip, leaf, mouth). If something comes to mind, fix it.
+
+## Generator gotchas (learned the hard way)
+
+- **Placement:** the builder scales the subject's union as large as it fits, searching offsets on a 0.15 mm grid, and centres its bounding box horizontally. Anything sticking out on one side shoves the hero sideways. A thin ground band whose ends are cut by the ring does not pin the scale on its own.
+- **Ground that meets the ring:** to make ground or water meet the ring exactly, draw it as `scenery` (it fills to the ring) and let the subject touch the frame at only a few points. A subject part laid along the ring leaves a hairline gap or a heavy black crescent.
+- **Pinned layouts:** several designs draw everything in mm and pin the placement at about 1:1, so a recorded placement (`K0`, `OFF0`) or the sky wedges can be tuned to it. If you change the outline, re-check the build's printed placement and the audit.
+- **Outlines:** every subject part gets the 0.45 mm outline lead. Parts thinner than about 0.9 mm fill solid; that's fine for claws, ossicones and tails, but it means tiny glass pieces can't be subject parts. Paint very small light things (manna, stars) as texture instead.
+- **Collar clearance:** subject parts must stay 0.625 mm from the collar. Anything that "touches" the collar (a keystone, a needle) leaves a strip of glass; bridging it with an all-lead scenery strip gives a heavy bar, so prefer designs that don't need to touch it.
+- **Halo:** the frame's halo shows only where nothing of the subject is in front of it, and it paints over scenery. For a halo in front of a dark mouth or behind a crowded head, paint your own halo inside the subject.
+- **Sky rays:** the built-in sunburst alternates two textures in equal wedges, and its `avoid` optimiser can't always keep rays off small features. For control, set `sky_rays=0` and draw the sky as scenery wedges from `frame["hole_c"]` at chosen angles; drop wedge edges that would leave slivers.
+- **GEOS errors:** "non-noded intersection", "side location conflict" or "Ring edge missing" come from curved scenery or touching shapes. Snap with `shapely.set_precision(g, 0.002)` and avoid exact tangencies (nudge a halo off a nose).
+- **Lead widths:** subject leads all have one width. For a thicker solid stroke (a strap, a thread), draw two leads side by side about 0.25 mm apart so they merge.
 
 ## Rules for the output (the build enforces these)
 
