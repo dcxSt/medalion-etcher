@@ -129,18 +129,70 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Reverse: retired, in an unconvincing sheepskin.</sub>
 </td>
 <td align="center" width="25%">
+<a href="agnes-lamb-preview.png"><img src="agnes-lamb-preview.png" width="200" alt="agnes-lamb"></a><br>
+<b>agnes-lamb</b><br>
+<sub><a href="agnes-lamb.svg">agnes-lamb.svg</a><br><a href="agnes-lamb-preview.png">agnes-lamb-preview.png</a></sub><br>
+<sub>The lost sheep, about to be fetched.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="agnes-lamb-seals-preview.png"><img src="agnes-lamb-seals-preview.png" width="200" alt="agnes-lamb-seals"></a><br>
+<b>agnes-lamb-seals</b><br>
+<sub><a href="agnes-lamb-seals.svg">agnes-lamb-seals.svg</a><br><a href="agnes-lamb-seals-preview.png">agnes-lamb-seals-preview.png</a></sub><br>
+<sub>Reverse: the Lamb on the book of seven seals.</sub>
+</td>
+<td align="center" width="25%">
+<a href="behemoth-hippo-preview.png"><img src="behemoth-hippo-preview.png" width="200" alt="behemoth-hippo"></a><br>
+<b>behemoth-hippo</b><br>
+<sub><a href="behemoth-hippo.svg">behemoth-hippo.svg</a><br><a href="behemoth-hippo-preview.png">behemoth-hippo-preview.png</a></sub><br>
+<sub>Behold now behemoth, eating grass like an ox.</sub>
+</td>
+<td align="center" width="25%">
+<a href="behemoth-hippo-nile-preview.png"><img src="behemoth-hippo-nile-preview.png" width="200" alt="behemoth-hippo-nile"></a><br>
+<b>behemoth-hippo-nile</b><br>
+<sub><a href="behemoth-hippo-nile.svg">behemoth-hippo-nile.svg</a><br><a href="behemoth-hippo-nile-preview.png">behemoth-hippo-nile-preview.png</a></sub><br>
+<sub>Reverse: ferrying the flight into Egypt across the Nile.</sub>
+</td>
+<td align="center" width="25%">
+<a href="zacchaeus-raccoon-preview.png"><img src="zacchaeus-raccoon-preview.png" width="200" alt="zacchaeus-raccoon"></a><br>
+<b>zacchaeus-raccoon</b><br>
+<sub><a href="zacchaeus-raccoon.svg">zacchaeus-raccoon.svg</a><br><a href="zacchaeus-raccoon-preview.png">zacchaeus-raccoon-preview.png</a></sub><br>
+<sub>Too short to see, so up the sycamore.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="zacchaeus-raccoon-fourfold-preview.png"><img src="zacchaeus-raccoon-fourfold-preview.png" width="200" alt="zacchaeus-raccoon-fourfold"></a><br>
+<b>zacchaeus-raccoon-fourfold</b><br>
+<sub><a href="zacchaeus-raccoon-fourfold.svg">zacchaeus-raccoon-fourfold.svg</a><br><a href="zacchaeus-raccoon-fourfold-preview.png">zacchaeus-raccoon-fourfold-preview.png</a></sub><br>
+<sub>Reverse: giving it all back, four times over.</sub>
+</td>
+<td align="center" width="25%">
 <a href="gallus-rooster-preview.png"><img src="gallus-rooster-preview.png" width="200" alt="gallus-rooster"></a><br>
 <b>gallus-rooster</b><br>
 <sub><a href="gallus-rooster.svg">gallus-rooster.svg</a><br><a href="gallus-rooster-preview.png">gallus-rooster-preview.png</a></sub><br>
 <sub>Dawn in the high priest's courtyard.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="gallus-rooster-steeple-preview.png"><img src="gallus-rooster-steeple-preview.png" width="200" alt="gallus-rooster-steeple"></a><br>
 <b>gallus-rooster-steeple</b><br>
 <sub><a href="gallus-rooster-steeple.svg">gallus-rooster-steeple.svg</a><br><a href="gallus-rooster-steeple-preview.png">gallus-rooster-steeple-preview.png</a></sub><br>
 <sub>Reverse: the first weathercock on the first steeple.</sub>
+</td>
+<td align="center" width="25%">
+<a href="sergius-dodo-preview.png"><img src="sergius-dodo-preview.png" width="200" alt="sergius-dodo"></a><br>
+<b>sergius-dodo</b><br>
+<sub><a href="sergius-dodo.svg">sergius-dodo.svg</a><br><a href="sergius-dodo-preview.png">sergius-dodo-preview.png</a></sub><br>
+<sub>Late for the Ark.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="sergius-dodo-ascent-preview.png"><img src="sergius-dodo-ascent-preview.png" width="200" alt="sergius-dodo-ascent"></a><br>
+<b>sergius-dodo-ascent</b><br>
+<sub><a href="sergius-dodo-ascent.svg">sergius-dodo-ascent.svg</a><br><a href="sergius-dodo-ascent-preview.png">sergius-dodo-ascent-preview.png</a></sub><br>
+<sub>Reverse: taken up to heaven, with better wings.</sub>
 </td>
 <td align="center" width="25%">
 <a href="methuselah-tortoise-preview.png"><img src="methuselah-tortoise-preview.png" width="200" alt="methuselah-tortoise"></a><br>
@@ -155,18 +207,44 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Reverse: arriving at the New Jerusalem, a little late.</sub>
 </td>
 <td align="center" width="25%">
+<a href="nessa-plesiosaur-preview.png"><img src="nessa-plesiosaur-preview.png" width="200" alt="nessa-plesiosaur"></a><br>
+<b>nessa-plesiosaur</b><br>
+<sub><a href="nessa-plesiosaur.svg">nessa-plesiosaur.svg</a><br><a href="nessa-plesiosaur-preview.png">nessa-plesiosaur-preview.png</a></sub><br>
+<sub>Saint Columba raises the cross at the River Ness.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="nessa-plesiosaur-loch-preview.png"><img src="nessa-plesiosaur-loch-preview.png" width="200" alt="nessa-plesiosaur-loch"></a><br>
+<b>nessa-plesiosaur-loch</b><br>
+<sub><a href="nessa-plesiosaur-loch.svg">nessa-plesiosaur-loch.svg</a><br><a href="nessa-plesiosaur-loch-preview.png">nessa-plesiosaur-loch-preview.png</a></sub><br>
+<sub>Reverse: playing in the loch, as the Psalm says.</sub>
+</td>
+<td align="center" width="25%">
 <a href="ignatius-octopus-preview.png"><img src="ignatius-octopus-preview.png" width="200" alt="ignatius-octopus"></a><br>
 <b>ignatius-octopus</b><br>
 <sub><a href="ignatius-octopus.svg">ignatius-octopus.svg</a><br><a href="ignatius-octopus-preview.png">ignatius-octopus-preview.png</a></sub><br>
 <sub>Front row at Saint Anthony's sermon to the fishes.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="ignatius-octopus-scriptorium-preview.png"><img src="ignatius-octopus-scriptorium-preview.png" width="200" alt="ignatius-octopus-scriptorium"></a><br>
 <b>ignatius-octopus-scriptorium</b><br>
 <sub><a href="ignatius-octopus-scriptorium.svg">ignatius-octopus-scriptorium.svg</a><br><a href="ignatius-octopus-scriptorium-preview.png">ignatius-octopus-scriptorium-preview.png</a></sub><br>
 <sub>Reverse: copying four gospels at once, in his own ink.</sub>
+</td>
+<td align="center" width="25%">
+<a href="apollonia-bee-preview.png"><img src="apollonia-bee-preview.png" width="200" alt="apollonia-bee"></a><br>
+<b>apollonia-bee</b><br>
+<sub><a href="apollonia-bee.svg">apollonia-bee.svg</a><br><a href="apollonia-bee-preview.png">apollonia-bee-preview.png</a></sub><br>
+<sub>Out of the strong came forth sweetness.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<a href="apollonia-bee-grapes-preview.png"><img src="apollonia-bee-grapes-preview.png" width="200" alt="apollonia-bee-grapes"></a><br>
+<b>apollonia-bee-grapes</b><br>
+<sub><a href="apollonia-bee-grapes.svg">apollonia-bee-grapes.svg</a><br><a href="apollonia-bee-grapes-preview.png">apollonia-bee-grapes-preview.png</a></sub><br>
+<sub>Reverse: over the giant grapes of Canaan.</sub>
 </td>
 <td align="center" width="25%">
 <a href="khepri-scarab-preview.png"><img src="khepri-scarab-preview.png" width="200" alt="khepri-scarab"></a><br>
@@ -193,6 +271,18 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <b>prudentia-spider-palace</b><br>
 <sub><a href="prudentia-spider-palace.svg">prudentia-spider-palace.svg</a><br><a href="prudentia-spider-palace-preview.png">prudentia-spider-palace-preview.png</a></sub><br>
 <sub>Reverse: in kings' palaces, behind Solomon's throne.</sub>
+</td>
+<td align="center" width="25%">
+<a href="microbus-tardigrade-preview.png"><img src="microbus-tardigrade-preview.png" width="200" alt="microbus-tardigrade"></a><br>
+<b>microbus-tardigrade</b><br>
+<sub><a href="microbus-tardigrade.svg">microbus-tardigrade.svg</a><br><a href="microbus-tardigrade-preview.png">microbus-tardigrade-preview.png</a></sub><br>
+<sub>Walking unharmed in the fiery furnace.</sub>
+</td>
+<td align="center" width="25%">
+<a href="microbus-tardigrade-stars-preview.png"><img src="microbus-tardigrade-stars-preview.png" width="200" alt="microbus-tardigrade-stars"></a><br>
+<b>microbus-tardigrade-stars</b><br>
+<sub><a href="microbus-tardigrade-stars.svg">microbus-tardigrade-stars.svg</a><br><a href="microbus-tardigrade-stars-preview.png">microbus-tardigrade-stars-preview.png</a></sub><br>
+<sub>Reverse: unbothered as the stars fall like figs.</sub>
 </td>
 </tr>
 </table>
@@ -255,6 +345,30 @@ Small, prickly and chronically underestimated, Hezekiah was walking point when M
 
 Frater Lupo terrorised the hill town of Gubbio until the year 1220, when a small barefoot friar walked out of the gate and offered him a deal: three meals a day, paid for by the town, in exchange for good behaviour. Lupo put his paw in the friar's hand and kept the bargain for two years, becoming the best-fed and best-mannered wolf in Umbria. In later life, worried that his reputation still frightened the lambs, he took to wearing a sheepskin to the pasture; the sheep were not fooled for a moment, but they appreciated the effort. He died of old age, much mourned, and the town gave him a proper burial. Patron of reformed characters and of people who are trying their best.
 
+### Agnes the Lamb
+
+<a href="agnes-lamb-preview.png"><img src="agnes-lamb-preview.png" width="130" alt="agnes-lamb"></a> <a href="agnes-lamb-seals-preview.png"><img src="agnes-lamb-seals-preview.png" width="130" alt="agnes-lamb-seals"></a>
+
+[agnes-lamb.svg](agnes-lamb.svg) · [agnes-lamb-seals.svg](agnes-lamb-seals.svg)
+
+Agnes was the hundredth sheep, the one who wandered. She got herself stuck on a ledge above a ravine for most of an afternoon, chewing a thistle and admiring the view, until the shepherd left the ninety-nine to come and fetch her, which she maintains was the plan all along. The other sheep never quite forgave her for the fuss. She went on to be the model for every Lamb of God in every rose window in Christendom, posing for nine centuries of glaziers with a banner tucked under her foreleg, standing on a book she was not allowed to eat. Patron of wanderers, of the easily distracted, and of anyone who has been fetched.
+
+### Behemoth the Hippopotamus
+
+<a href="behemoth-hippo-preview.png"><img src="behemoth-hippo-preview.png" width="130" alt="behemoth-hippo"></a> <a href="behemoth-hippo-nile-preview.png"><img src="behemoth-hippo-nile-preview.png" width="130" alt="behemoth-hippo-nile"></a>
+
+[behemoth-hippo.svg](behemoth-hippo.svg) · [behemoth-hippo-nile.svg](behemoth-hippo-nile.svg)
+
+God himself boasted of Behemoth to Job: he eateth grass as an ox, his strength is in his loins, he drinketh up a river and hasteth not. Behemoth took this as a compliment and hasted not for several centuries. He was lying in the Nile near Heliopolis, still not hasting, when a tired family with a donkey came down from Judea fleeing King Herod, and he carried them all across the river on his back without being asked, which the donkey has never stopped talking about. Patron of the large, of the unhurried, and of ferrymen.
+
+### Zacchaeus the Raccoon
+
+<a href="zacchaeus-raccoon-preview.png"><img src="zacchaeus-raccoon-preview.png" width="130" alt="zacchaeus-raccoon"></a> <a href="zacchaeus-raccoon-fourfold-preview.png"><img src="zacchaeus-raccoon-fourfold-preview.png" width="130" alt="zacchaeus-raccoon-fourfold"></a>
+
+[zacchaeus-raccoon.svg](zacchaeus-raccoon.svg) · [zacchaeus-raccoon-fourfold.svg](zacchaeus-raccoon-fourfold.svg)
+
+Zacchaeus was a chief tax collector in Jericho, and a raccoon, and so twice over the most mistrusted creature in town. Too short to see over the crowd, he climbed a sycamore tree to get a look at the teacher passing through, and was invited, to everyone's horror, to host dinner. The next morning he went from door to door giving back four times everything he had ever pocketed, which took most of a year and all of his savings. He kept the mask; he said it was part of who he was. Patron of tax collectors, of the short, and of second chances.
+
 ### Gallus the Rooster
 
 <a href="gallus-rooster-preview.png"><img src="gallus-rooster-preview.png" width="130" alt="gallus-rooster"></a> <a href="gallus-rooster-steeple-preview.png"><img src="gallus-rooster-steeple-preview.png" width="130" alt="gallus-rooster-steeple"></a>
@@ -262,6 +376,14 @@ Frater Lupo terrorised the hill town of Gubbio until the year 1220, when a small
 [gallus-rooster.svg](gallus-rooster.svg) · [gallus-rooster-steeple.svg](gallus-rooster-steeple.svg)
 
 Gallus crowed at dawn in the courtyard of the high priest on the morning a frightened fisherman denied three times that he knew his friend, and was mortified to learn later what his crowing had meant. He has been trying to make up for it ever since. In the ninth century Pope Nicholas I ordered a rooster put on top of every church steeple as a reminder of that morning, and Gallus volunteered for the first one; he has been turning in the wind and crowing at sunrise ever since. Patron of early risers, of reminders, and of those who repent.
+
+### Sergius the Dodo
+
+<a href="sergius-dodo-preview.png"><img src="sergius-dodo-preview.png" width="130" alt="sergius-dodo"></a> <a href="sergius-dodo-ascent-preview.png"><img src="sergius-dodo-ascent-preview.png" width="130" alt="sergius-dodo-ascent"></a>
+
+[sergius-dodo.svg](sergius-dodo.svg) · [sergius-dodo-ascent.svg](sergius-dodo-ascent.svg)
+
+Sergius was late for the Ark. He set out the moment he heard, but dodos are not built for speed, and he arrived at the gangplank as the door was being shut, which is why there are no dodos today. Some scholars hold that he swam the flood; others that he spent forty days on the roof. All agree that when the last of his kind died out on Mauritius in 1681 he was taken up into heaven bodily on a cloud, as a mercy, and given a better pair of wings. Patron of latecomers, of the extinct, and of those who missed the boat.
 
 ### Methuselah the Tortoise
 
@@ -271,6 +393,14 @@ Gallus crowed at dawn in the courtyard of the high priest on the morning a frigh
 
 Methuselah was there on the fourth day of Creation when the sun, the moon and the stars were set in the sky, and he has been walking ever since. He is not to be confused with the man of the same name who lived nine hundred and sixty-nine years, whom he regarded as a youngster. He set out for the New Jerusalem the moment it was promised and expects to arrive, by his own calculation, just after it opens; he would like everyone to keep a seat for him. Patron of the long-lived, of the patient, of geologists, and of anyone who is still on their way.
 
+### Nessa the Plesiosaur
+
+<a href="nessa-plesiosaur-preview.png"><img src="nessa-plesiosaur-preview.png" width="130" alt="nessa-plesiosaur"></a> <a href="nessa-plesiosaur-loch-preview.png"><img src="nessa-plesiosaur-loch-preview.png" width="130" alt="nessa-plesiosaur-loch"></a>
+
+[nessa-plesiosaur.svg](nessa-plesiosaur.svg) · [nessa-plesiosaur-loch.svg](nessa-plesiosaur-loch.svg)
+
+In the year 565 the abbot Columba found the people of the River Ness burying a man who had been bitten by a water beast, and sent one of his monks swimming across the river as bait. Nessa rose up roaring; Columba raised his hand and made the sign of the cross, and she fled 'more quickly than if she had been pulled back with ropes'. She has been extremely shy ever since, and lives quietly in Loch Ness, playing in the water as the Psalm says leviathan was made to do, and surfacing only when there is nobody around with a camera. Patron of the shy, of the rarely seen, and of second chances.
+
 ### Ignatius the Octopus
 
 <a href="ignatius-octopus-preview.png"><img src="ignatius-octopus-preview.png" width="130" alt="ignatius-octopus"></a> <a href="ignatius-octopus-scriptorium-preview.png"><img src="ignatius-octopus-scriptorium-preview.png" width="130" alt="ignatius-octopus-scriptorium"></a>
@@ -278,6 +408,14 @@ Methuselah was there on the fourth day of Creation when the sun, the moon and th
 [ignatius-octopus.svg](ignatius-octopus.svg) · [ignatius-octopus-scriptorium.svg](ignatius-octopus-scriptorium.svg)
 
 When Saint Anthony of Padua preached to the fishes at Rimini in 1222, because the townspeople would not listen to him, the fishes lined up in rows with their heads out of the water, and the one in the front row taking notes was Ignatius. So moved was he that he entered a monastery as a scribe, where he copied four gospels at once in his own ink, never needing an inkpot, and produced more manuscripts than the rest of the scriptorium together. He signed none of them. Patron of scribes, of multitaskers, of preachers to empty churches, and of those who take notes.
+
+### Apollonia the Honeybee
+
+<a href="apollonia-bee-preview.png"><img src="apollonia-bee-preview.png" width="130" alt="apollonia-bee"></a> <a href="apollonia-bee-grapes-preview.png"><img src="apollonia-bee-grapes-preview.png" width="130" alt="apollonia-bee-grapes"></a>
+
+[apollonia-bee.svg](apollonia-bee.svg) · [apollonia-bee-grapes.svg](apollonia-bee-grapes.svg)
+
+Apollonia built her hive inside the bones of the lion that Samson had killed in the vineyards of Timnah, and Samson made a riddle of it: 'Out of the eater came forth meat, and out of the strong came forth sweetness.' Nobody guessed it. Her daughters followed the spies into Canaan and found a land flowing with milk and honey, and a bunch of grapes so large it took two men to carry it on a pole. Patron of beekeepers, of riddles, of hard workers, and of sweetness from unlikely places.
 
 ### Khepri the Scarab
 
@@ -294,3 +432,11 @@ The Egyptians believed a scarab rolled the sun across the sky every day, and Khe
 [prudentia-spider.svg](prudentia-spider.svg) · [prudentia-spider-palace.svg](prudentia-spider-palace.svg)
 
 When King Herod's soldiers were searching for the child, a family fleeing to Egypt hid in a cave by the road, and Prudentia spun a web across the entrance so quickly and so thickly that the soldiers took one look and said nobody could have gone in there for weeks. She has carried a cross on her back ever since. In old age she retired to the palace of Solomon where, as the Proverbs say, the spider takes hold with her hands and is in kings' palaces; she spun the finest web in Jerusalem behind the ivory throne, and the king was wise enough to leave it. Patron of hiding places, of weavers, of the patient, and of uninvited residents.
+
+### Microbus the Tardigrade
+
+<a href="microbus-tardigrade-preview.png"><img src="microbus-tardigrade-preview.png" width="130" alt="microbus-tardigrade"></a> <a href="microbus-tardigrade-stars-preview.png"><img src="microbus-tardigrade-stars-preview.png" width="130" alt="microbus-tardigrade-stars"></a>
+
+[microbus-tardigrade.svg](microbus-tardigrade.svg) · [microbus-tardigrade-stars.svg](microbus-tardigrade-stars.svg)
+
+Microbus is less than half a millimetre long and cannot be destroyed by anything. He walked through Nebuchadnezzar's furnace, heated seven times hotter than usual, alongside Shadrach, Meshach and Abednego, and nobody noticed him at all. He has survived boiling, freezing, the vacuum of space and several theologians, and intends to see out the end of the world described in the Book of Revelation, when the stars fall from heaven like figs from a shaken tree; he will be floating nearby, unbothered, waiting to see what happens next. Patron of the indestructible, of the small, and of survivors.
