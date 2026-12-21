@@ -59,6 +59,12 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 </tr>
 <tr>
 <td align="center" width="25%">
+<a href="bartholomew-giraffe-babel-preview.png"><img src="bartholomew-giraffe-babel-preview.png" width="200" alt="bartholomew-giraffe-babel"></a><br>
+<b>bartholomew-giraffe-babel</b><br>
+<sub><a href="bartholomew-giraffe-babel.svg">bartholomew-giraffe-babel.svg</a><br><a href="bartholomew-giraffe-babel-preview.png">bartholomew-giraffe-babel-preview.png</a></sub><br>
+<sub>Reverse: the only one who understood everyone at Babel.</sub>
+</td>
+<td align="center" width="25%">
 <a href="bonifacius-sloth-preview.png"><img src="bonifacius-sloth-preview.png" width="200" alt="bonifacius-sloth"></a><br>
 <b>bonifacius-sloth</b><br>
 <sub><a href="bonifacius-sloth.svg">bonifacius-sloth.svg</a><br><a href="bonifacius-sloth-preview.png">bonifacius-sloth-preview.png</a></sub><br>
@@ -76,14 +82,14 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="caspar-camel-needle.svg">caspar-camel-needle.svg</a><br><a href="caspar-camel-needle-preview.png">caspar-camel-needle-preview.png</a></sub><br>
 <sub>Reverse: through the eye of a needle. "Snug."</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="cornelius-capybara-preview.png"><img src="cornelius-capybara-preview.png" width="200" alt="cornelius-capybara"></a><br>
 <b>cornelius-capybara</b><br>
 <sub><a href="cornelius-capybara.svg">cornelius-capybara.svg</a><br><a href="cornelius-capybara-preview.png">cornelius-capybara-preview.png</a></sub><br>
 <sub>Jonah's whale: Brother Cornelius, unbothered, in its open mouth.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="cornelius-capybara-hierapolis-preview.png"><img src="cornelius-capybara-hierapolis-preview.png" width="200" alt="cornelius-capybara-hierapolis"></a><br>
 <b>cornelius-capybara-hierapolis</b><br>
@@ -117,9 +123,9 @@ A geometer of the far north, Archimedes wandered south looking for a perfect cir
 
 ### Bartholomew the Giraffe
 
-<a href="bartholomew-giraffe-preview.png"><img src="bartholomew-giraffe-preview.png" width="130" alt="bartholomew-giraffe"></a>
+<a href="bartholomew-giraffe-preview.png"><img src="bartholomew-giraffe-preview.png" width="130" alt="bartholomew-giraffe"></a> <a href="bartholomew-giraffe-babel-preview.png"><img src="bartholomew-giraffe-babel-preview.png" width="130" alt="bartholomew-giraffe-babel"></a>
 
-[bartholomew-giraffe.svg](bartholomew-giraffe.svg)
+[bartholomew-giraffe.svg](bartholomew-giraffe.svg) · [bartholomew-giraffe-babel.svg](bartholomew-giraffe-babel.svg)
 
 The tallest and most anxious of Noah's passengers, Bartholomew was assigned to the bottom deck through a clerical error, and spent forty days and forty nights with his head out of the roof hatch. This made him the first to see the dove come back with the olive branch, and the last to be believed. When the waters went down he found work on the plain of Shinar, lifting bricks to the top of a tower meant to reach heaven. When the Lord confounded the builders' tongues, Bartholomew, who had never said a word in his life, was the only one unaffected, and he stood at the top of the unfinished tower for some years, patiently waiting for someone to understand him. Patron of lookouts, ceiling painters, and anyone who has been told "you'll see it when you see it".
 
