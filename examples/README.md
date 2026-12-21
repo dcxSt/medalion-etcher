@@ -71,19 +71,25 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub>Eden: politely declining the serpent's apple.</sub>
 </td>
 <td align="center" width="25%">
+<a href="bonifacius-sloth-gate-preview.png"><img src="bonifacius-sloth-gate-preview.png" width="200" alt="bonifacius-sloth-gate"></a><br>
+<b>bonifacius-sloth-gate</b><br>
+<sub><a href="bonifacius-sloth-gate.svg">bonifacius-sloth-gate.svg</a><br><a href="bonifacius-sloth-gate-preview.png">bonifacius-sloth-gate-preview.png</a></sub><br>
+<sub>Reverse (draft, needs a polish pass): still leaving Eden as the flaming sword guards the gate.</sub>
+</td>
+<td align="center" width="25%">
 <a href="caspar-camel-preview.png"><img src="caspar-camel-preview.png" width="200" alt="caspar-camel"></a><br>
 <b>caspar-camel</b><br>
 <sub><a href="caspar-camel.svg">caspar-camel.svg</a><br><a href="caspar-camel-preview.png">caspar-camel-preview.png</a></sub><br>
 <sub>The fourth magus, following the Star of Bethlehem.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="caspar-camel-needle-preview.png"><img src="caspar-camel-needle-preview.png" width="200" alt="caspar-camel-needle"></a><br>
 <b>caspar-camel-needle</b><br>
 <sub><a href="caspar-camel-needle.svg">caspar-camel-needle.svg</a><br><a href="caspar-camel-needle-preview.png">caspar-camel-needle-preview.png</a></sub><br>
 <sub>Reverse: through the eye of a needle. "Snug."</sub>
 </td>
-</tr>
-<tr>
 <td align="center" width="25%">
 <a href="cornelius-capybara-preview.png"><img src="cornelius-capybara-preview.png" width="200" alt="cornelius-capybara"></a><br>
 <b>cornelius-capybara</b><br>
@@ -102,6 +108,8 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <sub><a href="hezekiah-hedgehog.svg">hezekiah-hedgehog.svg</a><br><a href="hezekiah-hedgehog-preview.png">hezekiah-hedgehog-preview.png</a></sub><br>
 <sub>The Red Sea parts; Hezekiah leads with his crook.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" width="25%">
 <a href="hezekiah-hedgehog-manna-preview.png"><img src="hezekiah-hedgehog-manna-preview.png" width="200" alt="hezekiah-hedgehog-manna"></a><br>
 <b>hezekiah-hedgehog-manna</b><br>
@@ -131,9 +139,9 @@ The tallest and most anxious of Noah's passengers, Bartholomew was assigned to t
 
 ### Saint Bonifacius the Sloth
 
-<a href="bonifacius-sloth-preview.png"><img src="bonifacius-sloth-preview.png" width="130" alt="bonifacius-sloth"></a>
+<a href="bonifacius-sloth-preview.png"><img src="bonifacius-sloth-preview.png" width="130" alt="bonifacius-sloth"></a> <a href="bonifacius-sloth-gate-preview.png"><img src="bonifacius-sloth-gate-preview.png" width="130" alt="bonifacius-sloth-gate"></a>
 
-[bonifacius-sloth.svg](bonifacius-sloth.svg)
+[bonifacius-sloth.svg](bonifacius-sloth.svg) · [bonifacius-sloth-gate.svg](bonifacius-sloth-gate.svg)
 
 The only creature in Eden offered the apple who said no: not from virtue, but because reaching for it looked like a lot of effort. The serpent spent eleven years offering; Bonifacius took eleven years to decline. When Adam and Eve were driven out and the cherub set a flaming sword at the east gate, Bonifacius was still making his way down the tree, and so became the last creature to leave Eden. Some say he hasn't finished leaving yet. Canonized in 1302 by a council that had meant to get around to it in 803. Patron of procrastinators, and of temptations that arrive too quickly to be bothered with.
 
