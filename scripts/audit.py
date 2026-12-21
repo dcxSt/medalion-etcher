@@ -10,7 +10,10 @@ It builds the subject (to a temp file, not out/) and reports:
     (inscribed radius < 0.2 mm or area < 0.25 mm^2). The frame's own ring, collar and halo-rim
     pieces are skipped;
   * DANGLING leads: subject leads and scenery leads whose ends stop in the middle of a pane
-    (more than 0.08 mm from any other lead or outline).
+    (more than 0.08 mm from any other lead or outline);
+  * FLOODED panes: glass panes that the builder's nested lead fill swamped with lead lines, so
+    they etch solid black. This happens where leads meet at shallow angles or curves are very
+    dense; it passes the build and validate, and is easy to miss in the preview.
 Exit code 1 if anything is flagged, so it can gate delivery. --zoom crops are for your eyes:
 look at every one (SKILL.md zoom checklist).
 """
@@ -51,7 +54,11 @@ def main():
 
     # --- spy on the builder: panes, placement, scenery ---
     cap = {"polys": [], "scene": []}
-    orig_polys, orig_ctx = ml.polys, ml.Ctx.__init__
+    orig_polys, orig_ctx, orig_check = ml.polys, ml.Ctx.__init__, ml.check_lines
+
+    def spy_check(lines, med_):
+        cap["lines"] = lines
+        return orig_check(lines, med_)
 
     def spy_polys(g):
         r = orig_polys(g)
@@ -63,7 +70,7 @@ def main():
         orig_ctx(self, k, off, *rest, **kw)
         cap["ctx"] = self
 
-    ml.polys, ml.Ctx.__init__ = spy_polys, spy_ctx
+    ml.polys, ml.Ctx.__init__, ml.check_lines = spy_polys, spy_ctx, spy_check
     if subj.scenery:
         user_scenery = subj.scenery
 
@@ -77,7 +84,7 @@ def main():
     try:
         rep = ml.build_medallion(subj, med, style, tmp, None, verbose=False)
     finally:
-        ml.polys, ml.Ctx.__init__ = orig_polys, orig_ctx
+        ml.polys, ml.Ctx.__init__, ml.check_lines = orig_polys, orig_ctx, orig_check
 
     ctx, k = cap["ctx"], cap["k"]
     D = med["diameter_mm"]
@@ -133,13 +140,28 @@ def main():
             if d > DANGLE_MM:
                 dangles.append((end, d, "scenery" if i >= len(sub_leads) else "subject"))
 
+    # --- flooded panes: the nested lead fill covering a pane's interior ---
+    lead_lines = unary_union(cap.get("lines", [])[:rep["lead_lines"]])
+    flooded = []
+    for p in panes:
+        if p.area < 0.3:
+            continue
+        core = p.buffer(-0.12)
+        if core.is_empty:
+            continue
+        hit = lead_lines.intersection(core)
+        if not hit.is_empty and hit.length > 3 * core.length + 1:
+            flooded.append((p.area, np.array(p.representative_point().coords[0])))
+
     print(f"{os.path.basename(a.subject)}: ok={rep['ok']} scale={rep['scale_mm_per_unit']} "
           f"gap_rim={rep['gap_to_rim_mm']} gap_hole={rep['gap_to_hole_edge_mm']} panes={rep['panes']}")
     for ar, inr, pt in sorted(slivers, key=lambda s: s[1]):
         print(f"  SLIVER  at ({pt[0]:.2f}, {pt[1]:.2f}) mm: area {ar:.2f} mm^2, inscribed radius {inr:.2f} mm")
     for end, d, kind in dangles:
         print(f"  DANGLING {kind} lead end at ({end[0]:.2f}, {end[1]:.2f}) mm, {d:.2f} mm from any lead")
-    print(f"  {len(slivers)} slivers, {len(dangles)} dangling lead ends")
+    for ar, pt in flooded:
+        print(f"  FLOODED pane at ({pt[0]:.2f}, {pt[1]:.2f}) mm: area {ar:.2f} mm^2 filled with lead (etches solid black)")
+    print(f"  {len(slivers)} slivers, {len(dangles)} dangling lead ends, {len(flooded)} flooded panes")
 
     if a.zoom:
         os.makedirs(a.zoom, exist_ok=True)
@@ -159,7 +181,7 @@ def main():
             print(f"  crops: {a.zoom}/crop-{{tl,tr,bl,br}}.png (subject bounding box in quarters)")
         except ImportError:
             print("  (install Pillow for crops)")
-    sys.exit(1 if (slivers or dangles or not rep["ok"]) else 0)
+    sys.exit(1 if (slivers or dangles or flooded or not rep["ok"]) else 0)
 
 
 if __name__ == "__main__":
