@@ -121,6 +121,14 @@ class Subject:
     halo      : (center_xy, radius) nimbus behind the head, or None.
     avoid     : thin features (LineStrings) the rays must not run alongside.
     textures  : custom textures: name -> fn(pane_mm, ctx) -> list of LineStrings (mm).
+    scenery   : optional backdrop around the subject (landscape, light beams...):
+                fn(ctx, frame) -> list of {"poly": Polygon_mm, "role": str, "leads": [lines_mm]}.
+                Works in mm on the medallion, after the subject is placed (ctx.Tp maps design
+                units -> mm). frame has "field", "avail", "sil", "halo", "c0", "hole_c", "ring_r".
+                Regions are painted in order (later ones on top), clipped to the free field,
+                outlined with leads, and their panes get "role". The sunburst rays from the
+                hole only fill the sky that no region covers.
+    sky_rays  : number of sunburst rays from the hole (None = the style's frame.rays).
     """
     parts: list
     leads: list = field(default_factory=list)
@@ -130,6 +138,8 @@ class Subject:
     halo: Optional[tuple] = None
     avoid: list = field(default_factory=list)
     textures: dict = field(default_factory=dict)
+    scenery: Optional[Callable] = None
+    sky_rays: Optional[int] = None
     name: str = "subject"
 
 
@@ -422,11 +432,31 @@ def build_medallion(subject: Subject, med: dict, style: dict, out_svg: str,
         lead(disc(halo_c, halo_r - style["halo"]["rim_width_mm"]).exterior.intersection(FIELD).difference(SIL.buffer(0.02)),
              W["lead"] * 0.8)
 
-    # ---- rays from the hole ----
-    SKY = FIELD.difference(SIL)
+    # ---- scenery: backdrop regions painted by the subject (mm) ----
+    AVAIL = FIELD.difference(SIL)
     if HALO is not None:
-        SKY = SKY.difference(HALO)
-    N_RAY = F["rays"]
+        AVAIL = AVAIL.difference(HALO)
+    SCENE = []
+    if subject.scenery:
+        regs = subject.scenery(ctx, {"field": FIELD, "avail": AVAIL, "sil": SIL, "halo": HALO,
+                                     "c0": c0, "hole_c": hole_c, "ring_r": R_RING})
+        for i, r in enumerate(regs):
+            vis = r["poly"].intersection(AVAIL)
+            for r2 in regs[i + 1:]:
+                vis = vis.difference(r2["poly"])
+            vis = vis.buffer(0)
+            if vis.is_empty or vis.area < 0.04:
+                continue
+            SCENE.append((vis, r["role"]))
+            lead(vis.boundary, r.get("lead_mm", W["lead"]))
+            for l in r.get("leads", []):
+                lead(l.intersection(vis), r.get("lead_mm", W["lead"]))
+
+    # ---- rays from the hole ----
+    SKY = AVAIL
+    for vis, _ in SCENE:
+        SKY = SKY.difference(vis)
+    N_RAY = F["rays"] if subject.sky_rays is None else subject.sky_rays
     avoid = [T(a) for a in subject.avoid]
     tips = [Point(a.coords[-1]) for a in avoid]
 
@@ -446,7 +476,7 @@ def build_medallion(subject: Subject, med: dict, style: dict, out_svg: str,
                     worst = min(worst, math.degrees(math.acos(min(1, abs(v @ d)))) / 25.0)
         return worst
 
-    ray_phase = max(np.linspace(0, 2 * math.pi / N_RAY, 90), key=ray_score) if avoid else 0.0
+    ray_phase = max(np.linspace(0, 2 * math.pi / N_RAY, 90), key=ray_score) if (avoid and N_RAY) else 0.0
     for i in range(N_RAY):
         a = 2 * math.pi * i / N_RAY + ray_phase
         d = np.array([math.cos(a), math.sin(a)])
@@ -486,8 +516,10 @@ def build_medallion(subject: Subject, med: dict, style: dict, out_svg: str,
             role = "halo_rim" if pt.distance(Point(*halo_c)) > halo_r - style["halo"]["rim_width_mm"] else "halo_inner"
         elif SIL.contains(pt):
             role = subject.role_of(Tinv(pt), Tinv(p)) if subject.role_of else "clear"
+        elif any(vis.buffer(0.01).contains(pt) for vis, _ in SCENE):
+            role = next(r for vis, r in SCENE if vis.buffer(0.01).contains(pt))
         else:
-            role = "sky_a" if sector(pt, hole_c, N_RAY, ray_phase) % 2 else "sky_b"
+            role = "sky_a" if sector(pt, hole_c, max(N_RAY, 1), ray_phase) % 2 else "sky_b"
         role_count[role] = role_count.get(role, 0) + 1
         name = roles_map.get(role, role)
         if name in subject.textures:

@@ -26,7 +26,7 @@ Every finished medallion. Click a preview for full size. Each `.svg` is the lase
 <a href="penguin-holy-preview.png"><img src="penguin-holy-preview.png" width="200" alt="penguin-holy"></a><br>
 <b>penguin-holy</b><br>
 <sub><a href="penguin-holy.svg">penguin-holy.svg</a><br><a href="penguin-holy-preview.png">penguin-holy-preview.png</a></sub><br>
-<sub>Emperor penguin in prayer beneath the god rays.</sub>
+<sub>Emperor penguin in prayer in shafts of light, with sea, ice floe and a whimsical iceberg.</sub>
 </td>
 </tr>
 </table>

@@ -7,7 +7,8 @@ prayer). A nimbus sits behind its head.
 
 Design units: about 60 wide by 64 tall. Three-quarter view facing right, y points down.
 """
-from shapely.geometry import LineString, Polygon
+import numpy as np
+from shapely.geometry import LineString, Point, Polygon
 
 from medallion_lib import Subject, catmull, curve
 
@@ -71,6 +72,100 @@ def build(style):
             return "feathers"
         return "dark"
 
+    def light_src(ctx):
+        """Where the light comes from: well outside the rim, upper right, so the shafts are long and nearly parallel."""
+        return np.asarray(ctx.c0) + 34.0 * np.array([np.cos(np.radians(-42)), np.sin(np.radians(-42))])
+
+    # ---- the scene around him (drawn in mm on the medallion, after he is placed) ----
+    def scenery(ctx, fr):
+        c0, R = np.array(fr["c0"]), fr["ring_r"]
+        X0, X1 = c0[0] - R - 1, c0[0] + R + 1
+        Y_H = 24.4                                           # horizon
+        Y_F = 28.9                                           # back edge of the ice floe he stands on
+        bottom = c0[1] + R + 1
+        regs = []
+
+        # shafts of light from beyond the upper-right rim, fanning across the whole sky;
+        # the shaft in the middle of the fan lands on his lifted face
+        S = light_src(ctx)
+        H = ctx.Tp([(34.0, 5.0)])[0]
+        a_head = np.degrees(np.arctan2(H[1] - S[1], H[0] - S[0]))
+        step = 5.0
+        for i in range(-14, 15):
+            a0, a1 = np.radians(a_head + (i - 0.5) * step), np.radians(a_head + (i + 0.5) * step)
+            wedge = Polygon([tuple(S), tuple(S + 80 * np.array([np.cos(a0), np.sin(a0)])),
+                             tuple(S + 80 * np.array([np.cos(a1), np.sin(a1)]))])
+            regs.append({"poly": wedge, "role": "beam" if i % 2 == 0 else "sky_b"})
+
+        # sea between the horizon and the floe
+        regs.append({"poly": Polygon([(X0, Y_H), (X1, Y_H), (X1, bottom), (X0, bottom)]), "role": "sea"})
+
+        # a whimsical iceberg on the left: twin peaks and a mouse-hole arch at the waterline
+        # faceted (straight-edged) so it reads as ice; twin peaks, lit on the right, shadowed on the left
+        berg = Polygon([(2.4, Y_H), (3.0, 22.8), (4.2, 21.6), (4.8, 19.8), (6.0, 17.2), (7.3, 14.6), (8.5, 16.8),
+                        (8.9, 18.6), (10.1, 17.6), (11.2, 19.6), (12.3, 21.0), (13.0, 22.8), (13.7, Y_H),
+                        ]).buffer(0)
+        arch = Point(11.0, Y_H).buffer(1.0, 32)                          # a little arch worn through at the waterline
+        arch = Polygon([(x, Y_H + (y - Y_H) * 1.35) for x, y in arch.exterior.coords])
+        berg = berg.difference(arch)
+        ridge = LineString([(7.3, 14.6), (7.0, 18.4), (7.6, 21.6), (8.0, Y_H + 0.4)])
+        ridge2 = LineString([(4.8, 19.8), (5.2, 22.2), (5.0, Y_H + 0.4)])
+        ridge3 = LineString([(10.1, 17.6), (9.9, 20.2), (9.6, 22.4), (9.7, Y_H + 0.4)])   # ends on the waterline
+        lit = Polygon(list(ridge.coords) + [(14, Y_H + 1), (14, 10)]).buffer(0).intersection(berg)
+        regs.append({"poly": berg.difference(lit), "role": "ice_shadow", "leads": [ridge2]})
+        regs.append({"poly": lit, "role": "ice_lit", "leads": [ridge3]})
+
+        # low distant ice on the right horizon
+        far = Polygon([(23.6, Y_H), (25.0, 22.9), (26.2, 23.4), (27.8, 21.9), (29.2, 22.7), (30.4, 22.2),
+                       (32.4, 23.6), (34.0, Y_H)]).buffer(0)
+        regs.append({"poly": far, "role": "ice_far"})
+
+        # the ice floe in front, broken into a few big slabs by cracks
+        floe = Polygon(catmull([(X0, Y_F + 0.6), (6.0, Y_F + 0.2), (12.0, Y_F - 0.3), (18.0, Y_F), (24.0, Y_F - 0.4),
+                                (30.0, Y_F + 0.1), (X1, Y_F + 0.5)], n=8).tolist() + [(X1, bottom), (X0, bottom)]).buffer(0)
+        cracks = [LineString(catmull([(6.4, Y_F), (7.2, 30.8), (6.6, 32.6), (7.4, 35)], n=10)),
+                  LineString(catmull([(27.6, Y_F), (27.0, 31.0), (28.0, 33.0), (27.4, 35)], n=10))]
+        regs.append({"poly": floe, "role": "snow", "leads": cracks})
+        return regs
+
+    def beam(pane, ctx):
+        """Light: fine streaks running along the shaft, away from the source."""
+        reg = pane.buffer(-0.12)
+        S = light_src(ctx)
+        c = np.array(pane.centroid.coords[0])
+        u = (c - S) / np.linalg.norm(c - S); n = np.array([-u[1], u[0]]); out = []
+        for o in np.arange(-4, 4, 0.62):
+            p0 = c + n * o
+            out.append(LineString([p0 - u * 25, p0 + u * 25]).intersection(reg))
+        return out
+
+    def sea(pane, ctx):
+        """Water: staggered horizontal dashes."""
+        reg = pane.buffer(-0.1)
+        x0, y0, x1, y1 = pane.bounds; out = []
+        for j, y in enumerate(np.arange(y0 + 0.25, y1, 0.42)):
+            x = x0 - (0.7 if j % 2 else 0.0)
+            while x < x1:
+                out.append(LineString([(x, y), (x + 1.1, y)]).intersection(reg))
+                x += 1.5
+        return out
+
+    def ice_shadow(pane, ctx):
+        reg = pane.buffer(-0.08); x0, y0, x1, y1 = pane.bounds; out = []
+        for t in np.arange(-(y1 - y0), x1 - x0 + (y1 - y0), 0.38):
+            out.append(LineString([(x0 + t, y1), (x0 + t + (y1 - y0) * 0.55, y0)]).intersection(reg))
+        return out
+
+    def snow(pane, ctx):
+        """Snow on the floe: sparse, gentle drift lines."""
+        reg = pane.buffer(-0.15); x0, y0, x1, y1 = pane.bounds; out = []
+        for j, y in enumerate(np.arange(y0 + 0.5, y1, 0.8)):
+            x = x0 + (1.2 if j % 2 else 0.0)
+            while x < x1:
+                out.append(LineString([(x, y), (x + 0.8, y - 0.12), (x + 1.6, y)]).intersection(reg))
+                x += 2.6
+        return out
+
     return Subject(
         name="penguin-holy",
         parts=parts,
@@ -81,4 +176,9 @@ def build(style):
         halo=((29.0, 9.0), 16.5),
         avoid=[LineString([(40, 26), (56, 11.5)]), LineString([(20, 26), (6, 13)]),
                LineString([(36.5, 8.5), (47, -1)])],
+        scenery=scenery,
+        sky_rays=0,                       # the light comes from the side shafts, not the hole
+        textures={"beam": beam, "sea": sea, "ice_shadow": ice_shadow,
+                  "snow": snow},
+        # "ice_lit" and "ice_far" are not in the style's roles, so they render as clear (blank) glass: bright ice
     )

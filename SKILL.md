@@ -40,6 +40,11 @@ pip install -r requirements.txt        # shapely, numpy
    - `eyes`: solid dots. `details`: thin painted lines, such as a mouth.
    - `halo`: `(center, radius)` in design units, if the style calls for one.
    - `avoid`: centre lines of thin features (legs, antennae, stalks). Rays are turned so they don't run alongside these.
+   - `scenery`: optional backdrop, such as a landscape or light coming in from the side. It is `fn(ctx, frame)` returning a list of `{"poly", "role", "leads"}` regions in **mm on the medallion**, worked out after the subject is placed (use `ctx.Tp` to find the subject's head and so on).
+     - Regions paint in order, later ones on top. They are clipped to the free field and outlined with leads, and their panes take `role`.
+     - The sunburst rays only fill sky that no region covers.
+     - See `subjects/penguin-holy.py`: light shafts, sea, iceberg, ice floe.
+   - `sky_rays`: how many sunburst rays come from the hole (`None` = the style's value, `0` = none, for when `scenery` brings its own light).
    - Size check: the build prints `scale_mm_per_unit` (usually 0.3-0.4). Thin parts must be at least ~0.9 mm wide at that scale.
 4. **Build.**
    ```bash
@@ -92,6 +97,13 @@ Passing the build only means it is safe to etch. It does not mean it looks good.
   - A crown with three pearl points reads. A martyr's palm frond looks like a leaf.
 - Keep symbols ~0.5 mm or more clear of the subject's outline so the two silhouettes don't merge.
 - Check placement numerically. The builder centres the bounding box of everything, so a symbol sticking out on one side shoves the subject sideways and off the bottom ring. Aim for a scale at least ~95% of the subject alone, with the subject still resting on the ring. Sweep a few positions if needed.
+
+**Scenery and light (when the owner wants a scene)**
+- Fill the field. A big plain sky around a small subject looks empty. Landscape below a level horizon, plus light in the sky, gives the medallion body.
+- Keep the horizon and ground **level**: a straight horizon, a floe or shore with a gently uneven top edge. A mound or curved ground under the subject reads as a bowl or a boat.
+- Light from the side is a **fan of long shafts** from a source well outside the rim (they look nearly parallel), alternating streaked light panes with hatched sky panes. Put the subject's face in the middle shaft. Don't use a few narrow beams that converge on a point: they read as sticks poking the subject.
+- Hard materials get hard edges. Ice, rock and crystal are **faceted** (straight segments), lit on one side and hatched on the shadow side, split by ridge leads that run to the base. Smooth curves make ice look like cloth or a slab.
+- Whimsy belongs in the shape (twin peaks, an arch worn through at the waterline), not in extra bits. A round hole floating in a shape reads as a porthole or a moon. Open it onto an edge instead.
 
 **Zoom checklist (at ~4000 px)**
 - Head: eye placed on the head (not floating), beak/snout joined cleanly, no odd lens-shaped pieces.
