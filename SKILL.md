@@ -68,7 +68,7 @@ pip install -r requirements.txt        # shapely, numpy
    ```
    It must print `OK`. Never hand over or commit an SVG that fails.
    - Each SVG built by `build.py` is **stamped with the blank spec** it was built for (hole position and size, diameter, clearances). `validate.py` rejects any SVG whose stamp is missing or doesn't match the current `config/medallion.json`. A file made before the hole or blank config changed can't slip through. Rebuild it.
-7. **Add it to the gallery.** Copy `out/<subject>.svg` and `out/<subject>-preview.png` into `examples/`, and add a cell for it to the table in `examples/README.md`.
+7. **Add it to the gallery.** Copy `out/<subject>.svg` and `out/<subject>-preview.png` into `examples/`. Add the coin (and its legend, if it has one) to `examples/gallery.json`, then run `python3 scripts/gallery.py`, which regenerates `examples/README.md`. Don't edit that README by hand.
 8. **Deliver.** Hand over `out/<subject>.svg` and the preview. Tell the owner:
    - The canvas is the medallion size; centre it on the blank.
    - Run everything in line mode.
